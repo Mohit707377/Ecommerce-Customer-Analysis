@@ -1,0 +1,1501 @@
+OrderID,CustomerID,OrderDate,Category,Product,Quantity,UnitPrice,Discount,Sales,Cost,OrderStatus,PaymentMethod,City,Gender,Age
+ORD00001,CUST0378,2025-04-15,Electronics,Headphones,2,1200,0.05,2280.0,1392.0,Delivered,Net Banking,Mumbai,Other,45
+ORD00002,CUST0014,2026-07-29,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Credit Card,Kolkata,Male,32
+ORD00003,CUST0082,2026-03-09,Beauty,Sunscreen,1,550,0.0,550.0,319.0,Delivered,Debit Card,Pune,Female,31
+ORD00004,CUST0177,2026-09-11,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Debit Card,Delhi,Other,47
+ORD00005,CUST0151,2026-10-06,Sports,Yoga Mat,4,800,0.15,2720.0,1856.0,Delivered,Net Banking,Jaipur,Other,30
+ORD00006,CUST0438,2025-08-27,Electronics,Headphones,2,1200,0.1,2160.0,1392.0,Cancelled,UPI,Chennai,Male,47
+ORD00007,CUST0360,2026-10-26,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,UPI,Ahmedabad,Other,28
+ORD00008,CUST0474,2026-10-18,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Net Banking,Hyderabad,Other,38
+ORD00009,CUST0034,2025-08-05,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Delivered,Net Banking,Jaipur,Female,59
+ORD00010,CUST0072,2025-09-10,Beauty,Shampoo,3,300,0.15,765.0,522.0,Delivered,Net Banking,Kolkata,Male,55
+ORD00011,CUST0071,2026-06-06,Beauty,Sunscreen,1,550,0.05,522.5,319.0,Cancelled,Cash on Delivery,Mumbai,Female,25
+ORD00012,CUST0198,2026-01-26,Fashion,Jeans,2,1600,0.15,2720.0,1856.0,Delivered,Net Banking,Lucknow,Other,34
+ORD00013,CUST0275,2025-10-01,Sports,Yoga Mat,2,800,0.0,1600.0,928.0,Delivered,Debit Card,Mumbai,Male,45
+ORD00014,CUST0391,2025-07-02,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Cancelled,Net Banking,Mumbai,Other,37
+ORD00015,CUST0277,2026-06-28,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,UPI,Ahmedabad,Male,49
+ORD00016,CUST0124,2026-08-04,Electronics,Headphones,3,1200,0.1,3240.0,2088.0,Delivered,UPI,Mumbai,Other,49
+ORD00017,CUST0485,2026-07-17,Electronics,Mouse,2,600,0.05,1140.0,696.0,Delivered,Credit Card,Pune,Other,56
+ORD00018,CUST0205,2026-11-19,Beauty,Moisturizer,3,650,0.05,1852.5,1131.0,Delivered,Debit Card,Lucknow,Other,46
+ORD00019,CUST0284,2025-08-24,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,Net Banking,Hyderabad,Female,22
+ORD00020,CUST0037,2026-06-11,Electronics,Smart Watch,1,2500,0.0,2500.0,1450.0,Delivered,Credit Card,Pune,Other,49
+ORD00021,CUST0125,2026-04-30,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,Cash on Delivery,Hyderabad,Female,24
+ORD00022,CUST0028,2026-11-21,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,UPI,Delhi,Male,39
+ORD00023,CUST0217,2025-07-07,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,Debit Card,Lucknow,Female,22
+ORD00024,CUST0497,2025-04-06,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Delivered,Credit Card,Bengaluru,Male,49
+ORD00025,CUST0002,2026-02-04,Beauty,Moisturizer,3,650,0.0,1950.0,1131.0,Delivered,Debit Card,Lucknow,Male,45
+ORD00026,CUST0030,2026-08-17,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,Net Banking,Delhi,Other,38
+ORD00027,CUST0272,2025-06-11,Electronics,Headphones,2,1200,0.2,1920.0,1392.0,Returned,UPI,Kolkata,Female,29
+ORD00028,CUST0483,2026-08-07,Electronics,Mouse,1,600,0.05,570.0,348.0,Delivered,Credit Card,Ahmedabad,Other,20
+ORD00029,CUST0162,2025-09-25,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Credit Card,Jaipur,Female,34
+ORD00030,CUST0476,2025-03-16,Beauty,Moisturizer,2,650,0.1,1170.0,754.0,Delivered,UPI,Lucknow,Other,54
+ORD00031,CUST0478,2025-12-24,Electronics,Headphones,1,1200,0.2,960.0,696.0,Delivered,UPI,Hyderabad,Male,36
+ORD00032,CUST0414,2026-11-01,Fashion,Jacket,2,2800,0.1,5040.0,3248.0,Delivered,Net Banking,Delhi,Other,53
+ORD00033,CUST0456,2025-04-20,Home & Kitchen,Mixer,3,2400,0.05,6840.0,4176.0,Delivered,Net Banking,Bengaluru,Male,36
+ORD00034,CUST0437,2025-09-28,Sports,Dumbbells,2,1500,0.05,2850.0,1740.0,Delivered,Net Banking,Lucknow,Male,21
+ORD00035,CUST0395,2025-05-14,Electronics,Keyboard,2,900,0.0,1800.0,1044.0,Delivered,Debit Card,Bengaluru,Other,46
+ORD00036,CUST0453,2025-06-02,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,Net Banking,Delhi,Male,55
+ORD00037,CUST0461,2025-02-10,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,Debit Card,Hyderabad,Other,33
+ORD00038,CUST0384,2025-06-08,Electronics,Speaker,2,1800,0.15,3060.0,2088.0,Cancelled,Credit Card,Bengaluru,Female,44
+ORD00039,CUST0211,2026-11-17,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Delivered,Credit Card,Pune,Female,24
+ORD00040,CUST0471,2026-04-17,Beauty,Face Wash,3,350,0.05,997.5,609.0,Delivered,Debit Card,Pune,Female,32
+ORD00041,CUST0496,2025-10-13,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,Debit Card,Kolkata,Male,52
+ORD00042,CUST0493,2025-09-29,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,UPI,Mumbai,Other,45
+ORD00043,CUST0461,2026-08-14,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,Credit Card,Pune,Female,45
+ORD00044,CUST0482,2026-11-18,Electronics,Mouse,3,600,0.2,1440.0,1044.0,Delivered,Credit Card,Jaipur,Male,22
+ORD00045,CUST0154,2026-06-04,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,Debit Card,Chennai,Male,43
+ORD00046,CUST0195,2026-11-25,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Credit Card,Ahmedabad,Other,37
+ORD00047,CUST0221,2026-08-17,Beauty,Sunscreen,2,550,0.1,990.0,638.0,Delivered,Net Banking,Jaipur,Male,46
+ORD00048,CUST0146,2026-06-12,Beauty,Moisturizer,1,650,0.05,617.5,377.0,Delivered,Net Banking,Jaipur,Female,33
+ORD00049,CUST0126,2026-05-02,Home & Kitchen,Cookware Set,2,3200,0.05,6080.0,3712.0,Delivered,Net Banking,Mumbai,Male,44
+ORD00050,CUST0125,2025-06-01,Sports,Dumbbells,2,1500,0.15,2550.0,1740.0,Delivered,UPI,Mumbai,Male,32
+ORD00051,CUST0435,2025-05-05,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,Cash on Delivery,Bengaluru,Male,60
+ORD00052,CUST0369,2026-06-01,Sports,Water Bottle,2,400,0.15,680.0,464.0,Delivered,Cash on Delivery,Kolkata,Male,28
+ORD00053,CUST0142,2026-06-18,Beauty,Shampoo,1,300,0.05,285.0,174.0,Delivered,Cash on Delivery,Hyderabad,Male,46
+ORD00054,CUST0277,2025-03-24,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,Credit Card,Bengaluru,Female,42
+ORD00055,CUST0239,2026-03-02,Fashion,Jeans,1,1600,0.15,1360.0,928.0,Delivered,UPI,Hyderabad,Male,42
+ORD00056,CUST0004,2025-12-27,Sports,Yoga Mat,3,800,0.2,1920.0,1392.0,Delivered,Debit Card,Chennai,Male,52
+ORD00057,CUST0224,2026-05-13,Sports,Water Bottle,3,400,0.15,1020.0,696.0,Delivered,UPI,Chennai,Male,60
+ORD00058,CUST0274,2025-01-28,Beauty,Moisturizer,2,650,0.05,1235.0,754.0,Cancelled,Cash on Delivery,Ahmedabad,Other,60
+ORD00059,CUST0094,2025-02-21,Electronics,Headphones,2,1200,0.05,2280.0,1392.0,Delivered,Debit Card,Chennai,Male,31
+ORD00060,CUST0488,2026-03-08,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,Debit Card,Mumbai,Male,19
+ORD00061,CUST0036,2026-10-30,Sports,Yoga Mat,4,800,0.1,2880.0,1856.0,Delivered,UPI,Delhi,Female,30
+ORD00062,CUST0059,2026-08-01,Electronics,Mouse,1,600,0.05,570.0,348.0,Delivered,Credit Card,Lucknow,Other,34
+ORD00063,CUST0084,2025-11-15,Home & Kitchen,Cookware Set,2,3200,0.0,6400.0,3712.0,Delivered,UPI,Ahmedabad,Female,37
+ORD00064,CUST0354,2026-10-05,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Credit Card,Mumbai,Other,37
+ORD00065,CUST0178,2026-06-30,Sports,Yoga Mat,2,800,0.2,1280.0,928.0,Delivered,Cash on Delivery,Jaipur,Female,50
+ORD00066,CUST0492,2026-01-06,Home & Kitchen,Mixer,2,2400,0.15,4080.0,2784.0,Delivered,Cash on Delivery,Bengaluru,Male,29
+ORD00067,CUST0239,2026-03-23,Sports,Football,2,900,0.2,1440.0,1044.0,Delivered,Net Banking,Pune,Male,33
+ORD00068,CUST0292,2026-09-17,Electronics,Speaker,3,1800,0.05,5130.0,3132.0,Delivered,Cash on Delivery,Jaipur,Female,49
+ORD00069,CUST0175,2025-10-14,Home & Kitchen,Cookware Set,1,3200,0.1,2880.0,1856.0,Delivered,Net Banking,Pune,Other,18
+ORD00070,CUST0389,2025-09-04,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Cash on Delivery,Lucknow,Male,19
+ORD00071,CUST0298,2026-01-13,Electronics,Speaker,1,1800,0.05,1710.0,1044.0,Delivered,Cash on Delivery,Kolkata,Other,40
+ORD00072,CUST0129,2025-08-25,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,UPI,Hyderabad,Male,25
+ORD00073,CUST0302,2026-06-22,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Net Banking,Pune,Female,30
+ORD00074,CUST0274,2025-05-10,Home & Kitchen,Cookware Set,1,3200,0.1,2880.0,1856.0,Delivered,Debit Card,Delhi,Female,53
+ORD00075,CUST0007,2026-08-11,Home & Kitchen,Cookware Set,2,3200,0.15,5440.0,3712.0,Delivered,Debit Card,Lucknow,Male,46
+ORD00076,CUST0245,2025-04-27,Home & Kitchen,Cookware Set,4,3200,0.1,11520.0,7424.0,Returned,UPI,Chennai,Male,22
+ORD00077,CUST0044,2025-09-12,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Returned,UPI,Kolkata,Male,56
+ORD00078,CUST0466,2026-03-30,Sports,Water Bottle,1,400,0.2,320.0,232.0,Delivered,Debit Card,Ahmedabad,Male,37
+ORD00079,CUST0107,2026-10-03,Sports,Water Bottle,1,400,0.0,400.0,232.0,Returned,Credit Card,Pune,Other,23
+ORD00080,CUST0210,2026-04-07,Fashion,Jeans,1,1600,0.0,1600.0,928.0,Delivered,Net Banking,Lucknow,Male,20
+ORD00081,CUST0120,2025-09-28,Fashion,Sneakers,2,2200,0.15,3740.0,2552.0,Delivered,Net Banking,Hyderabad,Male,25
+ORD00082,CUST0037,2025-03-03,Sports,Dumbbells,2,1500,0.1,2700.0,1740.0,Delivered,Credit Card,Pune,Other,54
+ORD00083,CUST0483,2025-10-06,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Delivered,Net Banking,Kolkata,Male,46
+ORD00084,CUST0310,2025-09-14,Electronics,Mouse,1,600,0.15,510.0,348.0,Delivered,UPI,Mumbai,Female,54
+ORD00085,CUST0391,2025-06-29,Sports,Yoga Mat,4,800,0.1,2880.0,1856.0,Delivered,Cash on Delivery,Kolkata,Other,46
+ORD00086,CUST0252,2025-04-04,Home & Kitchen,Cookware Set,4,3200,0.15,10880.0,7424.0,Delivered,Cash on Delivery,Jaipur,Male,39
+ORD00087,CUST0254,2025-10-23,Home & Kitchen,Mixer,3,2400,0.1,6480.0,4176.0,Delivered,Cash on Delivery,Kolkata,Female,47
+ORD00088,CUST0207,2026-06-11,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Cancelled,UPI,Kolkata,Male,44
+ORD00089,CUST0321,2026-03-29,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,UPI,Hyderabad,Male,53
+ORD00090,CUST0499,2026-10-08,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Delivered,Net Banking,Hyderabad,Other,28
+ORD00091,CUST0431,2025-04-27,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Cash on Delivery,Mumbai,Other,27
+ORD00092,CUST0248,2026-04-29,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Credit Card,Lucknow,Other,27
+ORD00093,CUST0070,2025-03-13,Beauty,Moisturizer,3,650,0.2,1560.0,1131.0,Delivered,Debit Card,Chennai,Male,50
+ORD00094,CUST0297,2026-11-07,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,Cash on Delivery,Bengaluru,Male,52
+ORD00095,CUST0478,2025-11-26,Beauty,Perfume,1,1400,0.2,1120.0,812.0,Delivered,Credit Card,Hyderabad,Other,42
+ORD00096,CUST0416,2026-01-26,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Cash on Delivery,Bengaluru,Male,20
+ORD00097,CUST0448,2026-03-27,Fashion,Backpack,4,1300,0.1,4680.0,3016.0,Delivered,UPI,Kolkata,Male,18
+ORD00098,CUST0401,2025-09-29,Fashion,Jacket,3,2800,0.05,7980.0,4872.0,Delivered,Debit Card,Ahmedabad,Other,43
+ORD00099,CUST0163,2026-10-04,Electronics,Speaker,3,1800,0.2,4320.0,3132.0,Delivered,Cash on Delivery,Kolkata,Female,57
+ORD00100,CUST0383,2025-04-03,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Cancelled,Cash on Delivery,Mumbai,Other,24
+ORD00101,CUST0408,2025-02-27,Beauty,Moisturizer,2,650,0.0,1300.0,754.0,Delivered,Debit Card,Jaipur,Male,45
+ORD00102,CUST0093,2025-06-24,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,Credit Card,Mumbai,Other,42
+ORD00103,CUST0237,2026-10-16,Sports,Dumbbells,1,1500,0.2,1200.0,870.0,Delivered,Debit Card,Lucknow,Male,60
+ORD00104,CUST0227,2025-12-20,Electronics,Keyboard,3,900,0.2,2160.0,1566.0,Delivered,Net Banking,Pune,Other,45
+ORD00105,CUST0437,2026-05-10,Home & Kitchen,Lamp,2,850,0.05,1615.0,986.0,Cancelled,UPI,Hyderabad,Male,54
+ORD00106,CUST0425,2026-11-06,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Cash on Delivery,Pune,Female,54
+ORD00107,CUST0118,2026-09-14,Electronics,Mouse,2,600,0.1,1080.0,696.0,Delivered,Debit Card,Hyderabad,Other,30
+ORD00108,CUST0463,2026-10-05,Sports,Football,2,900,0.05,1710.0,1044.0,Delivered,UPI,Pune,Male,20
+ORD00109,CUST0168,2026-03-02,Sports,Football,2,900,0.0,1800.0,1044.0,Returned,Credit Card,Hyderabad,Female,52
+ORD00110,CUST0132,2026-05-09,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Debit Card,Jaipur,Female,47
+ORD00111,CUST0371,2026-11-22,Electronics,Smart Watch,2,2500,0.05,4750.0,2900.0,Delivered,Cash on Delivery,Kolkata,Male,23
+ORD00112,CUST0345,2026-11-20,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Debit Card,Ahmedabad,Male,58
+ORD00113,CUST0453,2026-07-29,Home & Kitchen,Mixer,2,2400,0.15,4080.0,2784.0,Delivered,Debit Card,Ahmedabad,Female,59
+ORD00114,CUST0060,2025-05-24,Electronics,Keyboard,3,900,0.1,2430.0,1566.0,Delivered,UPI,Delhi,Male,49
+ORD00115,CUST0233,2026-01-15,Electronics,Headphones,1,1200,0.2,960.0,696.0,Delivered,Net Banking,Chennai,Other,27
+ORD00116,CUST0488,2025-10-14,Beauty,Face Wash,2,350,0.2,560.0,406.0,Delivered,UPI,Jaipur,Female,46
+ORD00117,CUST0189,2026-07-12,Beauty,Moisturizer,3,650,0.0,1950.0,1131.0,Cancelled,Debit Card,Delhi,Male,35
+ORD00118,CUST0109,2026-10-20,Fashion,T-Shirt,3,700,0.15,1785.0,1218.0,Delivered,Net Banking,Delhi,Female,39
+ORD00119,CUST0392,2026-07-22,Fashion,Jeans,2,1600,0.05,3040.0,1856.0,Delivered,Credit Card,Ahmedabad,Female,32
+ORD00120,CUST0440,2025-05-29,Home & Kitchen,Cookware Set,2,3200,0.2,5120.0,3712.0,Delivered,Credit Card,Kolkata,Male,29
+ORD00121,CUST0122,2026-08-26,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Debit Card,Delhi,Female,34
+ORD00122,CUST0033,2026-05-03,Electronics,Smart Watch,2,2500,0.2,4000.0,2900.0,Delivered,Cash on Delivery,Jaipur,Other,55
+ORD00123,CUST0402,2026-11-06,Electronics,Keyboard,1,900,0.2,720.0,522.0,Delivered,Net Banking,Pune,Male,59
+ORD00124,CUST0056,2026-05-18,Electronics,Headphones,4,1200,0.15,4080.0,2784.0,Delivered,Cash on Delivery,Mumbai,Female,38
+ORD00125,CUST0300,2026-07-16,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,Debit Card,Chennai,Other,51
+ORD00126,CUST0360,2025-04-28,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,Net Banking,Hyderabad,Male,46
+ORD00127,CUST0374,2025-04-08,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Debit Card,Chennai,Male,60
+ORD00128,CUST0426,2025-03-29,Home & Kitchen,Bedsheet,3,1100,0.15,2805.0,1914.0,Delivered,UPI,Chennai,Female,41
+ORD00129,CUST0344,2025-05-06,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,Cash on Delivery,Jaipur,Other,45
+ORD00130,CUST0260,2025-08-06,Electronics,Speaker,2,1800,0.1,3240.0,2088.0,Delivered,Credit Card,Lucknow,Female,24
+ORD00131,CUST0414,2026-03-16,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Net Banking,Ahmedabad,Other,59
+ORD00132,CUST0140,2025-11-13,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,Debit Card,Jaipur,Female,29
+ORD00133,CUST0325,2025-02-01,Fashion,Backpack,2,1300,0.0,2600.0,1508.0,Delivered,UPI,Kolkata,Female,42
+ORD00134,CUST0167,2026-08-05,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Net Banking,Mumbai,Female,27
+ORD00135,CUST0339,2026-03-11,Fashion,Backpack,1,1300,0.0,1300.0,754.0,Delivered,Cash on Delivery,Ahmedabad,Male,44
+ORD00136,CUST0057,2025-10-18,Home & Kitchen,Cookware Set,2,3200,0.0,6400.0,3712.0,Delivered,Net Banking,Lucknow,Other,60
+ORD00137,CUST0105,2025-11-05,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Delivered,Credit Card,Bengaluru,Male,36
+ORD00138,CUST0195,2026-06-30,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Credit Card,Kolkata,Other,60
+ORD00139,CUST0236,2025-03-21,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Debit Card,Ahmedabad,Male,54
+ORD00140,CUST0167,2025-06-25,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Net Banking,Lucknow,Other,41
+ORD00141,CUST0206,2026-06-21,Electronics,Keyboard,2,900,0.05,1710.0,1044.0,Delivered,UPI,Chennai,Male,39
+ORD00142,CUST0059,2026-06-28,Fashion,Sneakers,2,2200,0.0,4400.0,2552.0,Delivered,Net Banking,Hyderabad,Male,40
+ORD00143,CUST0309,2025-06-06,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,UPI,Bengaluru,Other,49
+ORD00144,CUST0452,2026-08-02,Beauty,Sunscreen,2,550,0.15,935.0,638.0,Delivered,Net Banking,Jaipur,Other,38
+ORD00145,CUST0408,2025-10-09,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Net Banking,Delhi,Male,50
+ORD00146,CUST0426,2025-10-21,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,UPI,Mumbai,Other,56
+ORD00147,CUST0379,2025-02-12,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Cancelled,Cash on Delivery,Ahmedabad,Other,30
+ORD00148,CUST0231,2025-04-16,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Cancelled,Debit Card,Mumbai,Other,59
+ORD00149,CUST0269,2026-06-20,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Cancelled,Net Banking,Bengaluru,Male,41
+ORD00150,CUST0027,2026-10-09,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Delivered,Debit Card,Mumbai,Male,24
+ORD00151,CUST0171,2025-03-25,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Delivered,Net Banking,Bengaluru,Male,37
+ORD00152,CUST0193,2026-10-21,Beauty,Moisturizer,2,650,0.0,1300.0,754.0,Delivered,Debit Card,Bengaluru,Other,51
+ORD00153,CUST0093,2025-08-08,Electronics,Keyboard,1,900,0.0,900.0,522.0,Delivered,Debit Card,Lucknow,Female,32
+ORD00154,CUST0277,2026-06-24,Fashion,Jeans,1,1600,0.0,1600.0,928.0,Delivered,UPI,Jaipur,Other,26
+ORD00155,CUST0395,2026-10-02,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Credit Card,Lucknow,Female,44
+ORD00156,CUST0384,2026-04-05,Home & Kitchen,Cookware Set,4,3200,0.2,10240.0,7424.0,Delivered,Credit Card,Kolkata,Female,37
+ORD00157,CUST0237,2025-10-16,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Cancelled,Cash on Delivery,Kolkata,Other,44
+ORD00158,CUST0027,2026-10-19,Fashion,Jeans,2,1600,0.05,3040.0,1856.0,Delivered,Cash on Delivery,Jaipur,Other,24
+ORD00159,CUST0464,2026-06-10,Sports,Yoga Mat,1,800,0.05,760.0,464.0,Delivered,Credit Card,Chennai,Female,32
+ORD00160,CUST0258,2026-01-18,Beauty,Perfume,3,1400,0.15,3570.0,2436.0,Delivered,Credit Card,Chennai,Female,41
+ORD00161,CUST0333,2025-12-10,Fashion,T-Shirt,1,700,0.0,700.0,406.0,Delivered,Credit Card,Bengaluru,Female,36
+ORD00162,CUST0003,2025-03-23,Beauty,Moisturizer,2,650,0.15,1105.0,754.0,Delivered,UPI,Pune,Female,27
+ORD00163,CUST0122,2025-11-05,Sports,Water Bottle,1,400,0.0,400.0,232.0,Delivered,UPI,Delhi,Female,44
+ORD00164,CUST0009,2026-10-10,Sports,Running Shoes,1,2600,0.15,2210.0,1508.0,Delivered,Net Banking,Ahmedabad,Female,27
+ORD00165,CUST0214,2025-07-11,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Delivered,UPI,Kolkata,Male,22
+ORD00166,CUST0200,2026-04-27,Sports,Water Bottle,1,400,0.2,320.0,232.0,Delivered,UPI,Chennai,Male,34
+ORD00167,CUST0337,2026-10-06,Electronics,Speaker,2,1800,0.1,3240.0,2088.0,Delivered,UPI,Ahmedabad,Other,39
+ORD00168,CUST0090,2026-04-21,Fashion,T-Shirt,1,700,0.1,630.0,406.0,Delivered,Cash on Delivery,Bengaluru,Female,22
+ORD00169,CUST0454,2025-02-12,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Debit Card,Pune,Other,43
+ORD00170,CUST0442,2025-02-18,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Debit Card,Pune,Female,41
+ORD00171,CUST0096,2026-05-24,Beauty,Shampoo,2,300,0.15,510.0,348.0,Delivered,Cash on Delivery,Jaipur,Other,35
+ORD00172,CUST0093,2026-07-13,Electronics,Keyboard,1,900,0.2,720.0,522.0,Cancelled,Debit Card,Jaipur,Female,23
+ORD00173,CUST0086,2026-03-31,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,Debit Card,Lucknow,Female,40
+ORD00174,CUST0327,2026-02-20,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,Debit Card,Kolkata,Other,28
+ORD00175,CUST0035,2025-08-30,Electronics,Smart Watch,2,2500,0.15,4250.0,2900.0,Delivered,Debit Card,Jaipur,Male,54
+ORD00176,CUST0191,2026-03-31,Electronics,Mouse,1,600,0.15,510.0,348.0,Returned,UPI,Ahmedabad,Female,51
+ORD00177,CUST0059,2025-01-27,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Delivered,Credit Card,Lucknow,Other,42
+ORD00178,CUST0110,2026-09-19,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,Debit Card,Lucknow,Female,25
+ORD00179,CUST0415,2026-11-30,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Cancelled,Debit Card,Jaipur,Other,22
+ORD00180,CUST0365,2026-10-16,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Credit Card,Jaipur,Other,32
+ORD00181,CUST0014,2026-01-05,Electronics,Smart Watch,2,2500,0.05,4750.0,2900.0,Delivered,Net Banking,Ahmedabad,Male,47
+ORD00182,CUST0204,2026-05-06,Sports,Dumbbells,2,1500,0.0,3000.0,1740.0,Delivered,Net Banking,Chennai,Male,54
+ORD00183,CUST0349,2026-06-14,Electronics,Smart Watch,4,2500,0.0,10000.0,5800.0,Delivered,Debit Card,Bengaluru,Other,58
+ORD00184,CUST0467,2025-02-26,Sports,Dumbbells,2,1500,0.05,2850.0,1740.0,Delivered,UPI,Kolkata,Female,37
+ORD00185,CUST0482,2026-06-16,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Delivered,Debit Card,Mumbai,Male,30
+ORD00186,CUST0048,2026-05-30,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Credit Card,Ahmedabad,Other,27
+ORD00187,CUST0474,2026-08-01,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,UPI,Delhi,Female,20
+ORD00188,CUST0328,2025-02-01,Sports,Football,2,900,0.2,1440.0,1044.0,Delivered,Cash on Delivery,Kolkata,Male,59
+ORD00189,CUST0038,2025-03-03,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,Credit Card,Lucknow,Male,48
+ORD00190,CUST0368,2025-11-23,Beauty,Moisturizer,1,650,0.05,617.5,377.0,Delivered,Debit Card,Chennai,Female,41
+ORD00191,CUST0137,2026-04-06,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Credit Card,Bengaluru,Female,21
+ORD00192,CUST0444,2025-06-13,Home & Kitchen,Lamp,3,850,0.15,2167.5,1479.0,Delivered,Debit Card,Ahmedabad,Other,38
+ORD00193,CUST0451,2025-11-12,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,Cash on Delivery,Delhi,Female,43
+ORD00194,CUST0025,2025-02-21,Sports,Running Shoes,4,2600,0.05,9880.0,6032.0,Delivered,Debit Card,Lucknow,Other,59
+ORD00195,CUST0452,2025-09-28,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Debit Card,Chennai,Male,20
+ORD00196,CUST0148,2025-03-17,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Cash on Delivery,Kolkata,Male,53
+ORD00197,CUST0050,2026-02-08,Home & Kitchen,Storage Box,2,500,0.0,1000.0,580.0,Delivered,Debit Card,Jaipur,Other,41
+ORD00198,CUST0024,2025-02-09,Fashion,Jeans,2,1600,0.15,2720.0,1856.0,Delivered,Credit Card,Jaipur,Male,51
+ORD00199,CUST0477,2026-09-20,Beauty,Moisturizer,2,650,0.2,1040.0,754.0,Delivered,Debit Card,Bengaluru,Male,57
+ORD00200,CUST0363,2026-07-31,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Debit Card,Lucknow,Female,41
+ORD00201,CUST0461,2026-10-07,Home & Kitchen,Mixer,4,2400,0.2,7680.0,5568.0,Delivered,UPI,Ahmedabad,Male,34
+ORD00202,CUST0088,2026-06-21,Sports,Water Bottle,1,400,0.0,400.0,232.0,Delivered,Net Banking,Chennai,Female,33
+ORD00203,CUST0226,2025-11-18,Electronics,Mouse,3,600,0.0,1800.0,1044.0,Delivered,Cash on Delivery,Bengaluru,Male,31
+ORD00204,CUST0377,2025-03-05,Beauty,Sunscreen,2,550,0.15,935.0,638.0,Delivered,Credit Card,Kolkata,Female,53
+ORD00205,CUST0236,2026-06-30,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Cancelled,Debit Card,Kolkata,Male,59
+ORD00206,CUST0153,2025-08-19,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Delivered,Debit Card,Pune,Other,31
+ORD00207,CUST0408,2025-10-08,Beauty,Perfume,1,1400,0.2,1120.0,812.0,Returned,Debit Card,Mumbai,Other,52
+ORD00208,CUST0148,2025-03-22,Beauty,Shampoo,2,300,0.05,570.0,348.0,Delivered,Debit Card,Lucknow,Other,34
+ORD00209,CUST0288,2025-10-06,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Credit Card,Mumbai,Other,55
+ORD00210,CUST0120,2025-02-23,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,UPI,Chennai,Male,48
+ORD00211,CUST0081,2026-02-21,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Cancelled,Cash on Delivery,Lucknow,Other,30
+ORD00212,CUST0046,2026-10-30,Home & Kitchen,Bedsheet,1,1100,0.0,1100.0,638.0,Returned,Net Banking,Hyderabad,Other,20
+ORD00213,CUST0019,2026-02-11,Fashion,Jacket,3,2800,0.05,7980.0,4872.0,Returned,Cash on Delivery,Bengaluru,Other,36
+ORD00214,CUST0172,2025-10-19,Electronics,Headphones,1,1200,0.2,960.0,696.0,Delivered,Cash on Delivery,Kolkata,Other,49
+ORD00215,CUST0170,2025-06-16,Fashion,Backpack,1,1300,0.05,1235.0,754.0,Delivered,Cash on Delivery,Pune,Other,29
+ORD00216,CUST0099,2025-06-29,Electronics,Speaker,2,1800,0.2,2880.0,2088.0,Delivered,Net Banking,Chennai,Male,50
+ORD00217,CUST0072,2026-05-04,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Debit Card,Hyderabad,Female,34
+ORD00218,CUST0155,2026-08-20,Beauty,Moisturizer,1,650,0.1,585.0,377.0,Cancelled,Net Banking,Delhi,Male,59
+ORD00219,CUST0082,2026-02-20,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Net Banking,Pune,Other,25
+ORD00220,CUST0245,2025-06-06,Home & Kitchen,Bedsheet,2,1100,0.05,2090.0,1276.0,Cancelled,Cash on Delivery,Ahmedabad,Male,44
+ORD00221,CUST0349,2026-09-03,Sports,Running Shoes,2,2600,0.05,4940.0,3016.0,Delivered,UPI,Kolkata,Male,51
+ORD00222,CUST0281,2026-06-02,Home & Kitchen,Mixer,3,2400,0.0,7200.0,4176.0,Delivered,Credit Card,Ahmedabad,Other,27
+ORD00223,CUST0106,2026-08-21,Fashion,Sneakers,3,2200,0.15,5610.0,3828.0,Delivered,Cash on Delivery,Mumbai,Other,46
+ORD00224,CUST0030,2026-07-27,Electronics,Keyboard,1,900,0.15,765.0,522.0,Delivered,Cash on Delivery,Pune,Other,19
+ORD00225,CUST0024,2026-03-10,Beauty,Perfume,2,1400,0.05,2660.0,1624.0,Delivered,Debit Card,Mumbai,Other,21
+ORD00226,CUST0070,2026-10-19,Electronics,Keyboard,1,900,0.15,765.0,522.0,Delivered,Cash on Delivery,Jaipur,Male,46
+ORD00227,CUST0441,2025-12-23,Beauty,Shampoo,1,300,0.2,240.0,174.0,Delivered,UPI,Bengaluru,Other,43
+ORD00228,CUST0388,2025-01-24,Sports,Dumbbells,2,1500,0.05,2850.0,1740.0,Delivered,Debit Card,Lucknow,Other,52
+ORD00229,CUST0178,2025-06-08,Beauty,Sunscreen,1,550,0.05,522.5,319.0,Delivered,Debit Card,Hyderabad,Other,25
+ORD00230,CUST0035,2025-04-14,Electronics,Keyboard,2,900,0.0,1800.0,1044.0,Delivered,Net Banking,Delhi,Male,56
+ORD00231,CUST0277,2025-08-11,Electronics,Smart Watch,2,2500,0.15,4250.0,2900.0,Delivered,UPI,Bengaluru,Other,36
+ORD00232,CUST0420,2025-11-25,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,Credit Card,Pune,Female,60
+ORD00233,CUST0486,2026-08-29,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,Credit Card,Chennai,Other,49
+ORD00234,CUST0164,2026-03-03,Electronics,Speaker,3,1800,0.15,4590.0,3132.0,Delivered,Cash on Delivery,Bengaluru,Male,42
+ORD00235,CUST0363,2025-05-28,Fashion,Backpack,1,1300,0.05,1235.0,754.0,Delivered,Cash on Delivery,Delhi,Other,44
+ORD00236,CUST0105,2025-12-05,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,UPI,Lucknow,Male,23
+ORD00237,CUST0309,2025-02-10,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,UPI,Hyderabad,Other,60
+ORD00238,CUST0466,2025-01-16,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,Credit Card,Hyderabad,Other,25
+ORD00239,CUST0123,2026-07-20,Beauty,Moisturizer,2,650,0.05,1235.0,754.0,Delivered,Debit Card,Pune,Male,47
+ORD00240,CUST0255,2026-04-23,Sports,Football,1,900,0.1,810.0,522.0,Delivered,UPI,Lucknow,Male,31
+ORD00241,CUST0380,2025-05-30,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,UPI,Pune,Other,55
+ORD00242,CUST0195,2026-08-07,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Credit Card,Lucknow,Other,59
+ORD00243,CUST0329,2026-05-18,Home & Kitchen,Bedsheet,2,1100,0.15,1870.0,1276.0,Cancelled,Cash on Delivery,Bengaluru,Other,40
+ORD00244,CUST0456,2026-07-10,Fashion,Jeans,2,1600,0.15,2720.0,1856.0,Delivered,UPI,Kolkata,Female,22
+ORD00245,CUST0078,2025-01-10,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Credit Card,Kolkata,Male,41
+ORD00246,CUST0338,2026-05-15,Electronics,Mouse,2,600,0.2,960.0,696.0,Returned,UPI,Delhi,Other,53
+ORD00247,CUST0147,2025-01-18,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Net Banking,Chennai,Female,24
+ORD00248,CUST0130,2025-12-29,Electronics,Mouse,1,600,0.05,570.0,348.0,Delivered,Debit Card,Chennai,Female,41
+ORD00249,CUST0424,2025-03-24,Beauty,Shampoo,1,300,0.05,285.0,174.0,Delivered,UPI,Mumbai,Male,42
+ORD00250,CUST0043,2026-05-27,Beauty,Sunscreen,1,550,0.0,550.0,319.0,Delivered,Cash on Delivery,Jaipur,Other,24
+ORD00251,CUST0024,2025-03-18,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Debit Card,Kolkata,Other,60
+ORD00252,CUST0107,2026-08-25,Electronics,Smart Watch,3,2500,0.1,6750.0,4350.0,Delivered,Credit Card,Chennai,Female,37
+ORD00253,CUST0277,2025-12-06,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Delivered,Cash on Delivery,Bengaluru,Other,23
+ORD00254,CUST0039,2025-12-15,Sports,Football,1,900,0.15,765.0,522.0,Delivered,Net Banking,Ahmedabad,Other,43
+ORD00255,CUST0183,2026-07-21,Home & Kitchen,Mixer,2,2400,0.15,4080.0,2784.0,Delivered,Cash on Delivery,Chennai,Female,55
+ORD00256,CUST0366,2025-03-17,Beauty,Face Wash,2,350,0.1,630.0,406.0,Delivered,UPI,Pune,Female,42
+ORD00257,CUST0483,2025-11-12,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,Cash on Delivery,Jaipur,Male,24
+ORD00258,CUST0263,2026-02-22,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,UPI,Delhi,Female,40
+ORD00259,CUST0007,2025-10-26,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,Cash on Delivery,Chennai,Female,53
+ORD00260,CUST0138,2025-11-05,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Delivered,Debit Card,Lucknow,Female,22
+ORD00261,CUST0040,2026-01-05,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Debit Card,Hyderabad,Other,58
+ORD00262,CUST0156,2025-01-07,Beauty,Sunscreen,2,550,0.15,935.0,638.0,Delivered,Cash on Delivery,Jaipur,Other,42
+ORD00263,CUST0165,2026-09-10,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Delivered,Credit Card,Lucknow,Male,29
+ORD00264,CUST0401,2025-09-06,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Cancelled,Debit Card,Chennai,Male,43
+ORD00265,CUST0280,2025-07-04,Home & Kitchen,Mixer,3,2400,0.05,6840.0,4176.0,Delivered,Net Banking,Delhi,Other,47
+ORD00266,CUST0408,2026-02-23,Fashion,Jacket,2,2800,0.0,5600.0,3248.0,Delivered,Cash on Delivery,Bengaluru,Other,37
+ORD00267,CUST0038,2026-04-05,Fashion,Sneakers,2,2200,0.15,3740.0,2552.0,Delivered,Net Banking,Lucknow,Other,43
+ORD00268,CUST0405,2026-01-04,Sports,Water Bottle,3,400,0.15,1020.0,696.0,Delivered,Net Banking,Ahmedabad,Other,23
+ORD00269,CUST0314,2025-02-15,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Delivered,Net Banking,Chennai,Male,45
+ORD00270,CUST0266,2026-07-26,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Net Banking,Ahmedabad,Female,46
+ORD00271,CUST0078,2025-12-20,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Delivered,UPI,Lucknow,Female,36
+ORD00272,CUST0176,2026-04-12,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Credit Card,Kolkata,Male,40
+ORD00273,CUST0154,2025-02-15,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,UPI,Delhi,Male,59
+ORD00274,CUST0283,2025-06-13,Electronics,Smart Watch,3,2500,0.05,7125.0,4350.0,Delivered,Debit Card,Kolkata,Male,47
+ORD00275,CUST0222,2026-02-10,Fashion,Jacket,2,2800,0.05,5320.0,3248.0,Delivered,UPI,Ahmedabad,Female,46
+ORD00276,CUST0386,2025-03-06,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Net Banking,Mumbai,Other,29
+ORD00277,CUST0442,2026-05-17,Home & Kitchen,Bedsheet,1,1100,0.0,1100.0,638.0,Delivered,Net Banking,Jaipur,Other,42
+ORD00278,CUST0235,2026-09-25,Sports,Running Shoes,2,2600,0.1,4680.0,3016.0,Delivered,Credit Card,Pune,Other,55
+ORD00279,CUST0094,2026-01-18,Electronics,Smart Watch,1,2500,0.05,2375.0,1450.0,Delivered,Credit Card,Kolkata,Male,44
+ORD00280,CUST0326,2026-07-05,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Credit Card,Kolkata,Female,49
+ORD00281,CUST0444,2026-01-03,Home & Kitchen,Cookware Set,1,3200,0.15,2720.0,1856.0,Delivered,UPI,Lucknow,Female,30
+ORD00282,CUST0252,2026-03-02,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,Cash on Delivery,Lucknow,Female,23
+ORD00283,CUST0141,2025-08-19,Sports,Yoga Mat,2,800,0.05,1520.0,928.0,Delivered,Net Banking,Pune,Female,47
+ORD00284,CUST0138,2026-07-11,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,Debit Card,Kolkata,Female,46
+ORD00285,CUST0335,2025-09-11,Sports,Dumbbells,4,1500,0.0,6000.0,3480.0,Delivered,Debit Card,Delhi,Male,34
+ORD00286,CUST0122,2025-08-03,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Net Banking,Jaipur,Other,57
+ORD00287,CUST0413,2025-03-02,Beauty,Moisturizer,2,650,0.05,1235.0,754.0,Delivered,Net Banking,Jaipur,Other,35
+ORD00288,CUST0137,2026-06-11,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,UPI,Bengaluru,Male,21
+ORD00289,CUST0365,2025-11-26,Home & Kitchen,Cookware Set,2,3200,0.05,6080.0,3712.0,Delivered,Credit Card,Chennai,Male,27
+ORD00290,CUST0325,2025-04-06,Sports,Football,2,900,0.15,1530.0,1044.0,Delivered,Cash on Delivery,Kolkata,Other,35
+ORD00291,CUST0445,2025-04-06,Home & Kitchen,Lamp,3,850,0.1,2295.0,1479.0,Delivered,Cash on Delivery,Jaipur,Female,52
+ORD00292,CUST0166,2025-10-18,Beauty,Moisturizer,4,650,0.05,2470.0,1508.0,Delivered,Debit Card,Kolkata,Other,26
+ORD00293,CUST0321,2026-04-16,Sports,Running Shoes,2,2600,0.0,5200.0,3016.0,Delivered,UPI,Mumbai,Female,46
+ORD00294,CUST0353,2025-05-16,Beauty,Face Wash,4,350,0.15,1190.0,812.0,Delivered,Debit Card,Bengaluru,Male,23
+ORD00295,CUST0321,2025-11-09,Home & Kitchen,Bedsheet,1,1100,0.05,1045.0,638.0,Delivered,Credit Card,Chennai,Other,23
+ORD00296,CUST0116,2026-06-16,Electronics,Headphones,1,1200,0.0,1200.0,696.0,Delivered,Cash on Delivery,Delhi,Female,39
+ORD00297,CUST0197,2025-04-02,Electronics,Keyboard,2,900,0.15,1530.0,1044.0,Delivered,UPI,Mumbai,Male,41
+ORD00298,CUST0347,2025-05-27,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,UPI,Kolkata,Other,18
+ORD00299,CUST0078,2026-02-26,Sports,Dumbbells,1,1500,0.05,1425.0,870.0,Delivered,Net Banking,Lucknow,Female,23
+ORD00300,CUST0180,2026-03-16,Electronics,Smart Watch,2,2500,0.2,4000.0,2900.0,Delivered,Debit Card,Bengaluru,Female,35
+ORD00301,CUST0146,2025-01-28,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,Debit Card,Hyderabad,Other,56
+ORD00302,CUST0402,2025-09-03,Sports,Dumbbells,2,1500,0.1,2700.0,1740.0,Delivered,Cash on Delivery,Chennai,Female,33
+ORD00303,CUST0479,2025-11-21,Beauty,Sunscreen,1,550,0.0,550.0,319.0,Cancelled,Credit Card,Chennai,Other,44
+ORD00304,CUST0395,2025-03-16,Home & Kitchen,Storage Box,2,500,0.15,850.0,580.0,Cancelled,UPI,Ahmedabad,Female,18
+ORD00305,CUST0204,2026-06-03,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Returned,Debit Card,Kolkata,Male,45
+ORD00306,CUST0143,2025-03-27,Beauty,Face Wash,2,350,0.2,560.0,406.0,Delivered,Debit Card,Mumbai,Other,31
+ORD00307,CUST0428,2026-10-28,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,UPI,Pune,Other,45
+ORD00308,CUST0314,2026-09-16,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,UPI,Pune,Other,60
+ORD00309,CUST0084,2026-05-24,Fashion,T-Shirt,1,700,0.05,665.0,406.0,Delivered,Debit Card,Kolkata,Other,34
+ORD00310,CUST0061,2025-01-31,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Delivered,Debit Card,Chennai,Male,51
+ORD00311,CUST0255,2026-04-12,Electronics,Speaker,2,1800,0.2,2880.0,2088.0,Delivered,Net Banking,Jaipur,Female,49
+ORD00312,CUST0458,2026-08-11,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,UPI,Hyderabad,Other,50
+ORD00313,CUST0242,2026-01-08,Electronics,Headphones,3,1200,0.0,3600.0,2088.0,Delivered,Cash on Delivery,Bengaluru,Female,20
+ORD00314,CUST0369,2025-11-24,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Debit Card,Mumbai,Other,41
+ORD00315,CUST0412,2026-06-13,Electronics,Mouse,2,600,0.0,1200.0,696.0,Delivered,UPI,Chennai,Female,47
+ORD00316,CUST0189,2025-07-25,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,Debit Card,Ahmedabad,Male,57
+ORD00317,CUST0398,2025-07-20,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Cancelled,Net Banking,Hyderabad,Female,18
+ORD00318,CUST0356,2025-01-10,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Debit Card,Delhi,Other,42
+ORD00319,CUST0493,2025-03-03,Home & Kitchen,Mixer,1,2400,0.05,2280.0,1392.0,Delivered,Credit Card,Pune,Female,20
+ORD00320,CUST0383,2025-03-28,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Net Banking,Mumbai,Other,26
+ORD00321,CUST0494,2025-05-14,Beauty,Face Wash,2,350,0.0,700.0,406.0,Delivered,Credit Card,Pune,Male,38
+ORD00322,CUST0484,2025-07-27,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Credit Card,Ahmedabad,Female,27
+ORD00323,CUST0275,2026-01-02,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,Credit Card,Lucknow,Male,47
+ORD00324,CUST0357,2026-09-10,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,UPI,Hyderabad,Male,27
+ORD00325,CUST0347,2025-11-03,Electronics,Smart Watch,4,2500,0.15,8500.0,5800.0,Delivered,Debit Card,Bengaluru,Female,43
+ORD00326,CUST0053,2025-05-24,Beauty,Sunscreen,2,550,0.05,1045.0,638.0,Delivered,UPI,Delhi,Female,32
+ORD00327,CUST0481,2026-10-23,Fashion,Jeans,2,1600,0.1,2880.0,1856.0,Delivered,UPI,Ahmedabad,Other,34
+ORD00328,CUST0228,2025-05-12,Electronics,Headphones,4,1200,0.05,4560.0,2784.0,Returned,UPI,Jaipur,Female,20
+ORD00329,CUST0371,2026-02-09,Beauty,Face Wash,1,350,0.2,280.0,203.0,Delivered,Cash on Delivery,Delhi,Male,45
+ORD00330,CUST0229,2025-06-02,Fashion,Sneakers,1,2200,0.05,2090.0,1276.0,Delivered,UPI,Ahmedabad,Other,57
+ORD00331,CUST0045,2025-10-14,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Delivered,Cash on Delivery,Bengaluru,Male,30
+ORD00332,CUST0196,2026-01-03,Sports,Dumbbells,2,1500,0.2,2400.0,1740.0,Delivered,Cash on Delivery,Kolkata,Male,40
+ORD00333,CUST0164,2026-09-04,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Credit Card,Delhi,Male,21
+ORD00334,CUST0499,2025-06-13,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Cancelled,UPI,Hyderabad,Other,33
+ORD00335,CUST0486,2025-08-13,Home & Kitchen,Storage Box,2,500,0.0,1000.0,580.0,Delivered,Net Banking,Chennai,Male,29
+ORD00336,CUST0015,2025-12-27,Fashion,Jeans,2,1600,0.1,2880.0,1856.0,Returned,Net Banking,Ahmedabad,Female,54
+ORD00337,CUST0047,2025-02-27,Fashion,Jacket,1,2800,0.05,2660.0,1624.0,Delivered,Credit Card,Ahmedabad,Female,19
+ORD00338,CUST0067,2025-12-15,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Delivered,Credit Card,Jaipur,Female,19
+ORD00339,CUST0434,2026-06-23,Fashion,Backpack,2,1300,0.05,2470.0,1508.0,Delivered,Debit Card,Mumbai,Male,60
+ORD00340,CUST0500,2025-06-11,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,Cash on Delivery,Lucknow,Other,38
+ORD00341,CUST0115,2026-11-13,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,Net Banking,Bengaluru,Male,37
+ORD00342,CUST0486,2026-08-10,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Returned,Cash on Delivery,Ahmedabad,Female,29
+ORD00343,CUST0290,2025-04-17,Sports,Football,3,900,0.2,2160.0,1566.0,Delivered,Cash on Delivery,Bengaluru,Male,22
+ORD00344,CUST0494,2025-04-01,Fashion,Sneakers,4,2200,0.05,8360.0,5104.0,Delivered,Debit Card,Lucknow,Female,34
+ORD00345,CUST0056,2025-01-02,Fashion,Jeans,2,1600,0.1,2880.0,1856.0,Delivered,UPI,Chennai,Male,44
+ORD00346,CUST0193,2025-04-14,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Cash on Delivery,Ahmedabad,Other,32
+ORD00347,CUST0164,2025-09-25,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,UPI,Mumbai,Male,28
+ORD00348,CUST0048,2025-12-13,Beauty,Moisturizer,2,650,0.2,1040.0,754.0,Returned,Net Banking,Ahmedabad,Male,19
+ORD00349,CUST0052,2025-12-06,Beauty,Moisturizer,2,650,0.15,1105.0,754.0,Delivered,Credit Card,Hyderabad,Male,53
+ORD00350,CUST0026,2026-02-07,Sports,Football,2,900,0.1,1620.0,1044.0,Delivered,Net Banking,Kolkata,Male,27
+ORD00351,CUST0339,2026-10-03,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,Net Banking,Lucknow,Female,24
+ORD00352,CUST0243,2025-04-29,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Cancelled,Debit Card,Chennai,Male,49
+ORD00353,CUST0454,2026-01-26,Home & Kitchen,Mixer,2,2400,0.15,4080.0,2784.0,Delivered,Debit Card,Bengaluru,Male,20
+ORD00354,CUST0289,2025-03-05,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Delivered,Credit Card,Mumbai,Female,60
+ORD00355,CUST0032,2026-02-01,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Net Banking,Chennai,Other,48
+ORD00356,CUST0438,2025-02-05,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,Net Banking,Ahmedabad,Other,54
+ORD00357,CUST0086,2025-08-05,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Credit Card,Bengaluru,Female,45
+ORD00358,CUST0133,2025-11-24,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,UPI,Mumbai,Male,53
+ORD00359,CUST0470,2025-01-13,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,Net Banking,Ahmedabad,Other,44
+ORD00360,CUST0389,2025-04-13,Electronics,Keyboard,1,900,0.2,720.0,522.0,Delivered,UPI,Ahmedabad,Female,36
+ORD00361,CUST0249,2026-08-09,Sports,Football,3,900,0.1,2430.0,1566.0,Delivered,Net Banking,Lucknow,Female,29
+ORD00362,CUST0206,2025-02-09,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Delivered,Cash on Delivery,Jaipur,Other,33
+ORD00363,CUST0419,2025-11-07,Electronics,Keyboard,3,900,0.1,2430.0,1566.0,Delivered,Debit Card,Pune,Male,24
+ORD00364,CUST0165,2025-10-03,Fashion,Jeans,1,1600,0.15,1360.0,928.0,Delivered,Cash on Delivery,Ahmedabad,Other,23
+ORD00365,CUST0389,2026-06-13,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Debit Card,Delhi,Other,28
+ORD00366,CUST0436,2026-06-21,Electronics,Speaker,2,1800,0.15,3060.0,2088.0,Delivered,Net Banking,Delhi,Female,30
+ORD00367,CUST0185,2025-07-23,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,Debit Card,Jaipur,Male,50
+ORD00368,CUST0305,2026-04-02,Beauty,Face Wash,2,350,0.05,665.0,406.0,Delivered,Credit Card,Lucknow,Other,53
+ORD00369,CUST0353,2025-04-03,Home & Kitchen,Bedsheet,1,1100,0.1,990.0,638.0,Delivered,Debit Card,Delhi,Male,21
+ORD00370,CUST0332,2025-08-19,Fashion,Backpack,2,1300,0.05,2470.0,1508.0,Delivered,Credit Card,Pune,Other,44
+ORD00371,CUST0068,2026-10-25,Sports,Yoga Mat,3,800,0.0,2400.0,1392.0,Delivered,Credit Card,Ahmedabad,Female,32
+ORD00372,CUST0364,2026-10-21,Home & Kitchen,Storage Box,2,500,0.1,900.0,580.0,Delivered,Debit Card,Chennai,Male,40
+ORD00373,CUST0423,2026-10-01,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Cash on Delivery,Ahmedabad,Female,18
+ORD00374,CUST0153,2025-04-21,Sports,Football,1,900,0.2,720.0,522.0,Delivered,Cash on Delivery,Mumbai,Male,35
+ORD00375,CUST0265,2025-09-04,Home & Kitchen,Bedsheet,1,1100,0.1,990.0,638.0,Delivered,UPI,Ahmedabad,Male,60
+ORD00376,CUST0133,2026-03-05,Home & Kitchen,Cookware Set,2,3200,0.15,5440.0,3712.0,Cancelled,Cash on Delivery,Chennai,Other,20
+ORD00377,CUST0114,2026-07-02,Sports,Water Bottle,2,400,0.1,720.0,464.0,Delivered,Cash on Delivery,Jaipur,Other,37
+ORD00378,CUST0380,2025-09-22,Fashion,Backpack,1,1300,0.0,1300.0,754.0,Delivered,Net Banking,Bengaluru,Other,39
+ORD00379,CUST0455,2025-12-06,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,Debit Card,Pune,Other,36
+ORD00380,CUST0318,2025-03-14,Beauty,Face Wash,1,350,0.2,280.0,203.0,Delivered,Cash on Delivery,Hyderabad,Other,25
+ORD00381,CUST0078,2025-05-21,Beauty,Sunscreen,1,550,0.0,550.0,319.0,Delivered,Credit Card,Jaipur,Male,54
+ORD00382,CUST0250,2025-12-07,Beauty,Moisturizer,1,650,0.05,617.5,377.0,Delivered,Credit Card,Jaipur,Other,21
+ORD00383,CUST0082,2026-05-17,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,UPI,Bengaluru,Other,45
+ORD00384,CUST0020,2026-07-01,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Credit Card,Jaipur,Female,38
+ORD00385,CUST0128,2025-08-20,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,Debit Card,Pune,Female,24
+ORD00386,CUST0024,2025-11-02,Beauty,Sunscreen,2,550,0.05,1045.0,638.0,Delivered,Debit Card,Lucknow,Other,51
+ORD00387,CUST0462,2026-05-17,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Debit Card,Hyderabad,Female,43
+ORD00388,CUST0012,2026-08-27,Electronics,Smart Watch,1,2500,0.05,2375.0,1450.0,Delivered,Net Banking,Bengaluru,Female,41
+ORD00389,CUST0320,2025-02-19,Electronics,Keyboard,3,900,0.1,2430.0,1566.0,Delivered,Net Banking,Delhi,Other,24
+ORD00390,CUST0064,2026-07-15,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Delivered,Debit Card,Lucknow,Other,27
+ORD00391,CUST0139,2026-09-30,Fashion,T-Shirt,1,700,0.0,700.0,406.0,Delivered,Net Banking,Bengaluru,Male,24
+ORD00392,CUST0255,2025-07-23,Sports,Water Bottle,1,400,0.0,400.0,232.0,Delivered,Net Banking,Hyderabad,Male,51
+ORD00393,CUST0281,2026-05-24,Fashion,Sneakers,2,2200,0.1,3960.0,2552.0,Delivered,Credit Card,Lucknow,Male,33
+ORD00394,CUST0343,2026-05-21,Electronics,Headphones,2,1200,0.0,2400.0,1392.0,Delivered,Credit Card,Mumbai,Other,22
+ORD00395,CUST0152,2025-09-28,Electronics,Speaker,2,1800,0.15,3060.0,2088.0,Cancelled,Cash on Delivery,Delhi,Female,29
+ORD00396,CUST0060,2025-04-08,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,UPI,Delhi,Female,60
+ORD00397,CUST0138,2025-04-06,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Cancelled,Debit Card,Jaipur,Female,25
+ORD00398,CUST0354,2026-05-05,Beauty,Shampoo,4,300,0.1,1080.0,696.0,Delivered,Cash on Delivery,Bengaluru,Female,26
+ORD00399,CUST0292,2026-11-26,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,Cash on Delivery,Bengaluru,Other,42
+ORD00400,CUST0250,2025-04-26,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Delivered,Cash on Delivery,Lucknow,Female,22
+ORD00401,CUST0296,2026-08-02,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,Credit Card,Jaipur,Other,51
+ORD00402,CUST0340,2026-11-24,Sports,Yoga Mat,1,800,0.05,760.0,464.0,Delivered,Cash on Delivery,Bengaluru,Other,57
+ORD00403,CUST0241,2026-05-23,Electronics,Headphones,2,1200,0.05,2280.0,1392.0,Delivered,Credit Card,Mumbai,Male,38
+ORD00404,CUST0282,2026-10-21,Fashion,Sneakers,4,2200,0.0,8800.0,5104.0,Delivered,Cash on Delivery,Chennai,Female,23
+ORD00405,CUST0256,2026-04-03,Beauty,Shampoo,2,300,0.15,510.0,348.0,Delivered,Debit Card,Mumbai,Male,59
+ORD00406,CUST0001,2025-04-04,Electronics,Headphones,1,1200,0.0,1200.0,696.0,Delivered,Net Banking,Ahmedabad,Other,37
+ORD00407,CUST0187,2025-02-25,Sports,Water Bottle,1,400,0.15,340.0,232.0,Cancelled,Credit Card,Lucknow,Male,53
+ORD00408,CUST0059,2025-04-10,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Credit Card,Delhi,Male,40
+ORD00409,CUST0085,2026-05-20,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,Credit Card,Chennai,Female,34
+ORD00410,CUST0423,2025-07-15,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Debit Card,Mumbai,Male,20
+ORD00411,CUST0302,2026-06-01,Sports,Yoga Mat,2,800,0.15,1360.0,928.0,Delivered,Credit Card,Lucknow,Female,51
+ORD00412,CUST0261,2025-07-01,Electronics,Mouse,3,600,0.2,1440.0,1044.0,Delivered,Net Banking,Bengaluru,Other,26
+ORD00413,CUST0259,2026-01-29,Electronics,Keyboard,2,900,0.2,1440.0,1044.0,Returned,Cash on Delivery,Ahmedabad,Other,33
+ORD00414,CUST0069,2025-05-22,Home & Kitchen,Lamp,4,850,0.1,3060.0,1972.0,Delivered,Cash on Delivery,Ahmedabad,Other,50
+ORD00415,CUST0103,2025-08-03,Home & Kitchen,Storage Box,3,500,0.2,1200.0,870.0,Delivered,Net Banking,Pune,Other,40
+ORD00416,CUST0390,2025-12-27,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,Net Banking,Lucknow,Other,54
+ORD00417,CUST0268,2025-04-20,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,UPI,Chennai,Female,21
+ORD00418,CUST0350,2025-09-14,Electronics,Smart Watch,1,2500,0.05,2375.0,1450.0,Cancelled,Credit Card,Delhi,Other,36
+ORD00419,CUST0445,2026-11-23,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Delivered,Net Banking,Hyderabad,Other,59
+ORD00420,CUST0025,2026-01-26,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,Cash on Delivery,Chennai,Other,38
+ORD00421,CUST0445,2026-03-30,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,Credit Card,Jaipur,Other,52
+ORD00422,CUST0091,2025-03-18,Sports,Dumbbells,2,1500,0.05,2850.0,1740.0,Delivered,Credit Card,Bengaluru,Other,50
+ORD00423,CUST0067,2025-06-14,Electronics,Keyboard,1,900,0.1,810.0,522.0,Delivered,Net Banking,Pune,Female,39
+ORD00424,CUST0397,2026-10-03,Beauty,Moisturizer,1,650,0.1,585.0,377.0,Delivered,Net Banking,Pune,Male,54
+ORD00425,CUST0490,2025-07-08,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Net Banking,Mumbai,Other,28
+ORD00426,CUST0453,2025-08-07,Beauty,Sunscreen,1,550,0.0,550.0,319.0,Delivered,Debit Card,Jaipur,Male,36
+ORD00427,CUST0333,2025-01-10,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,UPI,Jaipur,Male,33
+ORD00428,CUST0165,2026-01-26,Sports,Water Bottle,1,400,0.0,400.0,232.0,Delivered,UPI,Chennai,Male,52
+ORD00429,CUST0261,2026-04-02,Home & Kitchen,Mixer,3,2400,0.1,6480.0,4176.0,Delivered,Cash on Delivery,Delhi,Male,59
+ORD00430,CUST0490,2026-07-05,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Net Banking,Delhi,Other,22
+ORD00431,CUST0106,2026-07-05,Fashion,Jeans,3,1600,0.15,4080.0,2784.0,Delivered,Cash on Delivery,Mumbai,Other,27
+ORD00432,CUST0028,2025-07-02,Electronics,Keyboard,2,900,0.0,1800.0,1044.0,Delivered,Debit Card,Kolkata,Female,54
+ORD00433,CUST0222,2025-11-20,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Delivered,UPI,Chennai,Other,25
+ORD00434,CUST0382,2026-08-23,Sports,Yoga Mat,2,800,0.2,1280.0,928.0,Delivered,UPI,Mumbai,Male,50
+ORD00435,CUST0145,2026-03-25,Electronics,Speaker,2,1800,0.1,3240.0,2088.0,Delivered,Cash on Delivery,Chennai,Other,19
+ORD00436,CUST0408,2026-07-13,Beauty,Moisturizer,1,650,0.05,617.5,377.0,Delivered,Debit Card,Bengaluru,Male,59
+ORD00437,CUST0022,2025-01-06,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Delivered,Net Banking,Ahmedabad,Male,52
+ORD00438,CUST0464,2026-10-24,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,Net Banking,Bengaluru,Female,29
+ORD00439,CUST0344,2026-08-04,Fashion,Backpack,2,1300,0.05,2470.0,1508.0,Delivered,UPI,Kolkata,Male,59
+ORD00440,CUST0102,2026-08-18,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,Cash on Delivery,Jaipur,Male,26
+ORD00441,CUST0163,2026-05-13,Fashion,T-Shirt,1,700,0.0,700.0,406.0,Returned,Cash on Delivery,Jaipur,Other,60
+ORD00442,CUST0162,2026-03-15,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Credit Card,Delhi,Male,33
+ORD00443,CUST0376,2025-12-06,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Cash on Delivery,Lucknow,Male,40
+ORD00444,CUST0042,2025-10-15,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Delivered,Credit Card,Kolkata,Female,34
+ORD00445,CUST0417,2026-08-19,Electronics,Headphones,3,1200,0.2,2880.0,2088.0,Delivered,Net Banking,Chennai,Other,31
+ORD00446,CUST0397,2025-06-02,Electronics,Mouse,1,600,0.2,480.0,348.0,Delivered,Debit Card,Chennai,Female,55
+ORD00447,CUST0187,2026-05-30,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,UPI,Hyderabad,Other,28
+ORD00448,CUST0290,2026-11-07,Sports,Dumbbells,1,1500,0.05,1425.0,870.0,Delivered,Credit Card,Lucknow,Male,20
+ORD00449,CUST0022,2026-11-16,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Credit Card,Kolkata,Male,42
+ORD00450,CUST0166,2025-04-16,Beauty,Shampoo,3,300,0.0,900.0,522.0,Cancelled,Net Banking,Pune,Other,34
+ORD00451,CUST0188,2026-08-25,Sports,Water Bottle,1,400,0.15,340.0,232.0,Delivered,UPI,Kolkata,Male,42
+ORD00452,CUST0247,2026-09-11,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,UPI,Kolkata,Female,46
+ORD00453,CUST0096,2025-06-11,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,Debit Card,Ahmedabad,Other,25
+ORD00454,CUST0246,2026-05-06,Fashion,Jacket,2,2800,0.0,5600.0,3248.0,Delivered,Credit Card,Ahmedabad,Female,59
+ORD00455,CUST0083,2025-05-18,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Net Banking,Delhi,Other,27
+ORD00456,CUST0208,2026-09-06,Electronics,Smart Watch,1,2500,0.05,2375.0,1450.0,Delivered,Net Banking,Delhi,Other,60
+ORD00457,CUST0445,2026-05-09,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Cancelled,Credit Card,Hyderabad,Male,56
+ORD00458,CUST0262,2025-09-28,Fashion,Backpack,2,1300,0.05,2470.0,1508.0,Delivered,Credit Card,Jaipur,Male,56
+ORD00459,CUST0009,2025-07-27,Sports,Yoga Mat,1,800,0.15,680.0,464.0,Delivered,Net Banking,Kolkata,Other,44
+ORD00460,CUST0308,2025-02-09,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Returned,Net Banking,Kolkata,Female,23
+ORD00461,CUST0460,2026-11-26,Beauty,Moisturizer,3,650,0.2,1560.0,1131.0,Delivered,Cash on Delivery,Kolkata,Male,41
+ORD00462,CUST0196,2025-12-25,Electronics,Mouse,1,600,0.15,510.0,348.0,Delivered,Net Banking,Ahmedabad,Female,45
+ORD00463,CUST0043,2025-10-18,Fashion,Sneakers,1,2200,0.05,2090.0,1276.0,Returned,Net Banking,Kolkata,Male,34
+ORD00464,CUST0061,2026-06-17,Fashion,T-Shirt,2,700,0.0,1400.0,812.0,Delivered,UPI,Chennai,Other,31
+ORD00465,CUST0300,2025-09-17,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Delivered,Debit Card,Kolkata,Male,54
+ORD00466,CUST0212,2026-07-20,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Net Banking,Lucknow,Female,41
+ORD00467,CUST0397,2026-02-12,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Credit Card,Mumbai,Other,32
+ORD00468,CUST0174,2026-07-18,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Net Banking,Delhi,Female,42
+ORD00469,CUST0223,2025-04-01,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Returned,UPI,Pune,Female,41
+ORD00470,CUST0206,2026-09-21,Electronics,Mouse,1,600,0.15,510.0,348.0,Returned,Net Banking,Pune,Other,56
+ORD00471,CUST0436,2026-11-04,Electronics,Smart Watch,2,2500,0.15,4250.0,2900.0,Delivered,Net Banking,Pune,Female,20
+ORD00472,CUST0346,2025-02-06,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Debit Card,Hyderabad,Other,18
+ORD00473,CUST0203,2026-02-20,Fashion,T-Shirt,4,700,0.15,2380.0,1624.0,Delivered,Net Banking,Hyderabad,Other,18
+ORD00474,CUST0179,2025-12-22,Electronics,Headphones,1,1200,0.2,960.0,696.0,Returned,Debit Card,Hyderabad,Other,30
+ORD00475,CUST0260,2025-04-20,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Net Banking,Mumbai,Other,36
+ORD00476,CUST0417,2026-08-12,Home & Kitchen,Mixer,2,2400,0.1,4320.0,2784.0,Delivered,Debit Card,Lucknow,Male,54
+ORD00477,CUST0460,2026-08-24,Beauty,Moisturizer,2,650,0.15,1105.0,754.0,Delivered,UPI,Lucknow,Female,34
+ORD00478,CUST0118,2025-11-20,Electronics,Keyboard,2,900,0.05,1710.0,1044.0,Delivered,Cash on Delivery,Jaipur,Other,52
+ORD00479,CUST0384,2025-12-17,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,UPI,Kolkata,Female,48
+ORD00480,CUST0485,2025-07-14,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,Cash on Delivery,Hyderabad,Female,33
+ORD00481,CUST0183,2025-06-09,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,UPI,Mumbai,Female,60
+ORD00482,CUST0435,2026-05-09,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Cancelled,Debit Card,Ahmedabad,Male,49
+ORD00483,CUST0114,2026-08-14,Sports,Football,1,900,0.2,720.0,522.0,Delivered,Credit Card,Delhi,Other,45
+ORD00484,CUST0352,2025-06-28,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,Cash on Delivery,Mumbai,Other,51
+ORD00485,CUST0195,2026-08-18,Beauty,Perfume,2,1400,0.0,2800.0,1624.0,Delivered,UPI,Jaipur,Male,57
+ORD00486,CUST0491,2026-09-20,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,Debit Card,Jaipur,Female,49
+ORD00487,CUST0206,2025-10-14,Beauty,Moisturizer,1,650,0.1,585.0,377.0,Delivered,Cash on Delivery,Bengaluru,Other,26
+ORD00488,CUST0285,2026-03-19,Sports,Dumbbells,2,1500,0.1,2700.0,1740.0,Delivered,Cash on Delivery,Hyderabad,Female,27
+ORD00489,CUST0458,2026-10-08,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,Net Banking,Kolkata,Other,38
+ORD00490,CUST0051,2025-06-17,Beauty,Perfume,1,1400,0.2,1120.0,812.0,Delivered,UPI,Hyderabad,Male,48
+ORD00491,CUST0287,2026-07-25,Electronics,Keyboard,2,900,0.1,1620.0,1044.0,Delivered,Debit Card,Jaipur,Female,44
+ORD00492,CUST0295,2026-10-28,Electronics,Speaker,3,1800,0.2,4320.0,3132.0,Delivered,Net Banking,Bengaluru,Male,40
+ORD00493,CUST0196,2026-09-21,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Returned,Debit Card,Lucknow,Other,27
+ORD00494,CUST0435,2025-03-15,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Delivered,UPI,Bengaluru,Male,32
+ORD00495,CUST0203,2025-10-05,Home & Kitchen,Bedsheet,2,1100,0.1,1980.0,1276.0,Delivered,Cash on Delivery,Jaipur,Other,55
+ORD00496,CUST0065,2025-08-29,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Debit Card,Mumbai,Female,28
+ORD00497,CUST0014,2026-02-11,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,Net Banking,Mumbai,Female,34
+ORD00498,CUST0127,2025-10-18,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Cash on Delivery,Bengaluru,Female,51
+ORD00499,CUST0167,2026-05-03,Fashion,T-Shirt,1,700,0.1,630.0,406.0,Delivered,Cash on Delivery,Kolkata,Male,53
+ORD00500,CUST0306,2026-04-13,Beauty,Moisturizer,4,650,0.2,2080.0,1508.0,Delivered,Net Banking,Chennai,Other,58
+ORD00501,CUST0413,2025-04-02,Sports,Football,3,900,0.15,2295.0,1566.0,Delivered,Cash on Delivery,Pune,Male,44
+ORD00502,CUST0389,2025-05-20,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Debit Card,Pune,Male,52
+ORD00503,CUST0393,2026-03-17,Electronics,Keyboard,3,900,0.15,2295.0,1566.0,Delivered,Debit Card,Ahmedabad,Female,18
+ORD00504,CUST0128,2025-06-17,Sports,Football,1,900,0.2,720.0,522.0,Delivered,Cash on Delivery,Chennai,Female,34
+ORD00505,CUST0466,2026-09-20,Electronics,Keyboard,2,900,0.2,1440.0,1044.0,Delivered,Debit Card,Pune,Other,52
+ORD00506,CUST0149,2025-04-24,Home & Kitchen,Lamp,1,850,0.0,850.0,493.0,Delivered,Cash on Delivery,Ahmedabad,Male,35
+ORD00507,CUST0497,2026-07-02,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,UPI,Bengaluru,Female,36
+ORD00508,CUST0078,2025-01-16,Home & Kitchen,Cookware Set,2,3200,0.0,6400.0,3712.0,Delivered,Cash on Delivery,Hyderabad,Male,44
+ORD00509,CUST0017,2025-12-05,Home & Kitchen,Lamp,4,850,0.15,2890.0,1972.0,Delivered,UPI,Bengaluru,Female,35
+ORD00510,CUST0431,2025-09-14,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Cash on Delivery,Delhi,Female,33
+ORD00511,CUST0377,2025-04-07,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Net Banking,Hyderabad,Male,42
+ORD00512,CUST0282,2026-06-18,Home & Kitchen,Bedsheet,1,1100,0.0,1100.0,638.0,Delivered,UPI,Pune,Male,58
+ORD00513,CUST0112,2025-04-26,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Credit Card,Chennai,Male,18
+ORD00514,CUST0005,2025-02-13,Fashion,Sneakers,2,2200,0.15,3740.0,2552.0,Delivered,Net Banking,Lucknow,Other,56
+ORD00515,CUST0047,2026-09-26,Fashion,Sneakers,2,2200,0.05,4180.0,2552.0,Delivered,Debit Card,Delhi,Female,40
+ORD00516,CUST0163,2026-07-26,Fashion,Backpack,2,1300,0.05,2470.0,1508.0,Delivered,Debit Card,Lucknow,Other,30
+ORD00517,CUST0021,2026-05-12,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,Cash on Delivery,Kolkata,Male,52
+ORD00518,CUST0375,2026-04-25,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Debit Card,Ahmedabad,Other,28
+ORD00519,CUST0278,2026-01-11,Electronics,Mouse,1,600,0.1,540.0,348.0,Delivered,Cash on Delivery,Delhi,Other,50
+ORD00520,CUST0398,2026-09-28,Beauty,Moisturizer,3,650,0.2,1560.0,1131.0,Delivered,Credit Card,Jaipur,Other,22
+ORD00521,CUST0079,2026-09-20,Sports,Running Shoes,1,2600,0.15,2210.0,1508.0,Delivered,Debit Card,Jaipur,Male,59
+ORD00522,CUST0481,2025-05-13,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Credit Card,Delhi,Female,24
+ORD00523,CUST0199,2026-11-05,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Cash on Delivery,Kolkata,Other,55
+ORD00524,CUST0007,2025-08-02,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Delivered,Cash on Delivery,Mumbai,Male,58
+ORD00525,CUST0407,2025-03-01,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Net Banking,Pune,Other,20
+ORD00526,CUST0050,2025-04-14,Electronics,Speaker,1,1800,0.05,1710.0,1044.0,Cancelled,Credit Card,Kolkata,Male,30
+ORD00527,CUST0092,2026-07-26,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,Net Banking,Chennai,Other,24
+ORD00528,CUST0086,2025-07-04,Sports,Football,2,900,0.15,1530.0,1044.0,Returned,Net Banking,Chennai,Other,39
+ORD00529,CUST0463,2025-11-19,Fashion,Backpack,4,1300,0.15,4420.0,3016.0,Returned,Net Banking,Jaipur,Male,44
+ORD00530,CUST0193,2026-07-18,Beauty,Perfume,2,1400,0.2,2240.0,1624.0,Delivered,Debit Card,Jaipur,Male,46
+ORD00531,CUST0266,2025-05-19,Beauty,Face Wash,2,350,0.1,630.0,406.0,Delivered,Debit Card,Delhi,Male,32
+ORD00532,CUST0262,2026-07-24,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Returned,Net Banking,Ahmedabad,Female,24
+ORD00533,CUST0456,2026-08-20,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,Credit Card,Hyderabad,Male,37
+ORD00534,CUST0371,2025-11-29,Electronics,Mouse,1,600,0.05,570.0,348.0,Delivered,Cash on Delivery,Bengaluru,Male,54
+ORD00535,CUST0296,2026-01-26,Electronics,Mouse,2,600,0.0,1200.0,696.0,Delivered,UPI,Delhi,Male,40
+ORD00536,CUST0117,2026-10-31,Beauty,Shampoo,3,300,0.0,900.0,522.0,Delivered,Net Banking,Delhi,Other,58
+ORD00537,CUST0290,2025-06-03,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Debit Card,Kolkata,Other,32
+ORD00538,CUST0386,2026-09-02,Fashion,T-Shirt,2,700,0.15,1190.0,812.0,Cancelled,Net Banking,Kolkata,Female,32
+ORD00539,CUST0043,2026-05-03,Beauty,Perfume,2,1400,0.05,2660.0,1624.0,Delivered,Net Banking,Delhi,Other,43
+ORD00540,CUST0067,2025-05-19,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Kolkata,Female,49
+ORD00541,CUST0269,2025-09-10,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Cancelled,Credit Card,Mumbai,Male,45
+ORD00542,CUST0179,2025-07-15,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Debit Card,Jaipur,Other,59
+ORD00543,CUST0412,2026-03-29,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,Net Banking,Bengaluru,Male,20
+ORD00544,CUST0437,2025-03-29,Fashion,Jeans,2,1600,0.05,3040.0,1856.0,Delivered,UPI,Delhi,Female,57
+ORD00545,CUST0242,2025-01-24,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Debit Card,Hyderabad,Other,52
+ORD00546,CUST0319,2025-05-25,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,UPI,Chennai,Other,60
+ORD00547,CUST0405,2026-09-25,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,Debit Card,Delhi,Male,59
+ORD00548,CUST0468,2026-11-07,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Debit Card,Mumbai,Female,36
+ORD00549,CUST0051,2025-11-20,Beauty,Moisturizer,4,650,0.2,2080.0,1508.0,Cancelled,Cash on Delivery,Ahmedabad,Other,23
+ORD00550,CUST0365,2025-01-23,Fashion,Jeans,1,1600,0.15,1360.0,928.0,Delivered,UPI,Hyderabad,Other,37
+ORD00551,CUST0351,2025-12-27,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Delivered,Debit Card,Pune,Female,50
+ORD00552,CUST0418,2025-01-31,Home & Kitchen,Mixer,2,2400,0.15,4080.0,2784.0,Returned,Net Banking,Pune,Female,27
+ORD00553,CUST0267,2026-11-26,Home & Kitchen,Lamp,2,850,0.0,1700.0,986.0,Delivered,Net Banking,Hyderabad,Male,33
+ORD00554,CUST0169,2026-04-05,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Returned,Net Banking,Bengaluru,Female,59
+ORD00555,CUST0159,2026-06-21,Fashion,Backpack,1,1300,0.05,1235.0,754.0,Delivered,Credit Card,Chennai,Female,59
+ORD00556,CUST0369,2025-05-02,Sports,Dumbbells,1,1500,0.2,1200.0,870.0,Delivered,Credit Card,Jaipur,Female,19
+ORD00557,CUST0479,2026-10-15,Home & Kitchen,Lamp,4,850,0.1,3060.0,1972.0,Delivered,Debit Card,Bengaluru,Female,24
+ORD00558,CUST0311,2026-08-04,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,Net Banking,Hyderabad,Other,32
+ORD00559,CUST0434,2026-09-12,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,Cash on Delivery,Jaipur,Female,42
+ORD00560,CUST0210,2025-01-16,Beauty,Shampoo,1,300,0.05,285.0,174.0,Delivered,Debit Card,Chennai,Female,60
+ORD00561,CUST0251,2025-11-29,Fashion,Jeans,1,1600,0.15,1360.0,928.0,Delivered,Cash on Delivery,Hyderabad,Male,43
+ORD00562,CUST0202,2026-09-19,Electronics,Mouse,2,600,0.15,1020.0,696.0,Delivered,Net Banking,Ahmedabad,Other,51
+ORD00563,CUST0022,2025-09-09,Electronics,Mouse,1,600,0.15,510.0,348.0,Delivered,Net Banking,Kolkata,Male,20
+ORD00564,CUST0226,2026-02-12,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,Debit Card,Pune,Male,28
+ORD00565,CUST0463,2025-05-26,Beauty,Perfume,2,1400,0.0,2800.0,1624.0,Delivered,Cash on Delivery,Lucknow,Female,50
+ORD00566,CUST0212,2025-11-28,Electronics,Smart Watch,2,2500,0.2,4000.0,2900.0,Delivered,Cash on Delivery,Delhi,Female,47
+ORD00567,CUST0355,2026-10-27,Sports,Dumbbells,3,1500,0.0,4500.0,2610.0,Delivered,Credit Card,Mumbai,Female,25
+ORD00568,CUST0500,2026-06-08,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,Net Banking,Bengaluru,Male,53
+ORD00569,CUST0338,2025-06-03,Beauty,Face Wash,2,350,0.1,630.0,406.0,Delivered,Credit Card,Bengaluru,Female,21
+ORD00570,CUST0093,2025-05-01,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,Credit Card,Hyderabad,Female,57
+ORD00571,CUST0003,2026-09-15,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Hyderabad,Female,55
+ORD00572,CUST0004,2025-09-08,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Net Banking,Pune,Other,58
+ORD00573,CUST0179,2025-02-07,Sports,Dumbbells,1,1500,0.05,1425.0,870.0,Delivered,Credit Card,Delhi,Other,54
+ORD00574,CUST0214,2025-07-02,Sports,Football,1,900,0.0,900.0,522.0,Delivered,Credit Card,Pune,Other,60
+ORD00575,CUST0384,2026-08-16,Sports,Water Bottle,2,400,0.05,760.0,464.0,Cancelled,Debit Card,Delhi,Female,37
+ORD00576,CUST0432,2026-07-18,Home & Kitchen,Bedsheet,3,1100,0.0,3300.0,1914.0,Delivered,UPI,Pune,Male,26
+ORD00577,CUST0357,2025-08-03,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Net Banking,Delhi,Female,54
+ORD00578,CUST0362,2025-10-22,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Returned,Cash on Delivery,Ahmedabad,Male,34
+ORD00579,CUST0315,2026-07-31,Sports,Water Bottle,4,400,0.1,1440.0,928.0,Returned,Cash on Delivery,Kolkata,Other,58
+ORD00580,CUST0149,2025-07-18,Beauty,Shampoo,2,300,0.2,480.0,348.0,Delivered,UPI,Mumbai,Female,47
+ORD00581,CUST0171,2025-12-25,Electronics,Smart Watch,2,2500,0.15,4250.0,2900.0,Delivered,Net Banking,Hyderabad,Female,58
+ORD00582,CUST0260,2026-07-18,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Debit Card,Delhi,Female,39
+ORD00583,CUST0427,2025-06-29,Home & Kitchen,Lamp,2,850,0.2,1360.0,986.0,Cancelled,Credit Card,Jaipur,Male,48
+ORD00584,CUST0236,2026-07-04,Beauty,Face Wash,2,350,0.15,595.0,406.0,Delivered,Debit Card,Lucknow,Male,21
+ORD00585,CUST0010,2025-08-02,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Net Banking,Jaipur,Male,22
+ORD00586,CUST0321,2026-07-02,Fashion,Sneakers,2,2200,0.1,3960.0,2552.0,Cancelled,Credit Card,Ahmedabad,Other,42
+ORD00587,CUST0162,2025-02-02,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Debit Card,Chennai,Female,49
+ORD00588,CUST0155,2025-06-29,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Delivered,UPI,Jaipur,Female,30
+ORD00589,CUST0079,2025-07-14,Electronics,Keyboard,1,900,0.15,765.0,522.0,Returned,Debit Card,Lucknow,Other,51
+ORD00590,CUST0481,2026-06-13,Home & Kitchen,Bedsheet,1,1100,0.0,1100.0,638.0,Delivered,Credit Card,Hyderabad,Other,20
+ORD00591,CUST0160,2025-02-15,Beauty,Shampoo,2,300,0.2,480.0,348.0,Delivered,Net Banking,Mumbai,Male,47
+ORD00592,CUST0389,2025-11-16,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Credit Card,Jaipur,Female,30
+ORD00593,CUST0140,2025-06-02,Home & Kitchen,Bedsheet,1,1100,0.15,935.0,638.0,Delivered,Credit Card,Pune,Female,18
+ORD00594,CUST0282,2025-11-23,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Debit Card,Bengaluru,Other,36
+ORD00595,CUST0174,2026-07-08,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,Cash on Delivery,Delhi,Female,19
+ORD00596,CUST0201,2025-07-03,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Net Banking,Ahmedabad,Other,46
+ORD00597,CUST0344,2026-07-01,Sports,Football,1,900,0.05,855.0,522.0,Delivered,UPI,Lucknow,Other,26
+ORD00598,CUST0364,2026-04-22,Electronics,Keyboard,1,900,0.1,810.0,522.0,Delivered,Cash on Delivery,Hyderabad,Female,27
+ORD00599,CUST0470,2026-11-13,Sports,Football,3,900,0.15,2295.0,1566.0,Delivered,Debit Card,Jaipur,Male,49
+ORD00600,CUST0434,2025-06-24,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Debit Card,Jaipur,Other,54
+ORD00601,CUST0333,2025-03-14,Fashion,Backpack,1,1300,0.0,1300.0,754.0,Delivered,Debit Card,Kolkata,Male,43
+ORD00602,CUST0499,2026-05-09,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Cash on Delivery,Mumbai,Male,31
+ORD00603,CUST0176,2026-07-12,Sports,Running Shoes,2,2600,0.15,4420.0,3016.0,Delivered,Credit Card,Bengaluru,Other,60
+ORD00604,CUST0238,2025-11-30,Electronics,Mouse,2,600,0.0,1200.0,696.0,Delivered,Net Banking,Mumbai,Male,29
+ORD00605,CUST0306,2026-01-24,Home & Kitchen,Lamp,1,850,0.0,850.0,493.0,Delivered,Debit Card,Lucknow,Other,60
+ORD00606,CUST0463,2026-10-14,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Returned,UPI,Bengaluru,Other,27
+ORD00607,CUST0101,2025-07-30,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Delivered,Debit Card,Pune,Other,37
+ORD00608,CUST0262,2026-02-18,Beauty,Perfume,4,1400,0.2,4480.0,3248.0,Delivered,Credit Card,Pune,Female,41
+ORD00609,CUST0184,2025-04-23,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Debit Card,Delhi,Female,45
+ORD00610,CUST0223,2026-07-13,Sports,Running Shoes,2,2600,0.15,4420.0,3016.0,Delivered,Credit Card,Bengaluru,Male,26
+ORD00611,CUST0079,2025-10-23,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Credit Card,Bengaluru,Female,22
+ORD00612,CUST0500,2025-05-20,Electronics,Smart Watch,2,2500,0.15,4250.0,2900.0,Delivered,UPI,Bengaluru,Other,44
+ORD00613,CUST0261,2026-03-11,Beauty,Sunscreen,3,550,0.2,1320.0,957.0,Delivered,Net Banking,Lucknow,Male,40
+ORD00614,CUST0434,2025-08-31,Fashion,Jeans,1,1600,0.0,1600.0,928.0,Delivered,Net Banking,Pune,Male,52
+ORD00615,CUST0361,2026-01-13,Sports,Football,1,900,0.0,900.0,522.0,Delivered,UPI,Ahmedabad,Male,23
+ORD00616,CUST0041,2026-06-20,Fashion,Backpack,4,1300,0.1,4680.0,3016.0,Delivered,Net Banking,Mumbai,Female,48
+ORD00617,CUST0463,2025-12-18,Electronics,Mouse,2,600,0.1,1080.0,696.0,Delivered,Net Banking,Delhi,Male,47
+ORD00618,CUST0492,2025-10-29,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,Debit Card,Bengaluru,Female,56
+ORD00619,CUST0294,2025-02-22,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Debit Card,Ahmedabad,Female,36
+ORD00620,CUST0143,2025-09-16,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Credit Card,Ahmedabad,Male,35
+ORD00621,CUST0303,2025-06-04,Home & Kitchen,Mixer,2,2400,0.2,3840.0,2784.0,Delivered,Cash on Delivery,Jaipur,Female,34
+ORD00622,CUST0176,2025-03-28,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Credit Card,Ahmedabad,Female,49
+ORD00623,CUST0086,2025-08-04,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Net Banking,Jaipur,Female,59
+ORD00624,CUST0155,2026-05-03,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Net Banking,Hyderabad,Male,42
+ORD00625,CUST0475,2026-04-05,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,Cash on Delivery,Jaipur,Other,20
+ORD00626,CUST0334,2025-10-07,Electronics,Mouse,2,600,0.15,1020.0,696.0,Delivered,Debit Card,Pune,Male,24
+ORD00627,CUST0302,2025-07-19,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Delivered,Net Banking,Jaipur,Other,29
+ORD00628,CUST0007,2026-02-26,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,UPI,Kolkata,Female,46
+ORD00629,CUST0013,2026-09-27,Home & Kitchen,Cookware Set,2,3200,0.1,5760.0,3712.0,Delivered,UPI,Delhi,Other,60
+ORD00630,CUST0310,2025-05-14,Fashion,Backpack,2,1300,0.0,2600.0,1508.0,Delivered,Cash on Delivery,Ahmedabad,Female,25
+ORD00631,CUST0473,2025-10-11,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Cash on Delivery,Jaipur,Male,28
+ORD00632,CUST0031,2025-09-22,Electronics,Speaker,2,1800,0.15,3060.0,2088.0,Delivered,Debit Card,Bengaluru,Male,22
+ORD00633,CUST0056,2025-05-28,Beauty,Moisturizer,2,650,0.05,1235.0,754.0,Delivered,Net Banking,Chennai,Female,57
+ORD00634,CUST0037,2026-08-09,Electronics,Keyboard,2,900,0.0,1800.0,1044.0,Delivered,Debit Card,Lucknow,Female,49
+ORD00635,CUST0359,2025-12-04,Fashion,T-Shirt,3,700,0.15,1785.0,1218.0,Delivered,Cash on Delivery,Ahmedabad,Female,50
+ORD00636,CUST0002,2026-01-29,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Cash on Delivery,Mumbai,Other,52
+ORD00637,CUST0491,2026-10-25,Home & Kitchen,Bedsheet,2,1100,0.15,1870.0,1276.0,Delivered,UPI,Jaipur,Other,39
+ORD00638,CUST0091,2026-07-22,Electronics,Keyboard,2,900,0.1,1620.0,1044.0,Delivered,UPI,Chennai,Other,30
+ORD00639,CUST0454,2026-10-10,Home & Kitchen,Lamp,3,850,0.1,2295.0,1479.0,Delivered,Cash on Delivery,Hyderabad,Female,20
+ORD00640,CUST0200,2025-03-06,Fashion,T-Shirt,2,700,0.2,1120.0,812.0,Delivered,Net Banking,Pune,Male,52
+ORD00641,CUST0370,2025-02-13,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Cash on Delivery,Mumbai,Female,59
+ORD00642,CUST0297,2025-08-27,Sports,Running Shoes,3,2600,0.2,6240.0,4524.0,Delivered,UPI,Delhi,Other,27
+ORD00643,CUST0360,2026-10-27,Beauty,Face Wash,1,350,0.2,280.0,203.0,Delivered,Credit Card,Delhi,Female,58
+ORD00644,CUST0088,2026-08-29,Electronics,Speaker,2,1800,0.0,3600.0,2088.0,Delivered,UPI,Mumbai,Female,49
+ORD00645,CUST0416,2026-11-26,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Cash on Delivery,Jaipur,Female,54
+ORD00646,CUST0304,2025-06-27,Sports,Dumbbells,1,1500,0.05,1425.0,870.0,Delivered,Debit Card,Mumbai,Female,35
+ORD00647,CUST0225,2025-09-07,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Net Banking,Delhi,Female,24
+ORD00648,CUST0042,2025-01-07,Sports,Running Shoes,2,2600,0.0,5200.0,3016.0,Delivered,UPI,Bengaluru,Female,59
+ORD00649,CUST0106,2025-05-27,Sports,Football,1,900,0.15,765.0,522.0,Delivered,Debit Card,Kolkata,Male,44
+ORD00650,CUST0368,2026-05-27,Fashion,Jeans,2,1600,0.0,3200.0,1856.0,Delivered,Net Banking,Mumbai,Other,37
+ORD00651,CUST0272,2025-04-08,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Delivered,Net Banking,Jaipur,Other,50
+ORD00652,CUST0100,2025-04-26,Fashion,Jacket,2,2800,0.05,5320.0,3248.0,Delivered,Credit Card,Lucknow,Male,29
+ORD00653,CUST0223,2025-09-15,Fashion,T-Shirt,1,700,0.1,630.0,406.0,Delivered,Debit Card,Ahmedabad,Male,20
+ORD00654,CUST0015,2026-05-12,Electronics,Headphones,3,1200,0.05,3420.0,2088.0,Delivered,Net Banking,Mumbai,Female,33
+ORD00655,CUST0347,2025-11-30,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,Credit Card,Mumbai,Male,32
+ORD00656,CUST0113,2025-03-17,Electronics,Smart Watch,2,2500,0.05,4750.0,2900.0,Delivered,Cash on Delivery,Ahmedabad,Male,21
+ORD00657,CUST0199,2026-01-18,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Credit Card,Lucknow,Other,30
+ORD00658,CUST0292,2025-03-03,Home & Kitchen,Bedsheet,1,1100,0.05,1045.0,638.0,Delivered,Debit Card,Bengaluru,Female,47
+ORD00659,CUST0152,2026-09-11,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Credit Card,Ahmedabad,Female,54
+ORD00660,CUST0111,2026-08-29,Sports,Dumbbells,1,1500,0.2,1200.0,870.0,Delivered,Cash on Delivery,Lucknow,Male,18
+ORD00661,CUST0457,2026-08-29,Beauty,Moisturizer,1,650,0.15,552.5,377.0,Delivered,Credit Card,Ahmedabad,Female,44
+ORD00662,CUST0272,2026-02-08,Electronics,Headphones,4,1200,0.2,3840.0,2784.0,Delivered,Cash on Delivery,Mumbai,Male,49
+ORD00663,CUST0209,2025-08-12,Fashion,T-Shirt,1,700,0.0,700.0,406.0,Delivered,Credit Card,Jaipur,Male,33
+ORD00664,CUST0236,2026-08-08,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Net Banking,Delhi,Male,47
+ORD00665,CUST0361,2026-10-11,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,UPI,Mumbai,Male,39
+ORD00666,CUST0314,2026-07-10,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,Net Banking,Hyderabad,Other,23
+ORD00667,CUST0466,2026-11-22,Sports,Football,2,900,0.0,1800.0,1044.0,Delivered,Debit Card,Delhi,Female,42
+ORD00668,CUST0332,2026-07-27,Home & Kitchen,Lamp,2,850,0.1,1530.0,986.0,Delivered,UPI,Kolkata,Other,31
+ORD00669,CUST0378,2026-08-18,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Credit Card,Hyderabad,Male,40
+ORD00670,CUST0191,2025-12-20,Home & Kitchen,Storage Box,2,500,0.1,900.0,580.0,Delivered,Cash on Delivery,Lucknow,Other,51
+ORD00671,CUST0232,2026-09-28,Electronics,Keyboard,2,900,0.2,1440.0,1044.0,Returned,Debit Card,Mumbai,Female,47
+ORD00672,CUST0490,2025-03-20,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,UPI,Bengaluru,Male,25
+ORD00673,CUST0322,2025-01-24,Fashion,Jacket,1,2800,0.05,2660.0,1624.0,Delivered,Debit Card,Chennai,Other,52
+ORD00674,CUST0011,2025-10-26,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Credit Card,Mumbai,Female,32
+ORD00675,CUST0403,2025-12-01,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Cash on Delivery,Ahmedabad,Other,51
+ORD00676,CUST0405,2025-11-10,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Delivered,Credit Card,Pune,Female,48
+ORD00677,CUST0146,2026-04-12,Home & Kitchen,Bedsheet,2,1100,0.0,2200.0,1276.0,Delivered,Credit Card,Ahmedabad,Female,52
+ORD00678,CUST0060,2025-02-12,Home & Kitchen,Cookware Set,4,3200,0.05,12160.0,7424.0,Delivered,Debit Card,Ahmedabad,Female,46
+ORD00679,CUST0341,2025-11-21,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Delivered,Debit Card,Bengaluru,Male,46
+ORD00680,CUST0208,2026-05-27,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Returned,Credit Card,Lucknow,Male,27
+ORD00681,CUST0152,2026-05-01,Electronics,Mouse,4,600,0.1,2160.0,1392.0,Delivered,Debit Card,Ahmedabad,Other,27
+ORD00682,CUST0461,2025-02-11,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,Credit Card,Kolkata,Female,37
+ORD00683,CUST0048,2025-12-01,Electronics,Keyboard,2,900,0.05,1710.0,1044.0,Delivered,UPI,Ahmedabad,Other,30
+ORD00684,CUST0043,2026-07-06,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Cash on Delivery,Mumbai,Other,43
+ORD00685,CUST0029,2026-11-14,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Debit Card,Chennai,Female,45
+ORD00686,CUST0158,2026-04-02,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Delivered,Net Banking,Mumbai,Female,46
+ORD00687,CUST0213,2025-05-23,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Net Banking,Ahmedabad,Female,27
+ORD00688,CUST0034,2026-08-28,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Cancelled,Cash on Delivery,Mumbai,Female,44
+ORD00689,CUST0387,2025-05-21,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,Credit Card,Bengaluru,Male,36
+ORD00690,CUST0156,2026-05-21,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,Net Banking,Lucknow,Female,19
+ORD00691,CUST0341,2025-10-22,Electronics,Smart Watch,1,2500,0.15,2125.0,1450.0,Delivered,Cash on Delivery,Bengaluru,Male,59
+ORD00692,CUST0497,2025-03-10,Fashion,T-Shirt,1,700,0.1,630.0,406.0,Delivered,Net Banking,Jaipur,Other,48
+ORD00693,CUST0419,2025-05-03,Sports,Running Shoes,3,2600,0.15,6630.0,4524.0,Cancelled,Debit Card,Kolkata,Other,54
+ORD00694,CUST0237,2025-05-19,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,Debit Card,Bengaluru,Female,35
+ORD00695,CUST0150,2026-06-27,Home & Kitchen,Lamp,2,850,0.1,1530.0,986.0,Delivered,UPI,Kolkata,Female,58
+ORD00696,CUST0447,2025-11-20,Fashion,T-Shirt,2,700,0.05,1330.0,812.0,Delivered,Debit Card,Pune,Other,41
+ORD00697,CUST0266,2025-10-16,Electronics,Mouse,2,600,0.05,1140.0,696.0,Delivered,Debit Card,Lucknow,Male,39
+ORD00698,CUST0097,2026-07-27,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,Net Banking,Kolkata,Other,53
+ORD00699,CUST0068,2025-01-18,Electronics,Keyboard,1,900,0.0,900.0,522.0,Delivered,Cash on Delivery,Jaipur,Male,41
+ORD00700,CUST0497,2025-12-17,Fashion,Jacket,3,2800,0.2,6720.0,4872.0,Delivered,Credit Card,Pune,Female,25
+ORD00701,CUST0158,2025-05-09,Fashion,Jeans,3,1600,0.05,4560.0,2784.0,Delivered,Credit Card,Bengaluru,Female,45
+ORD00702,CUST0022,2025-07-21,Electronics,Headphones,1,1200,0.15,1020.0,696.0,Delivered,UPI,Delhi,Other,50
+ORD00703,CUST0155,2026-11-15,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,UPI,Mumbai,Female,56
+ORD00704,CUST0015,2025-04-03,Fashion,Backpack,3,1300,0.05,3705.0,2262.0,Delivered,Credit Card,Pune,Other,40
+ORD00705,CUST0292,2025-03-11,Home & Kitchen,Cookware Set,3,3200,0.2,7680.0,5568.0,Delivered,UPI,Ahmedabad,Female,51
+ORD00706,CUST0276,2025-01-05,Fashion,Jeans,4,1600,0.05,6080.0,3712.0,Returned,UPI,Hyderabad,Other,48
+ORD00707,CUST0182,2026-01-24,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,Cash on Delivery,Hyderabad,Other,32
+ORD00708,CUST0057,2026-06-17,Beauty,Face Wash,2,350,0.1,630.0,406.0,Delivered,Credit Card,Lucknow,Male,36
+ORD00709,CUST0146,2026-04-13,Sports,Yoga Mat,1,800,0.15,680.0,464.0,Delivered,Net Banking,Pune,Other,46
+ORD00710,CUST0036,2026-05-03,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Delivered,Debit Card,Bengaluru,Female,49
+ORD00711,CUST0203,2026-02-15,Electronics,Keyboard,1,900,0.0,900.0,522.0,Delivered,Net Banking,Mumbai,Other,28
+ORD00712,CUST0433,2026-02-18,Electronics,Speaker,4,1800,0.1,6480.0,4176.0,Delivered,UPI,Hyderabad,Male,49
+ORD00713,CUST0342,2026-09-10,Home & Kitchen,Storage Box,2,500,0.15,850.0,580.0,Delivered,Cash on Delivery,Lucknow,Other,35
+ORD00714,CUST0119,2026-10-06,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Credit Card,Delhi,Female,21
+ORD00715,CUST0348,2025-12-01,Electronics,Keyboard,2,900,0.05,1710.0,1044.0,Delivered,Credit Card,Pune,Other,57
+ORD00716,CUST0406,2026-04-23,Electronics,Headphones,2,1200,0.2,1920.0,1392.0,Delivered,Credit Card,Pune,Other,49
+ORD00717,CUST0277,2026-07-14,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,UPI,Delhi,Male,25
+ORD00718,CUST0019,2025-02-03,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Credit Card,Kolkata,Other,37
+ORD00719,CUST0250,2025-04-23,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Net Banking,Lucknow,Other,53
+ORD00720,CUST0260,2025-02-27,Sports,Water Bottle,1,400,0.2,320.0,232.0,Delivered,Cash on Delivery,Pune,Male,55
+ORD00721,CUST0015,2026-08-28,Beauty,Sunscreen,2,550,0.1,990.0,638.0,Delivered,UPI,Bengaluru,Male,40
+ORD00722,CUST0220,2025-12-20,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,Debit Card,Chennai,Male,21
+ORD00723,CUST0467,2025-03-09,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,Debit Card,Mumbai,Male,28
+ORD00724,CUST0217,2026-08-05,Electronics,Mouse,1,600,0.15,510.0,348.0,Delivered,Net Banking,Chennai,Male,19
+ORD00725,CUST0200,2025-11-27,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,Net Banking,Mumbai,Male,24
+ORD00726,CUST0154,2026-01-08,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Delivered,Cash on Delivery,Hyderabad,Male,58
+ORD00727,CUST0294,2026-02-16,Electronics,Mouse,1,600,0.1,540.0,348.0,Delivered,Credit Card,Ahmedabad,Other,23
+ORD00728,CUST0411,2026-06-28,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,Cash on Delivery,Chennai,Female,40
+ORD00729,CUST0277,2025-11-17,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,Credit Card,Chennai,Male,34
+ORD00730,CUST0010,2026-10-05,Sports,Water Bottle,1,400,0.2,320.0,232.0,Delivered,Net Banking,Bengaluru,Other,49
+ORD00731,CUST0437,2026-03-21,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Net Banking,Delhi,Other,30
+ORD00732,CUST0392,2025-11-04,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Delivered,Cash on Delivery,Chennai,Male,22
+ORD00733,CUST0132,2026-09-08,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Credit Card,Chennai,Female,25
+ORD00734,CUST0287,2026-03-23,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,Cash on Delivery,Delhi,Female,28
+ORD00735,CUST0091,2026-10-22,Home & Kitchen,Cookware Set,1,3200,0.1,2880.0,1856.0,Delivered,UPI,Lucknow,Female,21
+ORD00736,CUST0209,2026-01-08,Electronics,Speaker,2,1800,0.0,3600.0,2088.0,Returned,UPI,Chennai,Other,26
+ORD00737,CUST0268,2026-11-12,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Returned,Net Banking,Kolkata,Male,49
+ORD00738,CUST0300,2026-02-04,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Delivered,Credit Card,Chennai,Female,27
+ORD00739,CUST0131,2026-08-27,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,UPI,Lucknow,Other,41
+ORD00740,CUST0494,2025-10-12,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Credit Card,Jaipur,Male,41
+ORD00741,CUST0379,2026-11-10,Home & Kitchen,Mixer,2,2400,0.2,3840.0,2784.0,Delivered,UPI,Hyderabad,Male,53
+ORD00742,CUST0351,2025-05-05,Beauty,Perfume,2,1400,0.1,2520.0,1624.0,Returned,Net Banking,Hyderabad,Male,42
+ORD00743,CUST0480,2025-08-30,Electronics,Keyboard,3,900,0.1,2430.0,1566.0,Delivered,Debit Card,Hyderabad,Female,46
+ORD00744,CUST0422,2026-05-19,Home & Kitchen,Lamp,2,850,0.1,1530.0,986.0,Delivered,Cash on Delivery,Chennai,Male,45
+ORD00745,CUST0216,2026-09-09,Electronics,Smart Watch,2,2500,0.2,4000.0,2900.0,Delivered,Net Banking,Jaipur,Male,19
+ORD00746,CUST0103,2026-10-06,Electronics,Smart Watch,2,2500,0.05,4750.0,2900.0,Delivered,Debit Card,Jaipur,Other,23
+ORD00747,CUST0352,2026-02-25,Electronics,Smart Watch,1,2500,0.05,2375.0,1450.0,Delivered,Debit Card,Lucknow,Male,26
+ORD00748,CUST0102,2025-03-28,Home & Kitchen,Cookware Set,2,3200,0.1,5760.0,3712.0,Delivered,Cash on Delivery,Jaipur,Female,43
+ORD00749,CUST0332,2026-09-19,Beauty,Sunscreen,1,550,0.0,550.0,319.0,Returned,Credit Card,Mumbai,Male,30
+ORD00750,CUST0134,2025-06-02,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,UPI,Jaipur,Female,54
+ORD00751,CUST0476,2026-04-10,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Mumbai,Female,31
+ORD00752,CUST0221,2025-07-31,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Delivered,Net Banking,Hyderabad,Male,30
+ORD00753,CUST0500,2025-09-26,Beauty,Moisturizer,1,650,0.05,617.5,377.0,Delivered,Credit Card,Ahmedabad,Male,33
+ORD00754,CUST0241,2025-05-17,Home & Kitchen,Storage Box,2,500,0.15,850.0,580.0,Delivered,Debit Card,Chennai,Other,31
+ORD00755,CUST0286,2025-03-02,Beauty,Shampoo,2,300,0.1,540.0,348.0,Delivered,UPI,Jaipur,Female,48
+ORD00756,CUST0415,2025-02-16,Home & Kitchen,Storage Box,3,500,0.2,1200.0,870.0,Delivered,UPI,Pune,Other,57
+ORD00757,CUST0457,2026-07-27,Beauty,Perfume,4,1400,0.1,5040.0,3248.0,Delivered,UPI,Ahmedabad,Female,34
+ORD00758,CUST0068,2025-04-02,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Debit Card,Kolkata,Male,27
+ORD00759,CUST0499,2025-10-15,Home & Kitchen,Mixer,1,2400,0.05,2280.0,1392.0,Delivered,Debit Card,Chennai,Male,34
+ORD00760,CUST0162,2026-05-19,Sports,Football,1,900,0.15,765.0,522.0,Returned,Credit Card,Kolkata,Other,58
+ORD00761,CUST0019,2026-04-27,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Debit Card,Bengaluru,Other,47
+ORD00762,CUST0183,2026-07-29,Beauty,Face Wash,4,350,0.15,1190.0,812.0,Delivered,Cash on Delivery,Lucknow,Male,25
+ORD00763,CUST0093,2025-06-22,Fashion,T-Shirt,1,700,0.05,665.0,406.0,Delivered,Net Banking,Pune,Other,60
+ORD00764,CUST0293,2025-07-04,Sports,Dumbbells,2,1500,0.0,3000.0,1740.0,Delivered,Cash on Delivery,Mumbai,Female,49
+ORD00765,CUST0303,2025-04-19,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,Debit Card,Bengaluru,Female,23
+ORD00766,CUST0003,2025-12-04,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,UPI,Ahmedabad,Male,38
+ORD00767,CUST0145,2025-11-27,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,UPI,Mumbai,Other,56
+ORD00768,CUST0395,2026-02-13,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,UPI,Delhi,Female,28
+ORD00769,CUST0252,2026-03-19,Beauty,Shampoo,1,300,0.05,285.0,174.0,Delivered,Debit Card,Ahmedabad,Female,40
+ORD00770,CUST0199,2026-05-03,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Debit Card,Ahmedabad,Other,45
+ORD00771,CUST0323,2026-03-13,Electronics,Keyboard,2,900,0.2,1440.0,1044.0,Delivered,UPI,Delhi,Other,39
+ORD00772,CUST0270,2026-10-07,Beauty,Moisturizer,2,650,0.05,1235.0,754.0,Returned,Net Banking,Mumbai,Male,47
+ORD00773,CUST0066,2025-11-04,Beauty,Face Wash,3,350,0.15,892.5,609.0,Delivered,Credit Card,Kolkata,Male,36
+ORD00774,CUST0262,2026-03-12,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,Cash on Delivery,Mumbai,Male,60
+ORD00775,CUST0258,2025-01-17,Sports,Football,1,900,0.2,720.0,522.0,Delivered,UPI,Lucknow,Female,29
+ORD00776,CUST0371,2026-04-11,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Cash on Delivery,Ahmedabad,Male,39
+ORD00777,CUST0345,2025-04-19,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,Cash on Delivery,Kolkata,Female,18
+ORD00778,CUST0208,2026-11-05,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,Net Banking,Lucknow,Male,57
+ORD00779,CUST0045,2025-05-09,Sports,Football,2,900,0.15,1530.0,1044.0,Delivered,Credit Card,Delhi,Female,25
+ORD00780,CUST0075,2026-10-28,Electronics,Smart Watch,3,2500,0.05,7125.0,4350.0,Delivered,Credit Card,Chennai,Other,52
+ORD00781,CUST0217,2025-01-23,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,UPI,Bengaluru,Female,46
+ORD00782,CUST0104,2025-10-29,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Net Banking,Chennai,Female,39
+ORD00783,CUST0435,2026-05-23,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Cancelled,Net Banking,Ahmedabad,Other,53
+ORD00784,CUST0372,2026-09-19,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Hyderabad,Other,21
+ORD00785,CUST0138,2026-10-26,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,Cash on Delivery,Lucknow,Female,49
+ORD00786,CUST0148,2025-07-16,Sports,Football,1,900,0.15,765.0,522.0,Delivered,Cash on Delivery,Jaipur,Male,32
+ORD00787,CUST0437,2026-11-04,Sports,Dumbbells,2,1500,0.1,2700.0,1740.0,Returned,Cash on Delivery,Bengaluru,Male,42
+ORD00788,CUST0145,2025-03-30,Beauty,Perfume,2,1400,0.05,2660.0,1624.0,Delivered,Cash on Delivery,Bengaluru,Female,30
+ORD00789,CUST0253,2025-11-07,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Returned,Credit Card,Hyderabad,Other,21
+ORD00790,CUST0090,2026-05-31,Electronics,Speaker,3,1800,0.1,4860.0,3132.0,Delivered,UPI,Mumbai,Male,45
+ORD00791,CUST0133,2025-12-15,Electronics,Mouse,1,600,0.2,480.0,348.0,Delivered,Debit Card,Delhi,Other,35
+ORD00792,CUST0475,2026-03-25,Fashion,Backpack,2,1300,0.0,2600.0,1508.0,Delivered,Cash on Delivery,Mumbai,Female,57
+ORD00793,CUST0086,2026-10-08,Sports,Yoga Mat,2,800,0.0,1600.0,928.0,Delivered,UPI,Hyderabad,Male,28
+ORD00794,CUST0051,2025-06-07,Home & Kitchen,Lamp,2,850,0.15,1445.0,986.0,Delivered,Debit Card,Jaipur,Female,25
+ORD00795,CUST0415,2026-05-01,Fashion,Jacket,4,2800,0.0,11200.0,6496.0,Delivered,Debit Card,Pune,Other,28
+ORD00796,CUST0341,2025-09-09,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Credit Card,Kolkata,Male,32
+ORD00797,CUST0488,2026-06-13,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Returned,Debit Card,Delhi,Male,27
+ORD00798,CUST0206,2025-06-18,Electronics,Mouse,3,600,0.0,1800.0,1044.0,Delivered,Cash on Delivery,Delhi,Male,20
+ORD00799,CUST0215,2026-02-16,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Cancelled,Net Banking,Pune,Other,38
+ORD00800,CUST0076,2026-02-18,Home & Kitchen,Mixer,2,2400,0.2,3840.0,2784.0,Delivered,Cash on Delivery,Hyderabad,Other,57
+ORD00801,CUST0452,2025-11-05,Sports,Running Shoes,2,2600,0.15,4420.0,3016.0,Delivered,UPI,Delhi,Other,39
+ORD00802,CUST0048,2026-06-08,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Net Banking,Pune,Other,39
+ORD00803,CUST0124,2025-11-08,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,Cash on Delivery,Kolkata,Female,21
+ORD00804,CUST0388,2026-10-29,Home & Kitchen,Bedsheet,2,1100,0.1,1980.0,1276.0,Delivered,UPI,Lucknow,Male,54
+ORD00805,CUST0298,2026-08-03,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,Net Banking,Ahmedabad,Female,40
+ORD00806,CUST0366,2026-01-22,Home & Kitchen,Bedsheet,2,1100,0.2,1760.0,1276.0,Delivered,Net Banking,Hyderabad,Female,38
+ORD00807,CUST0076,2026-03-12,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Cash on Delivery,Mumbai,Female,21
+ORD00808,CUST0347,2026-06-23,Beauty,Moisturizer,1,650,0.15,552.5,377.0,Delivered,Cash on Delivery,Ahmedabad,Other,51
+ORD00809,CUST0353,2026-05-17,Beauty,Perfume,2,1400,0.15,2380.0,1624.0,Cancelled,Cash on Delivery,Bengaluru,Female,50
+ORD00810,CUST0263,2026-06-26,Fashion,Jacket,2,2800,0.05,5320.0,3248.0,Cancelled,UPI,Hyderabad,Male,48
+ORD00811,CUST0061,2026-09-09,Electronics,Smart Watch,3,2500,0.1,6750.0,4350.0,Returned,Cash on Delivery,Mumbai,Female,41
+ORD00812,CUST0157,2026-01-19,Sports,Football,1,900,0.05,855.0,522.0,Delivered,Debit Card,Pune,Male,19
+ORD00813,CUST0458,2025-11-09,Fashion,Jeans,2,1600,0.15,2720.0,1856.0,Delivered,Debit Card,Hyderabad,Female,49
+ORD00814,CUST0214,2026-05-08,Electronics,Headphones,1,1200,0.0,1200.0,696.0,Delivered,Net Banking,Pune,Other,46
+ORD00815,CUST0071,2026-06-01,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Delivered,Cash on Delivery,Lucknow,Other,46
+ORD00816,CUST0210,2026-02-01,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Delivered,Credit Card,Chennai,Male,52
+ORD00817,CUST0363,2025-01-26,Electronics,Keyboard,2,900,0.0,1800.0,1044.0,Delivered,Net Banking,Pune,Other,59
+ORD00818,CUST0388,2025-02-24,Electronics,Mouse,1,600,0.2,480.0,348.0,Delivered,Net Banking,Kolkata,Female,48
+ORD00819,CUST0010,2025-10-09,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Credit Card,Hyderabad,Other,55
+ORD00820,CUST0302,2025-02-16,Beauty,Face Wash,2,350,0.2,560.0,406.0,Delivered,Cash on Delivery,Delhi,Male,45
+ORD00821,CUST0132,2025-04-04,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,UPI,Mumbai,Other,28
+ORD00822,CUST0488,2026-02-22,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Credit Card,Delhi,Other,38
+ORD00823,CUST0164,2025-05-26,Fashion,T-Shirt,2,700,0.1,1260.0,812.0,Delivered,Cash on Delivery,Jaipur,Male,42
+ORD00824,CUST0253,2026-06-05,Electronics,Headphones,1,1200,0.2,960.0,696.0,Delivered,Net Banking,Chennai,Female,35
+ORD00825,CUST0015,2026-02-22,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Credit Card,Delhi,Male,53
+ORD00826,CUST0065,2025-11-08,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Net Banking,Chennai,Male,23
+ORD00827,CUST0087,2025-09-09,Sports,Dumbbells,2,1500,0.05,2850.0,1740.0,Delivered,Net Banking,Chennai,Other,46
+ORD00828,CUST0498,2025-06-21,Electronics,Headphones,2,1200,0.2,1920.0,1392.0,Delivered,UPI,Delhi,Male,35
+ORD00829,CUST0432,2026-10-10,Sports,Football,2,900,0.15,1530.0,1044.0,Cancelled,Credit Card,Ahmedabad,Other,36
+ORD00830,CUST0046,2026-02-09,Electronics,Smart Watch,2,2500,0.2,4000.0,2900.0,Delivered,UPI,Bengaluru,Other,53
+ORD00831,CUST0163,2026-11-30,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Cancelled,Debit Card,Pune,Other,46
+ORD00832,CUST0236,2026-09-06,Home & Kitchen,Cookware Set,2,3200,0.1,5760.0,3712.0,Delivered,Debit Card,Delhi,Other,26
+ORD00833,CUST0212,2026-07-24,Electronics,Mouse,1,600,0.0,600.0,348.0,Delivered,Cash on Delivery,Chennai,Other,23
+ORD00834,CUST0181,2026-01-21,Electronics,Mouse,1,600,0.15,510.0,348.0,Delivered,Net Banking,Jaipur,Male,29
+ORD00835,CUST0114,2025-01-21,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Debit Card,Jaipur,Female,23
+ORD00836,CUST0253,2026-01-07,Sports,Football,2,900,0.05,1710.0,1044.0,Delivered,UPI,Pune,Male,56
+ORD00837,CUST0143,2026-08-06,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,Net Banking,Lucknow,Female,53
+ORD00838,CUST0034,2026-08-26,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,Credit Card,Mumbai,Female,34
+ORD00839,CUST0348,2025-01-24,Sports,Dumbbells,3,1500,0.1,4050.0,2610.0,Delivered,Net Banking,Ahmedabad,Male,53
+ORD00840,CUST0166,2026-03-19,Beauty,Face Wash,3,350,0.0,1050.0,609.0,Delivered,Cash on Delivery,Pune,Female,51
+ORD00841,CUST0115,2025-02-18,Beauty,Shampoo,1,300,0.0,300.0,174.0,Returned,Debit Card,Chennai,Other,46
+ORD00842,CUST0293,2025-01-26,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,Credit Card,Chennai,Female,33
+ORD00843,CUST0050,2025-01-29,Fashion,Jeans,1,1600,0.0,1600.0,928.0,Delivered,Cash on Delivery,Chennai,Female,55
+ORD00844,CUST0175,2025-02-25,Home & Kitchen,Bedsheet,1,1100,0.15,935.0,638.0,Delivered,Debit Card,Kolkata,Female,22
+ORD00845,CUST0297,2025-05-08,Sports,Water Bottle,1,400,0.0,400.0,232.0,Delivered,UPI,Delhi,Female,42
+ORD00846,CUST0227,2025-02-26,Home & Kitchen,Mixer,2,2400,0.0,4800.0,2784.0,Returned,Debit Card,Ahmedabad,Other,45
+ORD00847,CUST0436,2026-01-26,Electronics,Headphones,2,1200,0.2,1920.0,1392.0,Delivered,Cash on Delivery,Mumbai,Other,44
+ORD00848,CUST0197,2026-04-21,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,Cash on Delivery,Ahmedabad,Other,24
+ORD00849,CUST0056,2025-04-16,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,UPI,Ahmedabad,Other,22
+ORD00850,CUST0132,2025-12-30,Sports,Dumbbells,3,1500,0.05,4275.0,2610.0,Delivered,Cash on Delivery,Lucknow,Other,57
+ORD00851,CUST0160,2026-08-22,Beauty,Moisturizer,1,650,0.0,650.0,377.0,Delivered,Cash on Delivery,Kolkata,Other,40
+ORD00852,CUST0159,2026-09-10,Home & Kitchen,Storage Box,3,500,0.05,1425.0,870.0,Delivered,Debit Card,Pune,Male,18
+ORD00853,CUST0260,2026-07-27,Sports,Water Bottle,2,400,0.05,760.0,464.0,Delivered,UPI,Chennai,Male,30
+ORD00854,CUST0244,2026-04-24,Fashion,Jeans,2,1600,0.1,2880.0,1856.0,Delivered,Net Banking,Jaipur,Other,54
+ORD00855,CUST0233,2025-02-13,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Cash on Delivery,Hyderabad,Female,58
+ORD00856,CUST0377,2025-12-06,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Delivered,Cash on Delivery,Hyderabad,Male,29
+ORD00857,CUST0059,2025-05-26,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,Debit Card,Lucknow,Female,58
+ORD00858,CUST0146,2025-06-28,Sports,Football,1,900,0.0,900.0,522.0,Delivered,Credit Card,Pune,Other,29
+ORD00859,CUST0432,2025-09-26,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Delivered,UPI,Delhi,Other,26
+ORD00860,CUST0123,2026-01-14,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Debit Card,Bengaluru,Other,57
+ORD00861,CUST0099,2026-06-30,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Cash on Delivery,Jaipur,Male,56
+ORD00862,CUST0438,2026-07-03,Beauty,Moisturizer,3,650,0.2,1560.0,1131.0,Delivered,Debit Card,Bengaluru,Male,33
+ORD00863,CUST0454,2026-05-16,Electronics,Speaker,3,1800,0.2,4320.0,3132.0,Cancelled,Credit Card,Mumbai,Male,60
+ORD00864,CUST0331,2026-06-06,Sports,Yoga Mat,1,800,0.15,680.0,464.0,Delivered,Debit Card,Lucknow,Other,47
+ORD00865,CUST0367,2026-05-22,Fashion,Sneakers,2,2200,0.2,3520.0,2552.0,Delivered,Cash on Delivery,Pune,Other,43
+ORD00866,CUST0121,2026-02-10,Sports,Yoga Mat,1,800,0.05,760.0,464.0,Delivered,Credit Card,Pune,Male,42
+ORD00867,CUST0044,2025-05-18,Sports,Dumbbells,3,1500,0.1,4050.0,2610.0,Delivered,UPI,Pune,Male,51
+ORD00868,CUST0173,2026-03-13,Home & Kitchen,Cookware Set,2,3200,0.15,5440.0,3712.0,Delivered,Cash on Delivery,Lucknow,Male,44
+ORD00869,CUST0227,2025-08-28,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,Debit Card,Mumbai,Male,23
+ORD00870,CUST0475,2025-08-22,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,UPI,Mumbai,Female,41
+ORD00871,CUST0129,2025-11-06,Electronics,Mouse,1,600,0.05,570.0,348.0,Delivered,Debit Card,Hyderabad,Other,56
+ORD00872,CUST0145,2025-12-21,Fashion,Backpack,3,1300,0.0,3900.0,2262.0,Delivered,Cash on Delivery,Chennai,Other,59
+ORD00873,CUST0117,2025-08-21,Electronics,Keyboard,2,900,0.05,1710.0,1044.0,Delivered,Credit Card,Lucknow,Female,51
+ORD00874,CUST0044,2025-11-17,Sports,Water Bottle,2,400,0.15,680.0,464.0,Delivered,Credit Card,Chennai,Other,44
+ORD00875,CUST0072,2026-08-15,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Credit Card,Pune,Other,18
+ORD00876,CUST0386,2026-02-18,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,Net Banking,Pune,Male,55
+ORD00877,CUST0488,2025-12-05,Electronics,Mouse,2,600,0.05,1140.0,696.0,Delivered,Net Banking,Ahmedabad,Other,54
+ORD00878,CUST0198,2025-07-12,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Cash on Delivery,Mumbai,Male,54
+ORD00879,CUST0091,2025-02-02,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Net Banking,Lucknow,Female,29
+ORD00880,CUST0120,2025-10-26,Fashion,T-Shirt,3,700,0.15,1785.0,1218.0,Delivered,Net Banking,Mumbai,Male,21
+ORD00881,CUST0211,2026-02-05,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Credit Card,Mumbai,Female,52
+ORD00882,CUST0444,2025-07-31,Beauty,Shampoo,2,300,0.15,510.0,348.0,Cancelled,Credit Card,Hyderabad,Male,45
+ORD00883,CUST0258,2026-04-15,Beauty,Moisturizer,2,650,0.1,1170.0,754.0,Delivered,Debit Card,Hyderabad,Female,27
+ORD00884,CUST0270,2025-12-03,Beauty,Face Wash,2,350,0.2,560.0,406.0,Delivered,Net Banking,Lucknow,Male,47
+ORD00885,CUST0471,2026-04-13,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,Debit Card,Pune,Male,57
+ORD00886,CUST0235,2026-01-29,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Credit Card,Ahmedabad,Female,43
+ORD00887,CUST0322,2026-07-05,Electronics,Smart Watch,3,2500,0.05,7125.0,4350.0,Delivered,Debit Card,Mumbai,Other,31
+ORD00888,CUST0189,2025-03-20,Beauty,Shampoo,4,300,0.2,960.0,696.0,Delivered,UPI,Kolkata,Male,44
+ORD00889,CUST0014,2025-03-16,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Cash on Delivery,Chennai,Male,43
+ORD00890,CUST0470,2025-05-20,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Debit Card,Lucknow,Male,47
+ORD00891,CUST0225,2025-05-24,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Cash on Delivery,Pune,Female,28
+ORD00892,CUST0380,2026-02-05,Electronics,Mouse,1,600,0.1,540.0,348.0,Delivered,Credit Card,Mumbai,Other,18
+ORD00893,CUST0018,2026-11-23,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,Net Banking,Hyderabad,Male,21
+ORD00894,CUST0307,2025-01-05,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,UPI,Chennai,Female,33
+ORD00895,CUST0008,2025-12-12,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Credit Card,Mumbai,Female,24
+ORD00896,CUST0168,2025-11-27,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,Net Banking,Hyderabad,Other,31
+ORD00897,CUST0055,2026-01-01,Sports,Running Shoes,3,2600,0.0,7800.0,4524.0,Delivered,Debit Card,Bengaluru,Female,43
+ORD00898,CUST0337,2025-10-13,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Net Banking,Jaipur,Female,22
+ORD00899,CUST0053,2026-07-04,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Net Banking,Bengaluru,Male,24
+ORD00900,CUST0498,2025-05-17,Sports,Football,4,900,0.15,3060.0,2088.0,Delivered,Debit Card,Bengaluru,Other,38
+ORD00901,CUST0230,2026-01-27,Beauty,Face Wash,1,350,0.2,280.0,203.0,Returned,Net Banking,Hyderabad,Other,55
+ORD00902,CUST0378,2026-03-15,Electronics,Smart Watch,1,2500,0.0,2500.0,1450.0,Delivered,Credit Card,Ahmedabad,Female,21
+ORD00903,CUST0105,2026-10-20,Fashion,Sneakers,1,2200,0.05,2090.0,1276.0,Delivered,UPI,Hyderabad,Other,56
+ORD00904,CUST0390,2025-02-10,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Net Banking,Chennai,Other,36
+ORD00905,CUST0106,2026-07-07,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Delivered,UPI,Hyderabad,Other,32
+ORD00906,CUST0004,2025-03-08,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Cash on Delivery,Mumbai,Female,21
+ORD00907,CUST0426,2025-07-29,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Delivered,Credit Card,Kolkata,Female,45
+ORD00908,CUST0091,2026-09-13,Beauty,Perfume,1,1400,0.05,1330.0,812.0,Delivered,Credit Card,Pune,Male,54
+ORD00909,CUST0498,2026-01-04,Beauty,Moisturizer,1,650,0.15,552.5,377.0,Delivered,Cash on Delivery,Chennai,Female,48
+ORD00910,CUST0420,2026-05-09,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,UPI,Chennai,Male,23
+ORD00911,CUST0132,2026-01-25,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Cash on Delivery,Pune,Male,36
+ORD00912,CUST0367,2026-04-26,Beauty,Sunscreen,2,550,0.0,1100.0,638.0,Delivered,Credit Card,Bengaluru,Female,18
+ORD00913,CUST0474,2026-03-02,Electronics,Mouse,2,600,0.1,1080.0,696.0,Delivered,Cash on Delivery,Jaipur,Male,49
+ORD00914,CUST0064,2026-01-30,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Cancelled,Net Banking,Bengaluru,Female,45
+ORD00915,CUST0189,2025-03-01,Home & Kitchen,Bedsheet,1,1100,0.15,935.0,638.0,Delivered,Cash on Delivery,Chennai,Other,33
+ORD00916,CUST0347,2025-01-29,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Credit Card,Pune,Other,47
+ORD00917,CUST0431,2025-06-15,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Cancelled,UPI,Mumbai,Female,59
+ORD00918,CUST0097,2026-03-10,Beauty,Shampoo,2,300,0.0,600.0,348.0,Delivered,Credit Card,Chennai,Male,37
+ORD00919,CUST0376,2026-02-26,Sports,Water Bottle,2,400,0.15,680.0,464.0,Delivered,UPI,Mumbai,Other,54
+ORD00920,CUST0204,2025-11-12,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Returned,UPI,Bengaluru,Male,18
+ORD00921,CUST0336,2025-10-23,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Bengaluru,Female,41
+ORD00922,CUST0057,2026-04-07,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Delivered,Net Banking,Hyderabad,Female,30
+ORD00923,CUST0462,2026-02-23,Electronics,Smart Watch,2,2500,0.05,4750.0,2900.0,Delivered,Cash on Delivery,Ahmedabad,Female,58
+ORD00924,CUST0033,2025-12-17,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,UPI,Ahmedabad,Female,48
+ORD00925,CUST0004,2026-11-13,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Net Banking,Delhi,Female,31
+ORD00926,CUST0390,2025-09-30,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Cancelled,Cash on Delivery,Lucknow,Male,56
+ORD00927,CUST0419,2025-09-03,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Cancelled,Debit Card,Chennai,Male,57
+ORD00928,CUST0446,2026-02-16,Electronics,Speaker,3,1800,0.0,5400.0,3132.0,Delivered,Credit Card,Delhi,Other,25
+ORD00929,CUST0317,2026-11-06,Sports,Football,3,900,0.05,2565.0,1566.0,Delivered,Cash on Delivery,Kolkata,Male,60
+ORD00930,CUST0185,2025-02-16,Fashion,T-Shirt,4,700,0.1,2520.0,1624.0,Delivered,Debit Card,Lucknow,Female,56
+ORD00931,CUST0481,2026-05-03,Beauty,Shampoo,2,300,0.0,600.0,348.0,Delivered,UPI,Chennai,Male,56
+ORD00932,CUST0367,2026-06-01,Fashion,Jeans,3,1600,0.2,3840.0,2784.0,Delivered,UPI,Bengaluru,Male,23
+ORD00933,CUST0229,2025-04-29,Home & Kitchen,Storage Box,4,500,0.15,1700.0,1160.0,Delivered,Cash on Delivery,Kolkata,Female,33
+ORD00934,CUST0367,2025-01-30,Fashion,Jeans,2,1600,0.0,3200.0,1856.0,Delivered,Credit Card,Jaipur,Male,35
+ORD00935,CUST0473,2026-07-02,Fashion,Sneakers,2,2200,0.0,4400.0,2552.0,Delivered,Cash on Delivery,Mumbai,Other,39
+ORD00936,CUST0176,2026-01-22,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,Cash on Delivery,Kolkata,Male,32
+ORD00937,CUST0175,2026-08-30,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Credit Card,Mumbai,Other,41
+ORD00938,CUST0160,2025-03-05,Fashion,Sneakers,3,2200,0.2,5280.0,3828.0,Delivered,Net Banking,Kolkata,Female,42
+ORD00939,CUST0309,2026-08-28,Beauty,Perfume,2,1400,0.05,2660.0,1624.0,Delivered,Credit Card,Mumbai,Male,18
+ORD00940,CUST0256,2026-11-28,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,Cash on Delivery,Bengaluru,Other,36
+ORD00941,CUST0353,2025-05-07,Fashion,T-Shirt,2,700,0.1,1260.0,812.0,Delivered,Debit Card,Ahmedabad,Male,58
+ORD00942,CUST0415,2025-12-08,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Credit Card,Hyderabad,Other,32
+ORD00943,CUST0418,2026-11-07,Electronics,Smart Watch,3,2500,0.15,6375.0,4350.0,Delivered,Credit Card,Delhi,Other,43
+ORD00944,CUST0201,2025-03-15,Home & Kitchen,Lamp,2,850,0.1,1530.0,986.0,Delivered,Net Banking,Pune,Male,30
+ORD00945,CUST0298,2025-02-25,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,Debit Card,Lucknow,Other,28
+ORD00946,CUST0075,2025-08-03,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Credit Card,Hyderabad,Other,59
+ORD00947,CUST0403,2025-06-01,Electronics,Speaker,2,1800,0.2,2880.0,2088.0,Delivered,Cash on Delivery,Chennai,Other,28
+ORD00948,CUST0027,2025-05-01,Electronics,Headphones,1,1200,0.15,1020.0,696.0,Delivered,Net Banking,Jaipur,Other,45
+ORD00949,CUST0251,2025-11-06,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,Net Banking,Bengaluru,Other,42
+ORD00950,CUST0335,2026-04-01,Electronics,Keyboard,3,900,0.15,2295.0,1566.0,Delivered,Debit Card,Delhi,Female,25
+ORD00951,CUST0301,2026-08-10,Electronics,Headphones,1,1200,0.2,960.0,696.0,Delivered,Net Banking,Lucknow,Male,24
+ORD00952,CUST0065,2025-04-12,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Debit Card,Mumbai,Other,52
+ORD00953,CUST0419,2026-07-04,Fashion,Jacket,2,2800,0.0,5600.0,3248.0,Delivered,Net Banking,Lucknow,Female,51
+ORD00954,CUST0107,2026-11-06,Sports,Water Bottle,2,400,0.0,800.0,464.0,Delivered,UPI,Bengaluru,Other,29
+ORD00955,CUST0066,2026-08-12,Electronics,Mouse,1,600,0.1,540.0,348.0,Delivered,Credit Card,Bengaluru,Female,53
+ORD00956,CUST0187,2026-07-12,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Credit Card,Chennai,Other,18
+ORD00957,CUST0151,2026-11-06,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Returned,Net Banking,Lucknow,Female,54
+ORD00958,CUST0262,2025-08-03,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,UPI,Delhi,Female,20
+ORD00959,CUST0309,2026-07-20,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Cancelled,Credit Card,Ahmedabad,Male,35
+ORD00960,CUST0196,2026-10-28,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,Credit Card,Chennai,Male,23
+ORD00961,CUST0037,2026-10-07,Home & Kitchen,Lamp,3,850,0.05,2422.5,1479.0,Delivered,Debit Card,Hyderabad,Other,41
+ORD00962,CUST0162,2026-03-21,Sports,Water Bottle,2,400,0.15,680.0,464.0,Delivered,Cash on Delivery,Delhi,Other,33
+ORD00963,CUST0209,2025-03-09,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,Debit Card,Mumbai,Male,39
+ORD00964,CUST0051,2026-01-22,Home & Kitchen,Cookware Set,3,3200,0.05,9120.0,5568.0,Delivered,Credit Card,Chennai,Female,25
+ORD00965,CUST0414,2026-05-17,Fashion,Backpack,2,1300,0.1,2340.0,1508.0,Delivered,UPI,Kolkata,Male,54
+ORD00966,CUST0088,2025-11-22,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Returned,Cash on Delivery,Bengaluru,Male,52
+ORD00967,CUST0066,2025-09-23,Sports,Water Bottle,3,400,0.15,1020.0,696.0,Delivered,UPI,Kolkata,Other,27
+ORD00968,CUST0372,2026-10-17,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,Debit Card,Hyderabad,Other,56
+ORD00969,CUST0258,2025-10-21,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Debit Card,Chennai,Other,32
+ORD00970,CUST0433,2025-04-03,Home & Kitchen,Mixer,3,2400,0.15,6120.0,4176.0,Delivered,UPI,Mumbai,Other,33
+ORD00971,CUST0284,2026-05-20,Electronics,Smart Watch,1,2500,0.0,2500.0,1450.0,Delivered,UPI,Chennai,Other,50
+ORD00972,CUST0208,2025-01-15,Fashion,Jacket,1,2800,0.2,2240.0,1624.0,Delivered,Net Banking,Hyderabad,Other,18
+ORD00973,CUST0339,2026-06-25,Beauty,Sunscreen,2,550,0.05,1045.0,638.0,Cancelled,Net Banking,Delhi,Other,46
+ORD00974,CUST0430,2025-05-17,Fashion,Backpack,3,1300,0.05,3705.0,2262.0,Delivered,Net Banking,Jaipur,Female,45
+ORD00975,CUST0348,2025-09-13,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Net Banking,Mumbai,Male,37
+ORD00976,CUST0292,2026-02-08,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Credit Card,Pune,Other,50
+ORD00977,CUST0004,2026-09-23,Electronics,Keyboard,3,900,0.15,2295.0,1566.0,Delivered,Cash on Delivery,Jaipur,Male,40
+ORD00978,CUST0005,2025-04-14,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Cash on Delivery,Lucknow,Female,23
+ORD00979,CUST0250,2025-01-08,Sports,Water Bottle,3,400,0.15,1020.0,696.0,Delivered,Credit Card,Pune,Female,48
+ORD00980,CUST0275,2025-10-03,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Returned,UPI,Lucknow,Other,46
+ORD00981,CUST0453,2025-07-23,Fashion,Jeans,1,1600,0.15,1360.0,928.0,Delivered,UPI,Hyderabad,Male,20
+ORD00982,CUST0083,2026-11-14,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Returned,Credit Card,Lucknow,Other,35
+ORD00983,CUST0366,2025-05-11,Electronics,Keyboard,1,900,0.15,765.0,522.0,Delivered,Debit Card,Chennai,Other,42
+ORD00984,CUST0177,2026-05-28,Fashion,T-Shirt,3,700,0.0,2100.0,1218.0,Delivered,UPI,Hyderabad,Female,39
+ORD00985,CUST0145,2026-05-13,Beauty,Sunscreen,2,550,0.15,935.0,638.0,Delivered,UPI,Chennai,Female,57
+ORD00986,CUST0443,2025-09-27,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Credit Card,Chennai,Female,48
+ORD00987,CUST0303,2026-10-07,Electronics,Mouse,2,600,0.05,1140.0,696.0,Cancelled,Credit Card,Hyderabad,Female,26
+ORD00988,CUST0219,2025-01-19,Beauty,Face Wash,1,350,0.05,332.5,203.0,Returned,Net Banking,Hyderabad,Female,21
+ORD00989,CUST0219,2026-05-06,Beauty,Shampoo,1,300,0.05,285.0,174.0,Delivered,UPI,Kolkata,Male,59
+ORD00990,CUST0180,2026-03-05,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,Credit Card,Jaipur,Female,29
+ORD00991,CUST0242,2025-10-14,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Net Banking,Mumbai,Male,29
+ORD00992,CUST0343,2025-01-14,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Delivered,Net Banking,Bengaluru,Male,41
+ORD00993,CUST0142,2025-08-04,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Net Banking,Chennai,Female,24
+ORD00994,CUST0453,2026-11-02,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Cancelled,Credit Card,Hyderabad,Other,46
+ORD00995,CUST0372,2026-05-01,Electronics,Headphones,3,1200,0.2,2880.0,2088.0,Delivered,Credit Card,Kolkata,Other,27
+ORD00996,CUST0457,2026-07-28,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,Debit Card,Jaipur,Male,58
+ORD00997,CUST0488,2026-05-31,Electronics,Keyboard,1,900,0.15,765.0,522.0,Delivered,UPI,Bengaluru,Other,35
+ORD00998,CUST0498,2025-07-14,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Delivered,Cash on Delivery,Lucknow,Other,52
+ORD00999,CUST0400,2026-02-04,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Cash on Delivery,Ahmedabad,Male,31
+ORD01000,CUST0005,2026-06-10,Fashion,T-Shirt,1,700,0.05,665.0,406.0,Delivered,Cash on Delivery,Kolkata,Other,51
+ORD01001,CUST0283,2025-05-02,Home & Kitchen,Bedsheet,3,1100,0.1,2970.0,1914.0,Delivered,Credit Card,Hyderabad,Female,52
+ORD01002,CUST0143,2025-05-17,Fashion,Sneakers,1,2200,0.05,2090.0,1276.0,Returned,Debit Card,Delhi,Other,33
+ORD01003,CUST0498,2026-01-13,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Debit Card,Mumbai,Other,53
+ORD01004,CUST0030,2026-10-03,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,UPI,Jaipur,Female,35
+ORD01005,CUST0445,2026-08-21,Fashion,Sneakers,4,2200,0.2,7040.0,5104.0,Delivered,UPI,Chennai,Other,34
+ORD01006,CUST0138,2025-07-28,Sports,Water Bottle,1,400,0.15,340.0,232.0,Delivered,Net Banking,Chennai,Female,46
+ORD01007,CUST0093,2026-04-16,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Credit Card,Bengaluru,Female,54
+ORD01008,CUST0454,2025-07-01,Beauty,Moisturizer,2,650,0.0,1300.0,754.0,Delivered,Cash on Delivery,Ahmedabad,Female,22
+ORD01009,CUST0497,2026-02-17,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Returned,UPI,Kolkata,Female,18
+ORD01010,CUST0007,2026-10-22,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,UPI,Bengaluru,Female,23
+ORD01011,CUST0495,2025-01-10,Home & Kitchen,Cookware Set,3,3200,0.2,7680.0,5568.0,Delivered,UPI,Kolkata,Other,39
+ORD01012,CUST0418,2025-06-17,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Returned,Debit Card,Jaipur,Male,27
+ORD01013,CUST0064,2025-01-22,Fashion,T-Shirt,1,700,0.1,630.0,406.0,Delivered,UPI,Mumbai,Other,36
+ORD01014,CUST0468,2025-08-18,Electronics,Mouse,3,600,0.15,1530.0,1044.0,Delivered,UPI,Hyderabad,Male,42
+ORD01015,CUST0351,2026-01-29,Fashion,Sneakers,2,2200,0.05,4180.0,2552.0,Returned,UPI,Lucknow,Female,25
+ORD01016,CUST0316,2025-12-08,Fashion,T-Shirt,3,700,0.1,1890.0,1218.0,Delivered,UPI,Jaipur,Female,20
+ORD01017,CUST0093,2026-11-27,Sports,Dumbbells,1,1500,0.2,1200.0,870.0,Delivered,Cash on Delivery,Bengaluru,Other,37
+ORD01018,CUST0256,2026-11-09,Sports,Football,1,900,0.0,900.0,522.0,Delivered,Debit Card,Pune,Other,22
+ORD01019,CUST0200,2026-04-03,Electronics,Smart Watch,2,2500,0.05,4750.0,2900.0,Delivered,Cash on Delivery,Mumbai,Female,54
+ORD01020,CUST0094,2026-01-30,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Cancelled,Debit Card,Jaipur,Male,45
+ORD01021,CUST0484,2026-11-01,Beauty,Shampoo,2,300,0.1,540.0,348.0,Delivered,Credit Card,Chennai,Male,53
+ORD01022,CUST0118,2026-01-29,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Delivered,UPI,Ahmedabad,Other,44
+ORD01023,CUST0121,2026-01-06,Sports,Water Bottle,2,400,0.05,760.0,464.0,Delivered,UPI,Hyderabad,Female,41
+ORD01024,CUST0179,2026-01-05,Sports,Running Shoes,3,2600,0.0,7800.0,4524.0,Delivered,Credit Card,Pune,Male,27
+ORD01025,CUST0071,2025-05-01,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Credit Card,Chennai,Other,19
+ORD01026,CUST0038,2026-05-04,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Net Banking,Bengaluru,Female,27
+ORD01027,CUST0426,2026-03-03,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Credit Card,Bengaluru,Male,26
+ORD01028,CUST0331,2025-01-14,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Debit Card,Mumbai,Female,21
+ORD01029,CUST0203,2026-03-10,Electronics,Mouse,2,600,0.2,960.0,696.0,Delivered,Cash on Delivery,Kolkata,Other,34
+ORD01030,CUST0081,2025-10-06,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,UPI,Kolkata,Male,26
+ORD01031,CUST0422,2026-07-27,Fashion,Jacket,2,2800,0.05,5320.0,3248.0,Delivered,Net Banking,Mumbai,Other,47
+ORD01032,CUST0085,2025-02-25,Beauty,Perfume,2,1400,0.15,2380.0,1624.0,Delivered,Debit Card,Chennai,Female,35
+ORD01033,CUST0172,2025-01-29,Electronics,Headphones,1,1200,0.2,960.0,696.0,Delivered,Credit Card,Pune,Female,52
+ORD01034,CUST0159,2025-07-12,Electronics,Headphones,1,1200,0.0,1200.0,696.0,Delivered,Net Banking,Hyderabad,Other,20
+ORD01035,CUST0289,2026-05-11,Fashion,Sneakers,1,2200,0.2,1760.0,1276.0,Delivered,UPI,Delhi,Male,23
+ORD01036,CUST0257,2025-07-19,Home & Kitchen,Mixer,4,2400,0.1,8640.0,5568.0,Cancelled,Debit Card,Chennai,Other,40
+ORD01037,CUST0414,2025-06-03,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,UPI,Ahmedabad,Male,48
+ORD01038,CUST0041,2026-10-03,Sports,Yoga Mat,1,800,0.05,760.0,464.0,Delivered,UPI,Hyderabad,Female,59
+ORD01039,CUST0374,2026-09-16,Fashion,Jeans,4,1600,0.2,5120.0,3712.0,Delivered,Net Banking,Jaipur,Male,26
+ORD01040,CUST0365,2026-02-01,Home & Kitchen,Bedsheet,1,1100,0.15,935.0,638.0,Delivered,Credit Card,Hyderabad,Other,56
+ORD01041,CUST0008,2025-05-27,Electronics,Smart Watch,1,2500,0.15,2125.0,1450.0,Delivered,Debit Card,Kolkata,Female,49
+ORD01042,CUST0144,2026-08-14,Electronics,Keyboard,1,900,0.1,810.0,522.0,Delivered,Debit Card,Jaipur,Female,22
+ORD01043,CUST0391,2026-03-29,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Cancelled,Credit Card,Mumbai,Other,49
+ORD01044,CUST0318,2026-11-28,Electronics,Speaker,3,1800,0.15,4590.0,3132.0,Delivered,Credit Card,Lucknow,Male,50
+ORD01045,CUST0135,2026-11-30,Sports,Football,1,900,0.15,765.0,522.0,Delivered,UPI,Ahmedabad,Other,21
+ORD01046,CUST0082,2026-08-07,Fashion,Backpack,1,1300,0.0,1300.0,754.0,Delivered,Cash on Delivery,Mumbai,Female,42
+ORD01047,CUST0461,2026-04-22,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,UPI,Mumbai,Female,24
+ORD01048,CUST0176,2026-09-11,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Cash on Delivery,Hyderabad,Other,48
+ORD01049,CUST0241,2025-05-30,Electronics,Speaker,1,1800,0.2,1440.0,1044.0,Delivered,Credit Card,Jaipur,Other,20
+ORD01050,CUST0243,2025-08-07,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,UPI,Hyderabad,Female,45
+ORD01051,CUST0141,2026-02-19,Home & Kitchen,Bedsheet,2,1100,0.0,2200.0,1276.0,Delivered,UPI,Pune,Other,46
+ORD01052,CUST0028,2025-04-05,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,Cash on Delivery,Jaipur,Male,28
+ORD01053,CUST0353,2025-06-14,Fashion,Sneakers,3,2200,0.15,5610.0,3828.0,Delivered,Cash on Delivery,Jaipur,Other,54
+ORD01054,CUST0371,2026-11-15,Beauty,Face Wash,1,350,0.2,280.0,203.0,Delivered,Net Banking,Ahmedabad,Female,38
+ORD01055,CUST0256,2025-11-21,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Returned,UPI,Chennai,Male,51
+ORD01056,CUST0328,2026-08-16,Electronics,Keyboard,3,900,0.05,2565.0,1566.0,Delivered,UPI,Delhi,Female,30
+ORD01057,CUST0179,2025-08-03,Beauty,Sunscreen,2,550,0.2,880.0,638.0,Delivered,Credit Card,Ahmedabad,Female,41
+ORD01058,CUST0445,2025-05-08,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,Cash on Delivery,Lucknow,Male,44
+ORD01059,CUST0392,2025-12-10,Home & Kitchen,Bedsheet,2,1100,0.15,1870.0,1276.0,Delivered,UPI,Bengaluru,Male,45
+ORD01060,CUST0196,2025-10-19,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,Cash on Delivery,Pune,Other,57
+ORD01061,CUST0009,2026-09-24,Electronics,Headphones,2,1200,0.0,2400.0,1392.0,Delivered,Cash on Delivery,Mumbai,Male,57
+ORD01062,CUST0017,2026-11-15,Sports,Yoga Mat,2,800,0.2,1280.0,928.0,Delivered,Debit Card,Chennai,Female,32
+ORD01063,CUST0487,2025-05-08,Beauty,Sunscreen,1,550,0.05,522.5,319.0,Delivered,Debit Card,Lucknow,Male,59
+ORD01064,CUST0138,2026-11-06,Beauty,Face Wash,3,350,0.05,997.5,609.0,Delivered,Debit Card,Pune,Male,33
+ORD01065,CUST0192,2026-06-16,Electronics,Keyboard,1,900,0.0,900.0,522.0,Delivered,Net Banking,Jaipur,Male,28
+ORD01066,CUST0330,2026-02-07,Sports,Running Shoes,1,2600,0.15,2210.0,1508.0,Delivered,UPI,Ahmedabad,Male,26
+ORD01067,CUST0224,2025-08-25,Beauty,Moisturizer,1,650,0.1,585.0,377.0,Delivered,UPI,Bengaluru,Other,25
+ORD01068,CUST0082,2025-11-27,Sports,Running Shoes,2,2600,0.1,4680.0,3016.0,Delivered,Credit Card,Mumbai,Female,19
+ORD01069,CUST0317,2026-07-11,Beauty,Face Wash,2,350,0.2,560.0,406.0,Delivered,UPI,Ahmedabad,Male,19
+ORD01070,CUST0335,2025-08-16,Fashion,Jacket,2,2800,0.1,5040.0,3248.0,Delivered,Debit Card,Hyderabad,Other,33
+ORD01071,CUST0074,2026-10-05,Beauty,Perfume,2,1400,0.1,2520.0,1624.0,Delivered,UPI,Ahmedabad,Female,25
+ORD01072,CUST0459,2025-07-04,Beauty,Sunscreen,1,550,0.05,522.5,319.0,Delivered,UPI,Mumbai,Male,41
+ORD01073,CUST0250,2026-10-03,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,UPI,Hyderabad,Other,44
+ORD01074,CUST0093,2025-11-02,Beauty,Perfume,2,1400,0.15,2380.0,1624.0,Delivered,UPI,Bengaluru,Other,54
+ORD01075,CUST0248,2026-09-21,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Cancelled,Net Banking,Kolkata,Female,28
+ORD01076,CUST0275,2025-01-24,Sports,Football,3,900,0.05,2565.0,1566.0,Delivered,Net Banking,Kolkata,Female,31
+ORD01077,CUST0113,2025-03-27,Home & Kitchen,Mixer,3,2400,0.0,7200.0,4176.0,Delivered,Credit Card,Pune,Male,48
+ORD01078,CUST0240,2026-05-23,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,Cash on Delivery,Kolkata,Male,30
+ORD01079,CUST0053,2026-08-21,Home & Kitchen,Cookware Set,1,3200,0.1,2880.0,1856.0,Cancelled,Net Banking,Pune,Female,31
+ORD01080,CUST0140,2025-11-23,Beauty,Shampoo,3,300,0.15,765.0,522.0,Delivered,Net Banking,Mumbai,Other,42
+ORD01081,CUST0420,2025-03-07,Beauty,Moisturizer,1,650,0.1,585.0,377.0,Returned,Cash on Delivery,Bengaluru,Female,50
+ORD01082,CUST0331,2026-06-28,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Debit Card,Chennai,Female,25
+ORD01083,CUST0038,2025-08-09,Fashion,Sneakers,1,2200,0.05,2090.0,1276.0,Delivered,Debit Card,Jaipur,Female,38
+ORD01084,CUST0110,2026-04-22,Electronics,Headphones,1,1200,0.0,1200.0,696.0,Delivered,Net Banking,Jaipur,Female,53
+ORD01085,CUST0053,2026-07-29,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,Debit Card,Ahmedabad,Other,22
+ORD01086,CUST0164,2025-07-22,Sports,Running Shoes,2,2600,0.15,4420.0,3016.0,Delivered,Credit Card,Delhi,Male,49
+ORD01087,CUST0308,2025-12-01,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,Net Banking,Chennai,Female,54
+ORD01088,CUST0467,2026-04-18,Electronics,Speaker,1,1800,0.2,1440.0,1044.0,Cancelled,Debit Card,Bengaluru,Male,20
+ORD01089,CUST0049,2026-03-02,Sports,Water Bottle,1,400,0.0,400.0,232.0,Delivered,Debit Card,Pune,Male,40
+ORD01090,CUST0025,2026-02-07,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Debit Card,Lucknow,Male,59
+ORD01091,CUST0025,2025-01-11,Electronics,Speaker,3,1800,0.0,5400.0,3132.0,Delivered,Credit Card,Mumbai,Male,45
+ORD01092,CUST0276,2025-01-06,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Delivered,UPI,Pune,Female,25
+ORD01093,CUST0406,2026-01-24,Electronics,Speaker,1,1800,0.1,1620.0,1044.0,Delivered,Debit Card,Bengaluru,Female,55
+ORD01094,CUST0455,2026-02-28,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Cash on Delivery,Mumbai,Other,51
+ORD01095,CUST0165,2026-05-10,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Cancelled,Credit Card,Mumbai,Male,36
+ORD01096,CUST0377,2025-07-30,Electronics,Speaker,1,1800,0.05,1710.0,1044.0,Delivered,UPI,Mumbai,Male,21
+ORD01097,CUST0097,2026-05-15,Fashion,T-Shirt,2,700,0.15,1190.0,812.0,Delivered,UPI,Jaipur,Female,55
+ORD01098,CUST0336,2025-06-07,Sports,Water Bottle,3,400,0.1,1080.0,696.0,Delivered,Net Banking,Mumbai,Female,32
+ORD01099,CUST0400,2026-02-14,Home & Kitchen,Lamp,4,850,0.2,2720.0,1972.0,Delivered,Credit Card,Mumbai,Male,45
+ORD01100,CUST0076,2026-04-18,Fashion,Sneakers,3,2200,0.2,5280.0,3828.0,Delivered,UPI,Mumbai,Female,19
+ORD01101,CUST0232,2025-12-27,Beauty,Moisturizer,1,650,0.15,552.5,377.0,Delivered,Debit Card,Mumbai,Other,23
+ORD01102,CUST0261,2025-12-08,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,UPI,Lucknow,Male,41
+ORD01103,CUST0097,2026-02-17,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Delivered,Credit Card,Ahmedabad,Male,51
+ORD01104,CUST0331,2025-09-12,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,UPI,Hyderabad,Female,21
+ORD01105,CUST0142,2025-08-20,Electronics,Mouse,1,600,0.0,600.0,348.0,Delivered,Net Banking,Chennai,Male,43
+ORD01106,CUST0088,2025-07-28,Electronics,Smart Watch,2,2500,0.1,4500.0,2900.0,Delivered,Debit Card,Pune,Other,56
+ORD01107,CUST0319,2026-05-04,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Returned,Debit Card,Hyderabad,Female,38
+ORD01108,CUST0007,2026-11-14,Electronics,Smart Watch,1,2500,0.15,2125.0,1450.0,Delivered,Cash on Delivery,Chennai,Male,19
+ORD01109,CUST0437,2025-01-10,Fashion,Sneakers,3,2200,0.05,6270.0,3828.0,Delivered,Net Banking,Jaipur,Male,55
+ORD01110,CUST0420,2025-01-18,Electronics,Keyboard,3,900,0.15,2295.0,1566.0,Delivered,Net Banking,Pune,Female,51
+ORD01111,CUST0412,2025-12-10,Sports,Dumbbells,2,1500,0.0,3000.0,1740.0,Delivered,Cash on Delivery,Lucknow,Other,40
+ORD01112,CUST0007,2025-12-28,Sports,Football,2,900,0.1,1620.0,1044.0,Delivered,Debit Card,Jaipur,Other,60
+ORD01113,CUST0011,2025-06-01,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Delivered,Cash on Delivery,Hyderabad,Other,27
+ORD01114,CUST0499,2026-03-18,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Delivered,Debit Card,Hyderabad,Other,23
+ORD01115,CUST0348,2026-07-12,Fashion,Jacket,2,2800,0.1,5040.0,3248.0,Delivered,Cash on Delivery,Kolkata,Female,34
+ORD01116,CUST0142,2025-11-13,Home & Kitchen,Bedsheet,1,1100,0.15,935.0,638.0,Returned,Credit Card,Delhi,Other,51
+ORD01117,CUST0406,2025-12-22,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Debit Card,Mumbai,Female,49
+ORD01118,CUST0320,2026-07-26,Fashion,Jacket,2,2800,0.2,4480.0,3248.0,Cancelled,Credit Card,Pune,Male,36
+ORD01119,CUST0423,2026-08-31,Electronics,Speaker,1,1800,0.0,1800.0,1044.0,Delivered,UPI,Delhi,Male,37
+ORD01120,CUST0071,2025-12-25,Electronics,Keyboard,1,900,0.0,900.0,522.0,Delivered,Debit Card,Kolkata,Other,53
+ORD01121,CUST0101,2026-03-19,Fashion,T-Shirt,2,700,0.05,1330.0,812.0,Cancelled,Net Banking,Mumbai,Male,32
+ORD01122,CUST0327,2026-01-31,Electronics,Keyboard,3,900,0.05,2565.0,1566.0,Delivered,Cash on Delivery,Chennai,Female,34
+ORD01123,CUST0449,2025-11-27,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Net Banking,Bengaluru,Other,30
+ORD01124,CUST0044,2025-11-01,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,Net Banking,Lucknow,Other,29
+ORD01125,CUST0161,2026-05-31,Beauty,Shampoo,1,300,0.2,240.0,174.0,Delivered,Debit Card,Lucknow,Male,45
+ORD01126,CUST0287,2025-01-28,Beauty,Shampoo,4,300,0.15,1020.0,696.0,Delivered,Cash on Delivery,Mumbai,Female,57
+ORD01127,CUST0279,2026-08-03,Home & Kitchen,Cookware Set,2,3200,0.1,5760.0,3712.0,Delivered,Debit Card,Delhi,Male,26
+ORD01128,CUST0028,2025-03-28,Beauty,Face Wash,1,350,0.2,280.0,203.0,Delivered,UPI,Pune,Other,24
+ORD01129,CUST0354,2025-12-06,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,UPI,Mumbai,Other,55
+ORD01130,CUST0380,2026-05-23,Sports,Yoga Mat,2,800,0.2,1280.0,928.0,Delivered,Credit Card,Hyderabad,Other,58
+ORD01131,CUST0320,2025-07-25,Fashion,Sneakers,2,2200,0.0,4400.0,2552.0,Delivered,UPI,Mumbai,Female,27
+ORD01132,CUST0243,2025-01-26,Sports,Yoga Mat,1,800,0.05,760.0,464.0,Delivered,Net Banking,Lucknow,Male,21
+ORD01133,CUST0431,2026-07-14,Electronics,Speaker,1,1800,0.05,1710.0,1044.0,Delivered,Debit Card,Ahmedabad,Other,46
+ORD01134,CUST0420,2026-11-05,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,Credit Card,Bengaluru,Other,52
+ORD01135,CUST0492,2026-08-26,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Cash on Delivery,Jaipur,Other,35
+ORD01136,CUST0417,2026-03-12,Beauty,Shampoo,2,300,0.0,600.0,348.0,Delivered,Credit Card,Delhi,Male,47
+ORD01137,CUST0331,2026-10-29,Electronics,Mouse,1,600,0.2,480.0,348.0,Delivered,Net Banking,Lucknow,Female,40
+ORD01138,CUST0082,2026-01-02,Fashion,Jacket,3,2800,0.15,7140.0,4872.0,Delivered,Net Banking,Kolkata,Female,40
+ORD01139,CUST0181,2026-11-03,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Net Banking,Jaipur,Male,26
+ORD01140,CUST0331,2026-05-11,Home & Kitchen,Bedsheet,3,1100,0.0,3300.0,1914.0,Returned,Cash on Delivery,Lucknow,Other,60
+ORD01141,CUST0270,2025-09-23,Fashion,Backpack,2,1300,0.2,2080.0,1508.0,Delivered,Credit Card,Jaipur,Other,55
+ORD01142,CUST0016,2025-06-12,Home & Kitchen,Storage Box,2,500,0.15,850.0,580.0,Delivered,Credit Card,Mumbai,Other,24
+ORD01143,CUST0414,2025-08-31,Beauty,Shampoo,1,300,0.05,285.0,174.0,Cancelled,UPI,Bengaluru,Other,42
+ORD01144,CUST0434,2025-03-16,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Cash on Delivery,Jaipur,Other,58
+ORD01145,CUST0327,2026-08-11,Electronics,Smart Watch,1,2500,0.15,2125.0,1450.0,Delivered,Net Banking,Hyderabad,Female,34
+ORD01146,CUST0083,2026-03-21,Beauty,Shampoo,2,300,0.05,570.0,348.0,Delivered,Net Banking,Hyderabad,Female,55
+ORD01147,CUST0185,2026-02-22,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Returned,Net Banking,Kolkata,Female,39
+ORD01148,CUST0243,2026-05-28,Fashion,Backpack,1,1300,0.05,1235.0,754.0,Delivered,Debit Card,Jaipur,Other,53
+ORD01149,CUST0292,2025-03-22,Fashion,T-Shirt,1,700,0.15,595.0,406.0,Delivered,Credit Card,Kolkata,Male,24
+ORD01150,CUST0012,2025-08-18,Electronics,Keyboard,1,900,0.2,720.0,522.0,Delivered,Debit Card,Pune,Male,40
+ORD01151,CUST0124,2026-06-15,Electronics,Smart Watch,4,2500,0.0,10000.0,5800.0,Delivered,Net Banking,Kolkata,Male,43
+ORD01152,CUST0480,2025-09-27,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,UPI,Delhi,Male,44
+ORD01153,CUST0281,2025-12-04,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,UPI,Hyderabad,Male,22
+ORD01154,CUST0037,2026-03-03,Sports,Water Bottle,2,400,0.0,800.0,464.0,Delivered,Net Banking,Ahmedabad,Female,53
+ORD01155,CUST0255,2026-06-04,Beauty,Moisturizer,1,650,0.0,650.0,377.0,Delivered,Credit Card,Jaipur,Male,48
+ORD01156,CUST0401,2025-07-20,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Net Banking,Ahmedabad,Male,19
+ORD01157,CUST0221,2026-03-14,Sports,Running Shoes,1,2600,0.15,2210.0,1508.0,Delivered,Net Banking,Bengaluru,Female,46
+ORD01158,CUST0176,2026-03-24,Electronics,Mouse,4,600,0.1,2160.0,1392.0,Delivered,UPI,Hyderabad,Female,23
+ORD01159,CUST0411,2025-01-16,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Credit Card,Delhi,Female,21
+ORD01160,CUST0309,2026-11-02,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,Credit Card,Pune,Female,56
+ORD01161,CUST0481,2026-07-11,Beauty,Shampoo,2,300,0.0,600.0,348.0,Delivered,Credit Card,Lucknow,Other,40
+ORD01162,CUST0150,2026-11-01,Fashion,Jacket,2,2800,0.1,5040.0,3248.0,Delivered,Credit Card,Kolkata,Male,38
+ORD01163,CUST0362,2026-09-29,Sports,Water Bottle,1,400,0.1,360.0,232.0,Returned,Cash on Delivery,Pune,Female,31
+ORD01164,CUST0191,2025-05-26,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,UPI,Hyderabad,Other,46
+ORD01165,CUST0302,2026-01-29,Beauty,Face Wash,1,350,0.0,350.0,203.0,Delivered,Debit Card,Mumbai,Female,35
+ORD01166,CUST0023,2025-08-18,Sports,Running Shoes,1,2600,0.15,2210.0,1508.0,Delivered,Credit Card,Chennai,Female,60
+ORD01167,CUST0391,2025-12-23,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,UPI,Ahmedabad,Male,34
+ORD01168,CUST0319,2026-03-21,Sports,Dumbbells,2,1500,0.1,2700.0,1740.0,Delivered,Cash on Delivery,Delhi,Female,53
+ORD01169,CUST0294,2026-08-05,Beauty,Perfume,3,1400,0.2,3360.0,2436.0,Delivered,Net Banking,Pune,Female,42
+ORD01170,CUST0350,2025-10-08,Beauty,Moisturizer,1,650,0.0,650.0,377.0,Delivered,UPI,Hyderabad,Other,36
+ORD01171,CUST0138,2026-11-07,Home & Kitchen,Storage Box,1,500,0.2,400.0,290.0,Delivered,Debit Card,Ahmedabad,Female,25
+ORD01172,CUST0228,2026-04-19,Home & Kitchen,Storage Box,2,500,0.1,900.0,580.0,Delivered,UPI,Lucknow,Female,47
+ORD01173,CUST0030,2026-08-17,Electronics,Speaker,1,1800,0.2,1440.0,1044.0,Delivered,UPI,Pune,Other,53
+ORD01174,CUST0142,2025-09-23,Home & Kitchen,Mixer,1,2400,0.1,2160.0,1392.0,Delivered,Cash on Delivery,Bengaluru,Female,58
+ORD01175,CUST0336,2025-02-09,Fashion,Jeans,3,1600,0.0,4800.0,2784.0,Delivered,Credit Card,Kolkata,Male,55
+ORD01176,CUST0366,2025-09-23,Home & Kitchen,Mixer,1,2400,0.05,2280.0,1392.0,Delivered,Debit Card,Delhi,Other,40
+ORD01177,CUST0260,2026-03-31,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,UPI,Kolkata,Female,33
+ORD01178,CUST0219,2025-10-17,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Delivered,Credit Card,Delhi,Male,56
+ORD01179,CUST0499,2025-10-29,Home & Kitchen,Bedsheet,4,1100,0.1,3960.0,2552.0,Delivered,Net Banking,Delhi,Female,41
+ORD01180,CUST0312,2025-08-05,Electronics,Speaker,3,1800,0.2,4320.0,3132.0,Delivered,Debit Card,Kolkata,Other,50
+ORD01181,CUST0017,2026-11-04,Sports,Football,3,900,0.15,2295.0,1566.0,Delivered,Credit Card,Chennai,Other,23
+ORD01182,CUST0376,2026-03-05,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,Net Banking,Mumbai,Other,21
+ORD01183,CUST0138,2025-07-19,Sports,Running Shoes,2,2600,0.2,4160.0,3016.0,Delivered,Net Banking,Pune,Female,39
+ORD01184,CUST0060,2025-09-04,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Delivered,Cash on Delivery,Chennai,Male,23
+ORD01185,CUST0310,2025-08-24,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Cash on Delivery,Chennai,Female,54
+ORD01186,CUST0341,2025-05-22,Fashion,Backpack,1,1300,0.15,1105.0,754.0,Delivered,Net Banking,Pune,Male,39
+ORD01187,CUST0076,2026-08-13,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Hyderabad,Female,47
+ORD01188,CUST0365,2026-04-27,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,UPI,Bengaluru,Female,45
+ORD01189,CUST0272,2026-02-02,Electronics,Smart Watch,4,2500,0.05,9500.0,5800.0,Delivered,Cash on Delivery,Jaipur,Female,43
+ORD01190,CUST0423,2025-12-11,Sports,Dumbbells,2,1500,0.0,3000.0,1740.0,Delivered,Net Banking,Ahmedabad,Other,24
+ORD01191,CUST0467,2026-02-23,Electronics,Headphones,2,1200,0.1,2160.0,1392.0,Returned,Cash on Delivery,Chennai,Male,48
+ORD01192,CUST0480,2026-06-06,Fashion,Jeans,2,1600,0.2,2560.0,1856.0,Returned,UPI,Bengaluru,Female,55
+ORD01193,CUST0225,2025-06-30,Sports,Football,2,900,0.15,1530.0,1044.0,Delivered,Net Banking,Ahmedabad,Male,24
+ORD01194,CUST0460,2026-06-22,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Net Banking,Kolkata,Male,36
+ORD01195,CUST0022,2025-08-04,Home & Kitchen,Lamp,1,850,0.05,807.5,493.0,Cancelled,Cash on Delivery,Kolkata,Male,54
+ORD01196,CUST0148,2025-10-08,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Cash on Delivery,Lucknow,Female,28
+ORD01197,CUST0342,2025-10-13,Home & Kitchen,Bedsheet,4,1100,0.0,4400.0,2552.0,Returned,Credit Card,Mumbai,Female,53
+ORD01198,CUST0277,2026-07-05,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Cancelled,Credit Card,Delhi,Male,19
+ORD01199,CUST0228,2026-06-18,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,Credit Card,Lucknow,Male,25
+ORD01200,CUST0443,2025-05-21,Electronics,Keyboard,3,900,0.15,2295.0,1566.0,Delivered,Debit Card,Mumbai,Male,23
+ORD01201,CUST0233,2026-10-08,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,Net Banking,Mumbai,Other,38
+ORD01202,CUST0431,2026-07-26,Electronics,Keyboard,1,900,0.2,720.0,522.0,Delivered,UPI,Delhi,Female,26
+ORD01203,CUST0136,2026-04-27,Sports,Running Shoes,3,2600,0.05,7410.0,4524.0,Delivered,Credit Card,Lucknow,Female,49
+ORD01204,CUST0439,2025-08-08,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Cancelled,UPI,Chennai,Female,49
+ORD01205,CUST0353,2025-09-27,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Net Banking,Chennai,Other,55
+ORD01206,CUST0431,2025-08-26,Fashion,Sneakers,1,2200,0.05,2090.0,1276.0,Delivered,Debit Card,Lucknow,Male,58
+ORD01207,CUST0113,2025-04-26,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,Debit Card,Chennai,Male,38
+ORD01208,CUST0339,2025-04-27,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Cancelled,Debit Card,Chennai,Other,26
+ORD01209,CUST0138,2026-06-04,Beauty,Shampoo,2,300,0.05,570.0,348.0,Delivered,Credit Card,Chennai,Female,53
+ORD01210,CUST0227,2026-03-12,Home & Kitchen,Bedsheet,2,1100,0.15,1870.0,1276.0,Delivered,Cash on Delivery,Pune,Female,35
+ORD01211,CUST0210,2025-08-15,Beauty,Moisturizer,1,650,0.0,650.0,377.0,Delivered,Net Banking,Bengaluru,Other,31
+ORD01212,CUST0011,2025-01-22,Electronics,Mouse,2,600,0.05,1140.0,696.0,Delivered,Cash on Delivery,Mumbai,Other,39
+ORD01213,CUST0186,2026-07-03,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,Credit Card,Bengaluru,Other,43
+ORD01214,CUST0111,2026-07-21,Fashion,Sneakers,2,2200,0.1,3960.0,2552.0,Delivered,Credit Card,Delhi,Female,19
+ORD01215,CUST0145,2025-11-05,Sports,Yoga Mat,1,800,0.15,680.0,464.0,Delivered,UPI,Hyderabad,Other,33
+ORD01216,CUST0068,2025-10-04,Electronics,Speaker,2,1800,0.15,3060.0,2088.0,Delivered,UPI,Mumbai,Female,50
+ORD01217,CUST0078,2025-04-08,Beauty,Face Wash,1,350,0.2,280.0,203.0,Delivered,Net Banking,Chennai,Female,56
+ORD01218,CUST0235,2025-07-27,Home & Kitchen,Bedsheet,1,1100,0.0,1100.0,638.0,Delivered,UPI,Pune,Other,54
+ORD01219,CUST0209,2026-07-29,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Debit Card,Lucknow,Male,52
+ORD01220,CUST0488,2026-01-17,Sports,Dumbbells,1,1500,0.15,1275.0,870.0,Delivered,Net Banking,Mumbai,Male,32
+ORD01221,CUST0245,2026-07-31,Sports,Yoga Mat,1,800,0.05,760.0,464.0,Delivered,UPI,Pune,Male,27
+ORD01222,CUST0251,2026-08-31,Electronics,Headphones,1,1200,0.05,1140.0,696.0,Delivered,Credit Card,Mumbai,Female,43
+ORD01223,CUST0031,2026-05-21,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Delivered,Debit Card,Chennai,Male,39
+ORD01224,CUST0447,2025-01-06,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,Debit Card,Hyderabad,Other,49
+ORD01225,CUST0363,2026-05-10,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Net Banking,Kolkata,Other,23
+ORD01226,CUST0007,2025-06-15,Electronics,Keyboard,2,900,0.15,1530.0,1044.0,Delivered,Net Banking,Mumbai,Female,30
+ORD01227,CUST0321,2026-06-22,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,Cash on Delivery,Bengaluru,Other,53
+ORD01228,CUST0151,2026-11-24,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Debit Card,Kolkata,Male,57
+ORD01229,CUST0351,2025-07-29,Home & Kitchen,Storage Box,2,500,0.05,950.0,580.0,Delivered,Net Banking,Jaipur,Other,56
+ORD01230,CUST0369,2025-05-19,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Returned,Credit Card,Kolkata,Other,48
+ORD01231,CUST0003,2025-11-16,Electronics,Speaker,1,1800,0.05,1710.0,1044.0,Delivered,Credit Card,Hyderabad,Other,24
+ORD01232,CUST0305,2025-06-10,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,UPI,Jaipur,Other,53
+ORD01233,CUST0421,2026-03-13,Fashion,Sneakers,2,2200,0.05,4180.0,2552.0,Delivered,Net Banking,Pune,Male,57
+ORD01234,CUST0079,2025-04-16,Beauty,Perfume,1,1400,0.05,1330.0,812.0,Delivered,Credit Card,Pune,Female,34
+ORD01235,CUST0393,2026-01-28,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Debit Card,Ahmedabad,Other,56
+ORD01236,CUST0002,2025-08-26,Home & Kitchen,Storage Box,2,500,0.15,850.0,580.0,Delivered,Credit Card,Mumbai,Other,27
+ORD01237,CUST0459,2025-02-23,Fashion,Jeans,1,1600,0.0,1600.0,928.0,Delivered,Credit Card,Kolkata,Male,45
+ORD01238,CUST0202,2026-01-22,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Cash on Delivery,Lucknow,Male,37
+ORD01239,CUST0490,2025-06-20,Sports,Football,1,900,0.2,720.0,522.0,Delivered,Debit Card,Bengaluru,Male,53
+ORD01240,CUST0286,2026-03-22,Beauty,Shampoo,2,300,0.1,540.0,348.0,Delivered,Debit Card,Bengaluru,Female,41
+ORD01241,CUST0449,2025-07-15,Beauty,Perfume,2,1400,0.05,2660.0,1624.0,Delivered,Cash on Delivery,Jaipur,Female,18
+ORD01242,CUST0159,2025-12-03,Fashion,Jacket,1,2800,0.05,2660.0,1624.0,Delivered,UPI,Jaipur,Male,50
+ORD01243,CUST0204,2025-02-14,Electronics,Mouse,1,600,0.1,540.0,348.0,Delivered,Debit Card,Pune,Other,21
+ORD01244,CUST0324,2026-04-11,Sports,Yoga Mat,3,800,0.15,2040.0,1392.0,Cancelled,Cash on Delivery,Bengaluru,Male,59
+ORD01245,CUST0366,2025-06-06,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,Credit Card,Bengaluru,Female,44
+ORD01246,CUST0440,2026-07-12,Electronics,Headphones,1,1200,0.0,1200.0,696.0,Delivered,Debit Card,Hyderabad,Other,57
+ORD01247,CUST0087,2026-08-24,Electronics,Speaker,2,1800,0.1,3240.0,2088.0,Returned,Debit Card,Kolkata,Female,60
+ORD01248,CUST0423,2026-05-29,Beauty,Shampoo,2,300,0.0,600.0,348.0,Delivered,Credit Card,Pune,Female,29
+ORD01249,CUST0210,2025-06-27,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,UPI,Pune,Male,53
+ORD01250,CUST0045,2026-08-03,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Delivered,Cash on Delivery,Mumbai,Female,23
+ORD01251,CUST0011,2025-06-23,Fashion,T-Shirt,1,700,0.2,560.0,406.0,Delivered,UPI,Hyderabad,Other,41
+ORD01252,CUST0349,2026-10-20,Beauty,Face Wash,3,350,0.05,997.5,609.0,Delivered,Credit Card,Bengaluru,Male,21
+ORD01253,CUST0212,2025-08-20,Beauty,Perfume,1,1400,0.05,1330.0,812.0,Delivered,Credit Card,Pune,Female,29
+ORD01254,CUST0182,2026-08-16,Home & Kitchen,Bedsheet,2,1100,0.1,1980.0,1276.0,Delivered,Debit Card,Jaipur,Other,51
+ORD01255,CUST0276,2026-08-06,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Credit Card,Chennai,Male,59
+ORD01256,CUST0381,2025-10-03,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,UPI,Kolkata,Female,34
+ORD01257,CUST0324,2025-07-10,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,Cash on Delivery,Bengaluru,Male,55
+ORD01258,CUST0166,2025-04-18,Home & Kitchen,Bedsheet,1,1100,0.2,880.0,638.0,Returned,Debit Card,Delhi,Female,44
+ORD01259,CUST0184,2025-11-10,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Credit Card,Lucknow,Other,29
+ORD01260,CUST0356,2026-03-22,Electronics,Keyboard,2,900,0.15,1530.0,1044.0,Delivered,Cash on Delivery,Lucknow,Female,34
+ORD01261,CUST0498,2025-08-28,Home & Kitchen,Storage Box,1,500,0.15,425.0,290.0,Delivered,Net Banking,Mumbai,Male,45
+ORD01262,CUST0086,2025-11-04,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,Net Banking,Kolkata,Female,54
+ORD01263,CUST0159,2025-05-25,Fashion,Jeans,2,1600,0.0,3200.0,1856.0,Cancelled,Debit Card,Lucknow,Male,28
+ORD01264,CUST0155,2025-11-11,Beauty,Face Wash,2,350,0.05,665.0,406.0,Returned,UPI,Bengaluru,Female,31
+ORD01265,CUST0433,2026-01-19,Beauty,Face Wash,2,350,0.05,665.0,406.0,Delivered,UPI,Lucknow,Female,40
+ORD01266,CUST0468,2026-04-29,Electronics,Keyboard,1,900,0.15,765.0,522.0,Delivered,Cash on Delivery,Lucknow,Other,33
+ORD01267,CUST0168,2025-10-17,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,Cash on Delivery,Ahmedabad,Male,52
+ORD01268,CUST0454,2026-09-16,Electronics,Speaker,1,1800,0.2,1440.0,1044.0,Delivered,Credit Card,Hyderabad,Male,41
+ORD01269,CUST0204,2025-03-21,Home & Kitchen,Storage Box,2,500,0.2,800.0,580.0,Delivered,Credit Card,Bengaluru,Male,30
+ORD01270,CUST0335,2025-07-04,Electronics,Smart Watch,1,2500,0.0,2500.0,1450.0,Delivered,Cash on Delivery,Bengaluru,Male,37
+ORD01271,CUST0204,2026-11-30,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Net Banking,Mumbai,Male,23
+ORD01272,CUST0007,2025-06-14,Home & Kitchen,Mixer,2,2400,0.15,4080.0,2784.0,Delivered,Debit Card,Bengaluru,Other,50
+ORD01273,CUST0028,2025-11-07,Beauty,Shampoo,1,300,0.15,255.0,174.0,Delivered,Cash on Delivery,Pune,Other,58
+ORD01274,CUST0400,2026-04-30,Electronics,Mouse,2,600,0.15,1020.0,696.0,Delivered,Debit Card,Kolkata,Male,25
+ORD01275,CUST0041,2025-06-03,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,UPI,Jaipur,Other,55
+ORD01276,CUST0233,2026-03-22,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,UPI,Lucknow,Male,20
+ORD01277,CUST0352,2026-01-14,Electronics,Keyboard,1,900,0.0,900.0,522.0,Returned,Debit Card,Chennai,Male,36
+ORD01278,CUST0009,2026-04-03,Electronics,Mouse,1,600,0.1,540.0,348.0,Delivered,Debit Card,Pune,Other,20
+ORD01279,CUST0203,2025-09-12,Sports,Yoga Mat,1,800,0.0,800.0,464.0,Delivered,Credit Card,Mumbai,Other,24
+ORD01280,CUST0177,2026-04-15,Fashion,Jeans,2,1600,0.15,2720.0,1856.0,Returned,Net Banking,Hyderabad,Other,51
+ORD01281,CUST0076,2026-09-16,Sports,Running Shoes,1,2600,0.1,2340.0,1508.0,Delivered,UPI,Chennai,Other,23
+ORD01282,CUST0383,2025-09-21,Home & Kitchen,Bedsheet,1,1100,0.0,1100.0,638.0,Delivered,UPI,Chennai,Female,30
+ORD01283,CUST0438,2025-09-07,Sports,Football,4,900,0.2,2880.0,2088.0,Delivered,UPI,Jaipur,Other,48
+ORD01284,CUST0344,2025-02-16,Fashion,Jacket,1,2800,0.05,2660.0,1624.0,Delivered,Net Banking,Chennai,Female,36
+ORD01285,CUST0337,2025-05-13,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Debit Card,Pune,Male,56
+ORD01286,CUST0114,2025-03-07,Home & Kitchen,Mixer,1,2400,0.0,2400.0,1392.0,Delivered,Net Banking,Pune,Other,56
+ORD01287,CUST0200,2026-05-03,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Delivered,Net Banking,Delhi,Male,39
+ORD01288,CUST0381,2026-05-26,Home & Kitchen,Bedsheet,2,1100,0.05,2090.0,1276.0,Delivered,Credit Card,Kolkata,Other,28
+ORD01289,CUST0324,2026-05-14,Beauty,Perfume,1,1400,0.2,1120.0,812.0,Cancelled,Net Banking,Jaipur,Female,31
+ORD01290,CUST0240,2025-01-31,Sports,Football,1,900,0.1,810.0,522.0,Delivered,Credit Card,Ahmedabad,Other,28
+ORD01291,CUST0012,2025-10-18,Sports,Football,1,900,0.15,765.0,522.0,Cancelled,Net Banking,Lucknow,Female,42
+ORD01292,CUST0112,2025-08-05,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,UPI,Ahmedabad,Male,29
+ORD01293,CUST0215,2026-09-06,Fashion,Jacket,1,2800,0.1,2520.0,1624.0,Delivered,Debit Card,Jaipur,Male,58
+ORD01294,CUST0440,2026-02-18,Electronics,Speaker,1,1800,0.2,1440.0,1044.0,Delivered,Cash on Delivery,Lucknow,Male,46
+ORD01295,CUST0172,2026-04-21,Fashion,Jeans,1,1600,0.0,1600.0,928.0,Delivered,Credit Card,Mumbai,Male,55
+ORD01296,CUST0071,2026-09-17,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Net Banking,Kolkata,Female,56
+ORD01297,CUST0086,2026-08-06,Sports,Running Shoes,3,2600,0.1,7020.0,4524.0,Delivered,Cash on Delivery,Mumbai,Male,19
+ORD01298,CUST0083,2026-04-14,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Delivered,Debit Card,Hyderabad,Female,48
+ORD01299,CUST0106,2026-08-15,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Returned,Cash on Delivery,Lucknow,Female,56
+ORD01300,CUST0057,2026-09-11,Beauty,Moisturizer,2,650,0.15,1105.0,754.0,Delivered,Debit Card,Bengaluru,Female,47
+ORD01301,CUST0241,2026-01-30,Electronics,Headphones,2,1200,0.15,2040.0,1392.0,Delivered,UPI,Chennai,Male,52
+ORD01302,CUST0225,2026-05-08,Electronics,Mouse,2,600,0.2,960.0,696.0,Delivered,UPI,Pune,Male,20
+ORD01303,CUST0226,2026-03-15,Home & Kitchen,Lamp,2,850,0.2,1360.0,986.0,Delivered,UPI,Mumbai,Female,34
+ORD01304,CUST0174,2025-05-26,Sports,Yoga Mat,2,800,0.1,1440.0,928.0,Delivered,Credit Card,Lucknow,Female,34
+ORD01305,CUST0364,2026-05-19,Electronics,Speaker,2,1800,0.0,3600.0,2088.0,Delivered,Credit Card,Pune,Male,36
+ORD01306,CUST0305,2025-02-06,Beauty,Perfume,2,1400,0.1,2520.0,1624.0,Delivered,Credit Card,Bengaluru,Other,36
+ORD01307,CUST0150,2025-11-11,Electronics,Smart Watch,3,2500,0.2,6000.0,4350.0,Delivered,Credit Card,Ahmedabad,Other,37
+ORD01308,CUST0356,2025-05-12,Beauty,Shampoo,2,300,0.05,570.0,348.0,Delivered,Credit Card,Ahmedabad,Male,42
+ORD01309,CUST0076,2026-08-22,Home & Kitchen,Cookware Set,1,3200,0.05,3040.0,1856.0,Delivered,UPI,Pune,Male,50
+ORD01310,CUST0330,2025-06-09,Sports,Running Shoes,1,2600,0.05,2470.0,1508.0,Cancelled,Net Banking,Kolkata,Male,51
+ORD01311,CUST0446,2026-06-22,Home & Kitchen,Lamp,3,850,0.15,2167.5,1479.0,Delivered,Cash on Delivery,Bengaluru,Male,42
+ORD01312,CUST0077,2025-10-12,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Net Banking,Mumbai,Other,30
+ORD01313,CUST0434,2026-06-21,Home & Kitchen,Lamp,1,850,0.0,850.0,493.0,Delivered,Credit Card,Hyderabad,Male,60
+ORD01314,CUST0139,2026-07-21,Electronics,Keyboard,2,900,0.1,1620.0,1044.0,Delivered,Net Banking,Kolkata,Female,21
+ORD01315,CUST0379,2025-07-07,Beauty,Sunscreen,1,550,0.05,522.5,319.0,Delivered,Credit Card,Hyderabad,Other,47
+ORD01316,CUST0047,2025-07-14,Fashion,T-Shirt,4,700,0.1,2520.0,1624.0,Delivered,UPI,Bengaluru,Other,37
+ORD01317,CUST0245,2026-04-21,Electronics,Smart Watch,1,2500,0.2,2000.0,1450.0,Delivered,UPI,Kolkata,Female,38
+ORD01318,CUST0102,2025-04-13,Electronics,Smart Watch,1,2500,0.15,2125.0,1450.0,Delivered,Net Banking,Ahmedabad,Female,56
+ORD01319,CUST0464,2025-04-25,Beauty,Perfume,1,1400,0.2,1120.0,812.0,Delivered,Cash on Delivery,Hyderabad,Other,58
+ORD01320,CUST0308,2025-10-05,Sports,Running Shoes,4,2600,0.1,9360.0,6032.0,Delivered,Cash on Delivery,Bengaluru,Male,50
+ORD01321,CUST0273,2025-09-12,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Delivered,Debit Card,Pune,Other,53
+ORD01322,CUST0485,2025-07-06,Sports,Football,2,900,0.0,1800.0,1044.0,Cancelled,Cash on Delivery,Delhi,Male,50
+ORD01323,CUST0345,2025-11-08,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,UPI,Lucknow,Male,58
+ORD01324,CUST0110,2025-11-11,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,Net Banking,Pune,Male,51
+ORD01325,CUST0345,2025-06-08,Beauty,Face Wash,2,350,0.2,560.0,406.0,Delivered,Debit Card,Bengaluru,Female,43
+ORD01326,CUST0265,2026-05-01,Fashion,Jeans,2,1600,0.05,3040.0,1856.0,Delivered,Net Banking,Chennai,Other,35
+ORD01327,CUST0157,2025-12-08,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Delivered,Debit Card,Jaipur,Male,37
+ORD01328,CUST0482,2026-02-18,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,UPI,Chennai,Male,59
+ORD01329,CUST0104,2025-08-02,Fashion,Jacket,2,2800,0.0,5600.0,3248.0,Delivered,Debit Card,Pune,Male,19
+ORD01330,CUST0379,2025-07-24,Home & Kitchen,Lamp,2,850,0.1,1530.0,986.0,Delivered,Credit Card,Ahmedabad,Other,46
+ORD01331,CUST0246,2026-08-31,Home & Kitchen,Mixer,1,2400,0.05,2280.0,1392.0,Delivered,Cash on Delivery,Delhi,Other,42
+ORD01332,CUST0031,2025-04-14,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,UPI,Jaipur,Male,52
+ORD01333,CUST0451,2025-03-17,Home & Kitchen,Lamp,3,850,0.0,2550.0,1479.0,Delivered,Debit Card,Chennai,Female,27
+ORD01334,CUST0126,2025-12-02,Sports,Football,1,900,0.2,720.0,522.0,Delivered,Net Banking,Kolkata,Other,34
+ORD01335,CUST0395,2025-03-11,Sports,Water Bottle,2,400,0.0,800.0,464.0,Delivered,Debit Card,Jaipur,Male,31
+ORD01336,CUST0102,2026-11-25,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Delivered,Debit Card,Pune,Other,19
+ORD01337,CUST0250,2025-02-19,Fashion,T-Shirt,2,700,0.15,1190.0,812.0,Delivered,Net Banking,Delhi,Other,41
+ORD01338,CUST0448,2025-12-01,Electronics,Mouse,1,600,0.0,600.0,348.0,Cancelled,Net Banking,Lucknow,Male,54
+ORD01339,CUST0286,2025-04-26,Home & Kitchen,Mixer,2,2400,0.2,3840.0,2784.0,Delivered,Net Banking,Bengaluru,Other,23
+ORD01340,CUST0393,2026-03-18,Sports,Running Shoes,2,2600,0.05,4940.0,3016.0,Delivered,Debit Card,Lucknow,Male,27
+ORD01341,CUST0271,2026-03-19,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Delivered,UPI,Chennai,Other,36
+ORD01342,CUST0166,2026-03-14,Electronics,Mouse,2,600,0.0,1200.0,696.0,Delivered,Credit Card,Pune,Female,55
+ORD01343,CUST0295,2025-12-30,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Delivered,Net Banking,Bengaluru,Female,27
+ORD01344,CUST0484,2025-02-10,Fashion,Sneakers,1,2200,0.0,2200.0,1276.0,Delivered,Credit Card,Kolkata,Male,22
+ORD01345,CUST0084,2026-03-11,Home & Kitchen,Bedsheet,3,1100,0.05,3135.0,1914.0,Delivered,Debit Card,Hyderabad,Female,40
+ORD01346,CUST0486,2026-01-20,Electronics,Smart Watch,3,2500,0.15,6375.0,4350.0,Delivered,UPI,Lucknow,Other,31
+ORD01347,CUST0395,2026-01-25,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,Net Banking,Mumbai,Female,29
+ORD01348,CUST0108,2025-05-04,Sports,Water Bottle,2,400,0.0,800.0,464.0,Delivered,Cash on Delivery,Ahmedabad,Male,38
+ORD01349,CUST0185,2026-05-05,Beauty,Moisturizer,1,650,0.0,650.0,377.0,Delivered,Debit Card,Kolkata,Female,47
+ORD01350,CUST0440,2025-04-13,Electronics,Headphones,1,1200,0.15,1020.0,696.0,Delivered,Debit Card,Jaipur,Male,22
+ORD01351,CUST0415,2026-02-04,Beauty,Perfume,1,1400,0.0,1400.0,812.0,Delivered,Cash on Delivery,Delhi,Male,59
+ORD01352,CUST0005,2025-05-12,Home & Kitchen,Mixer,1,2400,0.05,2280.0,1392.0,Delivered,Net Banking,Bengaluru,Female,48
+ORD01353,CUST0339,2025-10-28,Electronics,Headphones,2,1200,0.05,2280.0,1392.0,Delivered,Debit Card,Ahmedabad,Male,28
+ORD01354,CUST0380,2026-11-16,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Cancelled,Credit Card,Jaipur,Female,28
+ORD01355,CUST0466,2025-09-29,Electronics,Keyboard,1,900,0.15,765.0,522.0,Delivered,Net Banking,Jaipur,Female,19
+ORD01356,CUST0074,2026-02-22,Home & Kitchen,Mixer,3,2400,0.0,7200.0,4176.0,Delivered,UPI,Kolkata,Male,56
+ORD01357,CUST0115,2025-04-05,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,Cash on Delivery,Mumbai,Female,48
+ORD01358,CUST0439,2026-09-10,Beauty,Shampoo,3,300,0.2,720.0,522.0,Delivered,UPI,Pune,Male,48
+ORD01359,CUST0315,2026-11-16,Home & Kitchen,Cookware Set,1,3200,0.2,2560.0,1856.0,Delivered,UPI,Lucknow,Male,54
+ORD01360,CUST0074,2025-08-19,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Delivered,UPI,Mumbai,Other,43
+ORD01361,CUST0374,2026-11-07,Home & Kitchen,Storage Box,1,500,0.05,475.0,290.0,Delivered,Debit Card,Jaipur,Other,47
+ORD01362,CUST0068,2025-12-02,Sports,Water Bottle,1,400,0.1,360.0,232.0,Delivered,Cash on Delivery,Jaipur,Other,27
+ORD01363,CUST0407,2025-07-22,Sports,Yoga Mat,2,800,0.15,1360.0,928.0,Delivered,Credit Card,Delhi,Female,58
+ORD01364,CUST0247,2026-05-11,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,Debit Card,Hyderabad,Other,54
+ORD01365,CUST0280,2026-03-27,Beauty,Shampoo,4,300,0.15,1020.0,696.0,Delivered,UPI,Pune,Other,50
+ORD01366,CUST0414,2026-05-15,Home & Kitchen,Bedsheet,4,1100,0.05,4180.0,2552.0,Delivered,Net Banking,Lucknow,Other,24
+ORD01367,CUST0014,2026-07-11,Home & Kitchen,Storage Box,1,500,0.1,450.0,290.0,Delivered,Credit Card,Mumbai,Female,47
+ORD01368,CUST0178,2025-11-11,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Cash on Delivery,Chennai,Other,23
+ORD01369,CUST0431,2026-11-28,Sports,Dumbbells,1,1500,0.2,1200.0,870.0,Delivered,Credit Card,Delhi,Female,40
+ORD01370,CUST0269,2025-02-18,Sports,Water Bottle,2,400,0.2,640.0,464.0,Delivered,Net Banking,Jaipur,Other,32
+ORD01371,CUST0326,2026-10-12,Sports,Dumbbells,1,1500,0.0,1500.0,870.0,Delivered,Net Banking,Hyderabad,Other,27
+ORD01372,CUST0492,2026-02-15,Sports,Water Bottle,1,400,0.05,380.0,232.0,Delivered,Debit Card,Chennai,Other,44
+ORD01373,CUST0129,2026-07-24,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Debit Card,Hyderabad,Other,57
+ORD01374,CUST0247,2025-06-14,Sports,Yoga Mat,1,800,0.15,680.0,464.0,Delivered,Credit Card,Chennai,Female,59
+ORD01375,CUST0037,2025-08-20,Beauty,Shampoo,2,300,0.05,570.0,348.0,Delivered,Debit Card,Bengaluru,Male,25
+ORD01376,CUST0390,2025-12-02,Sports,Dumbbells,1,1500,0.05,1425.0,870.0,Delivered,UPI,Mumbai,Other,37
+ORD01377,CUST0339,2026-03-25,Sports,Yoga Mat,2,800,0.2,1280.0,928.0,Delivered,Debit Card,Mumbai,Other,57
+ORD01378,CUST0487,2025-02-11,Beauty,Moisturizer,1,650,0.1,585.0,377.0,Delivered,Cash on Delivery,Pune,Female,58
+ORD01379,CUST0116,2026-06-20,Beauty,Shampoo,2,300,0.15,510.0,348.0,Delivered,UPI,Mumbai,Other,56
+ORD01380,CUST0494,2026-03-19,Sports,Football,1,900,0.15,765.0,522.0,Delivered,Cash on Delivery,Delhi,Other,24
+ORD01381,CUST0342,2025-09-15,Home & Kitchen,Bedsheet,3,1100,0.2,2640.0,1914.0,Delivered,Debit Card,Mumbai,Female,24
+ORD01382,CUST0341,2025-09-30,Beauty,Moisturizer,2,650,0.05,1235.0,754.0,Delivered,UPI,Lucknow,Other,56
+ORD01383,CUST0056,2026-08-28,Sports,Running Shoes,2,2600,0.15,4420.0,3016.0,Delivered,UPI,Ahmedabad,Female,25
+ORD01384,CUST0202,2025-02-10,Fashion,Sneakers,2,2200,0.2,3520.0,2552.0,Delivered,Debit Card,Lucknow,Male,54
+ORD01385,CUST0014,2025-08-10,Sports,Yoga Mat,3,800,0.15,2040.0,1392.0,Delivered,Net Banking,Bengaluru,Female,58
+ORD01386,CUST0374,2026-04-13,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Debit Card,Jaipur,Other,40
+ORD01387,CUST0358,2026-10-13,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Debit Card,Bengaluru,Female,53
+ORD01388,CUST0089,2026-05-27,Sports,Football,2,900,0.1,1620.0,1044.0,Delivered,UPI,Jaipur,Male,57
+ORD01389,CUST0370,2025-04-03,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,Cash on Delivery,Jaipur,Other,49
+ORD01390,CUST0413,2026-03-25,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Debit Card,Bengaluru,Female,38
+ORD01391,CUST0359,2026-10-20,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Returned,Net Banking,Pune,Other,52
+ORD01392,CUST0047,2026-09-05,Fashion,Jacket,2,2800,0.0,5600.0,3248.0,Delivered,Cash on Delivery,Pune,Female,39
+ORD01393,CUST0490,2025-10-28,Sports,Football,1,900,0.15,765.0,522.0,Delivered,Net Banking,Ahmedabad,Female,38
+ORD01394,CUST0342,2025-10-08,Fashion,Jacket,2,2800,0.05,5320.0,3248.0,Delivered,UPI,Lucknow,Female,32
+ORD01395,CUST0152,2025-09-07,Fashion,Jeans,1,1600,0.05,1520.0,928.0,Delivered,UPI,Ahmedabad,Male,46
+ORD01396,CUST0096,2026-06-16,Beauty,Sunscreen,1,550,0.2,440.0,319.0,Delivered,Net Banking,Chennai,Other,54
+ORD01397,CUST0135,2026-03-18,Beauty,Perfume,2,1400,0.1,2520.0,1624.0,Delivered,Debit Card,Jaipur,Female,38
+ORD01398,CUST0424,2025-09-10,Sports,Football,1,900,0.05,855.0,522.0,Delivered,Net Banking,Ahmedabad,Female,24
+ORD01399,CUST0310,2025-08-22,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Delivered,Debit Card,Kolkata,Female,47
+ORD01400,CUST0255,2026-08-29,Home & Kitchen,Storage Box,2,500,0.15,850.0,580.0,Delivered,Cash on Delivery,Mumbai,Female,19
+ORD01401,CUST0245,2025-06-01,Sports,Running Shoes,1,2600,0.0,2600.0,1508.0,Returned,UPI,Jaipur,Female,35
+ORD01402,CUST0252,2026-03-18,Sports,Football,3,900,0.0,2700.0,1566.0,Delivered,Credit Card,Chennai,Female,60
+ORD01403,CUST0292,2026-06-05,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Cash on Delivery,Bengaluru,Other,55
+ORD01404,CUST0184,2026-08-25,Home & Kitchen,Mixer,4,2400,0.0,9600.0,5568.0,Delivered,UPI,Mumbai,Other,22
+ORD01405,CUST0308,2025-07-03,Sports,Running Shoes,2,2600,0.05,4940.0,3016.0,Delivered,Credit Card,Delhi,Other,49
+ORD01406,CUST0486,2026-02-01,Electronics,Speaker,1,1800,0.15,1530.0,1044.0,Delivered,Cash on Delivery,Chennai,Other,48
+ORD01407,CUST0363,2026-03-17,Fashion,Sneakers,1,2200,0.1,1980.0,1276.0,Delivered,Debit Card,Lucknow,Female,29
+ORD01408,CUST0325,2025-03-25,Home & Kitchen,Lamp,1,850,0.1,765.0,493.0,Cancelled,Debit Card,Lucknow,Female,51
+ORD01409,CUST0031,2026-01-18,Home & Kitchen,Mixer,3,2400,0.0,7200.0,4176.0,Cancelled,UPI,Bengaluru,Female,51
+ORD01410,CUST0464,2026-08-05,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Net Banking,Jaipur,Female,29
+ORD01411,CUST0177,2025-04-10,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,Credit Card,Ahmedabad,Male,54
+ORD01412,CUST0417,2026-04-01,Fashion,Jacket,2,2800,0.05,5320.0,3248.0,Delivered,UPI,Ahmedabad,Female,52
+ORD01413,CUST0093,2026-08-28,Electronics,Speaker,3,1800,0.0,5400.0,3132.0,Delivered,Net Banking,Bengaluru,Female,49
+ORD01414,CUST0481,2026-04-11,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Returned,Net Banking,Chennai,Male,25
+ORD01415,CUST0492,2026-05-18,Sports,Yoga Mat,1,800,0.1,720.0,464.0,Delivered,Credit Card,Chennai,Female,40
+ORD01416,CUST0267,2025-04-04,Electronics,Keyboard,2,900,0.2,1440.0,1044.0,Delivered,Debit Card,Kolkata,Other,54
+ORD01417,CUST0145,2025-11-25,Sports,Water Bottle,1,400,0.2,320.0,232.0,Delivered,Credit Card,Lucknow,Female,36
+ORD01418,CUST0252,2025-04-17,Beauty,Shampoo,1,300,0.0,300.0,174.0,Delivered,Debit Card,Kolkata,Male,57
+ORD01419,CUST0358,2025-02-26,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Net Banking,Delhi,Female,23
+ORD01420,CUST0329,2025-11-18,Home & Kitchen,Storage Box,2,500,0.2,800.0,580.0,Delivered,UPI,Kolkata,Female,21
+ORD01421,CUST0423,2026-03-21,Home & Kitchen,Lamp,1,850,0.2,680.0,493.0,Delivered,Net Banking,Kolkata,Female,50
+ORD01422,CUST0096,2025-08-15,Home & Kitchen,Mixer,3,2400,0.0,7200.0,4176.0,Delivered,Debit Card,Mumbai,Other,31
+ORD01423,CUST0473,2026-01-26,Beauty,Moisturizer,1,650,0.2,520.0,377.0,Delivered,Credit Card,Mumbai,Male,18
+ORD01424,CUST0191,2026-02-16,Fashion,Sneakers,4,2200,0.15,7480.0,5104.0,Delivered,UPI,Bengaluru,Female,56
+ORD01425,CUST0364,2026-10-04,Fashion,Backpack,2,1300,0.15,2210.0,1508.0,Delivered,Debit Card,Hyderabad,Other,35
+ORD01426,CUST0432,2025-07-14,Beauty,Face Wash,1,350,0.15,297.5,203.0,Delivered,Cash on Delivery,Pune,Other,18
+ORD01427,CUST0354,2025-08-17,Beauty,Face Wash,2,350,0.15,595.0,406.0,Delivered,UPI,Mumbai,Female,28
+ORD01428,CUST0379,2025-09-20,Beauty,Face Wash,1,350,0.1,315.0,203.0,Delivered,Cash on Delivery,Pune,Other,36
+ORD01429,CUST0454,2025-07-26,Home & Kitchen,Storage Box,1,500,0.0,500.0,290.0,Delivered,UPI,Kolkata,Male,30
+ORD01430,CUST0058,2025-08-23,Fashion,Backpack,4,1300,0.15,4420.0,3016.0,Delivered,UPI,Chennai,Female,23
+ORD01431,CUST0074,2026-03-29,Electronics,Smart Watch,1,2500,0.1,2250.0,1450.0,Delivered,Net Banking,Delhi,Other,50
+ORD01432,CUST0486,2025-06-06,Fashion,Jeans,2,1600,0.0,3200.0,1856.0,Delivered,Debit Card,Pune,Female,40
+ORD01433,CUST0079,2025-10-26,Beauty,Moisturizer,3,650,0.0,1950.0,1131.0,Delivered,Net Banking,Mumbai,Female,29
+ORD01434,CUST0226,2025-03-13,Fashion,Sneakers,2,2200,0.15,3740.0,2552.0,Delivered,Credit Card,Ahmedabad,Other,36
+ORD01435,CUST0351,2025-03-08,Sports,Dumbbells,1,1500,0.1,1350.0,870.0,Delivered,Cash on Delivery,Kolkata,Other,19
+ORD01436,CUST0074,2025-04-17,Sports,Dumbbells,2,1500,0.1,2700.0,1740.0,Delivered,Credit Card,Delhi,Male,18
+ORD01437,CUST0115,2026-10-06,Sports,Yoga Mat,2,800,0.2,1280.0,928.0,Delivered,UPI,Ahmedabad,Other,22
+ORD01438,CUST0316,2026-02-01,Electronics,Keyboard,3,900,0.15,2295.0,1566.0,Delivered,Cash on Delivery,Hyderabad,Other,49
+ORD01439,CUST0461,2025-06-06,Sports,Football,1,900,0.15,765.0,522.0,Delivered,Cash on Delivery,Kolkata,Male,32
+ORD01440,CUST0199,2025-09-21,Fashion,Sneakers,2,2200,0.05,4180.0,2552.0,Cancelled,Credit Card,Jaipur,Other,19
+ORD01441,CUST0451,2026-07-09,Beauty,Perfume,1,1400,0.15,1190.0,812.0,Delivered,Credit Card,Chennai,Female,58
+ORD01442,CUST0236,2026-04-09,Home & Kitchen,Cookware Set,3,3200,0.15,8160.0,5568.0,Returned,Cash on Delivery,Chennai,Male,41
+ORD01443,CUST0106,2025-09-09,Home & Kitchen,Bedsheet,2,1100,0.05,2090.0,1276.0,Delivered,Credit Card,Hyderabad,Other,30
+ORD01444,CUST0406,2026-02-23,Sports,Football,3,900,0.2,2160.0,1566.0,Delivered,Debit Card,Pune,Female,43
+ORD01445,CUST0427,2026-10-01,Fashion,Jacket,1,2800,0.15,2380.0,1624.0,Delivered,Cash on Delivery,Delhi,Female,31
+ORD01446,CUST0222,2025-07-04,Home & Kitchen,Storage Box,3,500,0.15,1275.0,870.0,Returned,Cash on Delivery,Delhi,Other,31
+ORD01447,CUST0349,2026-07-31,Beauty,Sunscreen,2,550,0.1,990.0,638.0,Cancelled,Credit Card,Chennai,Other,30
+ORD01448,CUST0067,2026-05-14,Fashion,Jacket,1,2800,0.05,2660.0,1624.0,Delivered,Debit Card,Ahmedabad,Other,51
+ORD01449,CUST0472,2025-02-24,Electronics,Headphones,2,1200,0.0,2400.0,1392.0,Delivered,Debit Card,Mumbai,Male,40
+ORD01450,CUST0186,2026-10-01,Fashion,Jeans,3,1600,0.1,4320.0,2784.0,Delivered,Debit Card,Ahmedabad,Male,48
+ORD01451,CUST0082,2025-06-05,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,Credit Card,Chennai,Female,52
+ORD01452,CUST0359,2025-10-15,Sports,Running Shoes,1,2600,0.2,2080.0,1508.0,Delivered,Credit Card,Mumbai,Other,27
+ORD01453,CUST0243,2026-01-24,Beauty,Face Wash,2,350,0.05,665.0,406.0,Returned,Cash on Delivery,Bengaluru,Female,55
+ORD01454,CUST0011,2026-05-19,Home & Kitchen,Lamp,2,850,0.05,1615.0,986.0,Delivered,Net Banking,Jaipur,Male,23
+ORD01455,CUST0202,2025-06-03,Home & Kitchen,Mixer,1,2400,0.2,1920.0,1392.0,Delivered,UPI,Hyderabad,Other,38
+ORD01456,CUST0457,2026-08-28,Home & Kitchen,Mixer,1,2400,0.15,2040.0,1392.0,Delivered,Cash on Delivery,Bengaluru,Male,34
+ORD01457,CUST0013,2026-05-17,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Returned,Debit Card,Bengaluru,Female,59
+ORD01458,CUST0140,2026-11-04,Fashion,Sneakers,1,2200,0.15,1870.0,1276.0,Delivered,Cash on Delivery,Mumbai,Male,53
+ORD01459,CUST0294,2025-01-20,Electronics,Smart Watch,3,2500,0.2,6000.0,4350.0,Delivered,Debit Card,Chennai,Female,48
+ORD01460,CUST0172,2026-01-11,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Net Banking,Chennai,Male,39
+ORD01461,CUST0145,2025-10-01,Fashion,Sneakers,2,2200,0.2,3520.0,2552.0,Delivered,UPI,Lucknow,Other,23
+ORD01462,CUST0413,2025-04-20,Home & Kitchen,Storage Box,3,500,0.0,1500.0,870.0,Delivered,Credit Card,Mumbai,Female,41
+ORD01463,CUST0443,2025-03-19,Electronics,Smart Watch,1,2500,0.05,2375.0,1450.0,Delivered,UPI,Delhi,Other,39
+ORD01464,CUST0170,2026-11-12,Sports,Yoga Mat,1,800,0.15,680.0,464.0,Delivered,UPI,Ahmedabad,Female,21
+ORD01465,CUST0368,2025-04-04,Fashion,Jeans,3,1600,0.0,4800.0,2784.0,Delivered,UPI,Chennai,Other,32
+ORD01466,CUST0272,2025-07-17,Fashion,T-Shirt,2,700,0.15,1190.0,812.0,Delivered,Cash on Delivery,Hyderabad,Other,49
+ORD01467,CUST0032,2026-03-30,Sports,Dumbbells,1,1500,0.2,1200.0,870.0,Delivered,Credit Card,Kolkata,Female,23
+ORD01468,CUST0097,2025-05-07,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,UPI,Hyderabad,Female,38
+ORD01469,CUST0212,2026-06-03,Fashion,Jeans,1,1600,0.2,1280.0,928.0,Delivered,Debit Card,Hyderabad,Male,34
+ORD01470,CUST0083,2025-03-08,Home & Kitchen,Cookware Set,1,3200,0.1,2880.0,1856.0,Delivered,UPI,Mumbai,Male,40
+ORD01471,CUST0392,2026-04-02,Electronics,Mouse,2,600,0.15,1020.0,696.0,Delivered,UPI,Mumbai,Male,55
+ORD01472,CUST0373,2025-11-23,Home & Kitchen,Storage Box,2,500,0.0,1000.0,580.0,Delivered,Cash on Delivery,Jaipur,Other,48
+ORD01473,CUST0382,2025-07-14,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,Credit Card,Ahmedabad,Female,20
+ORD01474,CUST0408,2026-02-17,Home & Kitchen,Lamp,1,850,0.15,722.5,493.0,Delivered,Cash on Delivery,Lucknow,Male,27
+ORD01475,CUST0404,2025-11-21,Fashion,Jacket,1,2800,0.0,2800.0,1624.0,Delivered,Cash on Delivery,Bengaluru,Male,41
+ORD01476,CUST0485,2025-07-08,Electronics,Keyboard,2,900,0.05,1710.0,1044.0,Delivered,Credit Card,Mumbai,Female,43
+ORD01477,CUST0201,2025-06-12,Beauty,Moisturizer,1,650,0.05,617.5,377.0,Delivered,Debit Card,Kolkata,Male,32
+ORD01478,CUST0486,2025-06-13,Fashion,Jacket,2,2800,0.15,4760.0,3248.0,Delivered,Cash on Delivery,Delhi,Male,24
+ORD01479,CUST0121,2026-06-16,Electronics,Speaker,2,1800,0.2,2880.0,2088.0,Delivered,Cash on Delivery,Hyderabad,Male,49
+ORD01480,CUST0351,2026-09-26,Electronics,Speaker,2,1800,0.1,3240.0,2088.0,Delivered,Cash on Delivery,Ahmedabad,Female,56
+ORD01481,CUST0443,2025-05-12,Fashion,Backpack,1,1300,0.1,1170.0,754.0,Delivered,Debit Card,Ahmedabad,Male,22
+ORD01482,CUST0168,2025-08-28,Electronics,Keyboard,1,900,0.05,855.0,522.0,Delivered,Debit Card,Lucknow,Male,53
+ORD01483,CUST0495,2025-11-26,Home & Kitchen,Storage Box,2,500,0.05,950.0,580.0,Returned,Net Banking,Hyderabad,Other,55
+ORD01484,CUST0241,2025-01-20,Sports,Dumbbells,2,1500,0.05,2850.0,1740.0,Delivered,Debit Card,Kolkata,Female,42
+ORD01485,CUST0309,2025-09-30,Fashion,Backpack,1,1300,0.2,1040.0,754.0,Delivered,UPI,Lucknow,Male,30
+ORD01486,CUST0115,2026-10-11,Home & Kitchen,Cookware Set,1,3200,0.0,3200.0,1856.0,Delivered,UPI,Jaipur,Male,57
+ORD01487,CUST0249,2025-11-18,Beauty,Sunscreen,1,550,0.1,495.0,319.0,Cancelled,Net Banking,Kolkata,Female,59
+ORD01488,CUST0377,2025-07-19,Fashion,Backpack,2,1300,0.1,2340.0,1508.0,Delivered,Net Banking,Kolkata,Male,33
+ORD01489,CUST0105,2025-05-28,Beauty,Shampoo,2,300,0.0,600.0,348.0,Delivered,Debit Card,Delhi,Female,59
+ORD01490,CUST0196,2026-07-23,Beauty,Face Wash,1,350,0.05,332.5,203.0,Delivered,Credit Card,Ahmedabad,Male,38
+ORD01491,CUST0233,2025-10-19,Electronics,Speaker,1,1800,0.05,1710.0,1044.0,Delivered,Credit Card,Ahmedabad,Female,38
+ORD01492,CUST0189,2025-05-26,Electronics,Headphones,1,1200,0.1,1080.0,696.0,Delivered,Debit Card,Chennai,Other,19
+ORD01493,CUST0390,2025-02-05,Beauty,Perfume,1,1400,0.1,1260.0,812.0,Delivered,Debit Card,Jaipur,Other,54
+ORD01494,CUST0475,2025-03-11,Electronics,Mouse,1,600,0.05,570.0,348.0,Delivered,Credit Card,Bengaluru,Female,51
+ORD01495,CUST0174,2025-03-25,Fashion,Jeans,1,1600,0.1,1440.0,928.0,Cancelled,Cash on Delivery,Jaipur,Female,49
+ORD01496,CUST0203,2025-06-08,Beauty,Sunscreen,1,550,0.15,467.5,319.0,Delivered,Net Banking,Mumbai,Female,46
+ORD01497,CUST0029,2026-10-23,Fashion,T-Shirt,2,700,0.1,1260.0,812.0,Delivered,Net Banking,Delhi,Female,59
+ORD01498,CUST0487,2025-06-06,Fashion,Jacket,1,2800,0.05,2660.0,1624.0,Delivered,Credit Card,Kolkata,Male,38
+ORD01499,CUST0343,2026-03-01,Beauty,Shampoo,1,300,0.1,270.0,174.0,Delivered,Net Banking,Mumbai,Female,30
+ORD01500,CUST0179,2025-03-24,Sports,Yoga Mat,1,800,0.2,640.0,464.0,Delivered,Net Banking,Jaipur,Other,28
